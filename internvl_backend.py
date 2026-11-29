@@ -65,6 +65,11 @@ def hf_query(model_id: str, prompt: str, image_b64: str, max_tokens: int = 30,
 
     load_model(model_id, quant)
 
+    # max_tokens <= 0 means "uncapped": transformers needs a finite number, so use a
+    # high practical ceiling and let the model stop at EOS on its own.
+    if not max_tokens or max_tokens <= 0:
+        max_tokens = 4096
+
     img = Image.open(io.BytesIO(base64.b64decode(image_b64))).convert("RGB")
     messages = [{
         "role": "user",

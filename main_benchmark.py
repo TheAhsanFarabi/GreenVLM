@@ -124,11 +124,14 @@ def query_model(model: str, prompt: str, image_b64: str, max_tokens: int = 512) 
     # reasoning models (qwen3-vl) spend the budget on chain-of-thought. Keeping the
     # cap uniform removes the earlier per-model asymmetry so cross-model energy and
     # accuracy are comparable.
+    # max_tokens <= 0 means "uncapped": Ollama's num_predict=-1 lets the model
+    # generate until it emits EOS (or hits the context window) with no imposed limit.
+    num_predict = max_tokens if max_tokens and max_tokens > 0 else -1
     payload = {
         "model": model,
         "messages": [{"role": "user", "content": prompt, "images": [image_b64]}],
         "stream": False,
-        "options": {"temperature": 0.0, "num_predict": max_tokens}
+        "options": {"temperature": 0.0, "num_predict": num_predict}
     }
     # gemma thinking models hide the answer unless thinking is explicitly disabled.
     # (llama3.2-vision is not a thinking model and errors if 'think' is sent.)
@@ -382,6 +385,7 @@ def main():
 
                 rec = {
                     "task": task, "sample_id": s["id"], "resolution": res_str,
+                    "question": q, "ground_truth": gts,
                     "prediction": ans, "score": acc, "acc": acc, "out_tok": out_tok,
                     "see_j": see_j, "speak_j": speak_j, "tot_j": tot_j,
                     "t_see": t_see, "t_speak": t_speak

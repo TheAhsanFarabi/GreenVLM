@@ -4,6 +4,10 @@
 #
 # To add/remove a model from the full run, just edit this list.
 models:
+  - name: qwen3-vl:2b          # reasoning VLM, small (scale study)
+    backend: ollama
+  - name: qwen3-vl:4b          # reasoning VLM, mid (scale study)
+    backend: ollama
   - name: qwen3-vl:8b          # reasoning VLM (decode-dominant contrast case)
     backend: ollama
   - name: gemma4:12b

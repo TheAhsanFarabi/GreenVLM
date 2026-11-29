@@ -12,23 +12,26 @@ Usage:
     python make_combined_figures.py --results-dir results/full_v2
 """
 import os, json, glob, argparse, csv
+from collections import defaultdict
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
 DISPLAY = {
-    "qwen3-vl_8b": "Qwen3-VL-8B",
+    "qwen3-vl_2b": "Qwen3-VL-2B", "qwen3-vl_4b": "Qwen3-VL-4B", "qwen3-vl_8b": "Qwen3-VL-8B",
     "gemma4_12b": "Gemma4-12B",
     "minicpm-v_8b": "MiniCPM-V-8B",
     "ministral-3_8b": "Ministral-3-8B",
     "llava_7b": "LLaVA-7B",
     "OpenGVLab_InternVL3-8B-hf": "InternVL3-8B",
 }
-ORDER = ["InternVL3-8B", "Gemma4-12B", "MiniCPM-V-8B", "Ministral-3-8B", "LLaVA-7B", "Qwen3-VL-8B"]
+ORDER = ["InternVL3-8B", "Gemma4-12B", "MiniCPM-V-8B", "Ministral-3-8B", "LLaVA-7B",
+         "Qwen3-VL-2B", "Qwen3-VL-4B", "Qwen3-VL-8B"]
 COLORS = {
     "InternVL3-8B": "#1E88E5", "Gemma4-12B": "#43A047", "MiniCPM-V-8B": "#8E24AA",
-    "Ministral-3-8B": "#FB8C00", "LLaVA-7B": "#6D4C41", "Qwen3-VL-8B": "#E53935",
+    "Ministral-3-8B": "#FB8C00", "LLaVA-7B": "#6D4C41",
+    "Qwen3-VL-2B": "#EF9A9A", "Qwen3-VL-4B": "#EF5350", "Qwen3-VL-8B": "#B71C1C",
 }
 TASKS = ["DocVQA", "ChartQA", "POPE", "COCO"]
 SHORT_TASKS = ["DocVQA", "ChartQA", "POPE"]
@@ -54,6 +57,8 @@ def write_csv(data, out):
                     "seeing_pct": round(v["rho_pre"], 2), "see_j": round(v["see_j"], 2),
                     "speak_j": round(v["speak_j"], 2), "tot_j": round(v["tot_j"], 2),
                     "out_tokens": round(v["out_toks"], 1),
+                    # Efficiency: accuracy points per Joule (only meaningful for scored tasks).
+                    "acc_per_joule": round(v["accuracy"] / v["tot_j"], 3) if (task != "COCO" and v["tot_j"]) else "",
                 })
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
@@ -129,6 +134,36 @@ def fig_rho_vs_res(data, out):
     print(f"[saved] {out}")
 
 
+def fig_efficiency(data, out):
+    """Energy efficiency = accuracy points per Joule on the scored tasks (hi-res)."""
+    fig, axes = plt.subplots(1, 3, figsize=(18, 5.5), dpi=200)
+    ranking = defaultdict(list)
+    for ax, task in zip(axes, SHORT_TASKS):
+        models, eff = [], []
+        for m, s in data.items():
+            d = s.get(task, {})
+            if not d:
+                continue
+            r = "896x896" if "896x896" in d else sorted(d, key=lambda x: int(x.split("x")[0]))[-1]
+            j = d[r]["tot_j"]
+            e = d[r]["accuracy"] / j if j else 0
+            models.append(m); eff.append(e); ranking[m].append(e)
+        ax.bar(range(len(models)), eff, color=[COLORS[m] for m in models])
+        ax.set_xticks(range(len(models))); ax.set_xticklabels(models, rotation=40, ha="right", fontsize=8)
+        ax.set_ylabel("Accuracy per Joule  (%/J)")
+        ax.set_title(f"{task} efficiency @ hi-res", fontweight="bold")
+        ax.grid(axis="y", alpha=0.3)
+    fig.suptitle("Energy efficiency — accuracy delivered per Joule (higher = more optimized)",
+                 fontsize=14, fontweight="bold")
+    plt.tight_layout(rect=[0, 0, 1, 0.95]); plt.savefig(out, bbox_inches="tight"); plt.close()
+    print(f"[saved] {out}")
+    # Print an overall ranking (mean accuracy-per-Joule across the three scored tasks).
+    overall = sorted(((sum(v) / len(v), m) for m, v in ranking.items()), reverse=True)
+    print("\n  Most energy-efficient VLM (mean accuracy/Joule over DocVQA, ChartQA, POPE @ hi-res):")
+    for rank, (score, m) in enumerate(overall, 1):
+        print(f"    {rank}. {m:<16} {score:.2f} %/J")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results-dir", default="results/full_v2")
@@ -142,6 +177,7 @@ def main():
     fig_phase_transition(data, os.path.join(d, "combined_phase_transition.png"))
     fig_pareto(data, os.path.join(d, "combined_pareto.png"))
     fig_rho_vs_res(data, os.path.join(d, "combined_rho_vs_resolution.png"))
+    fig_efficiency(data, os.path.join(d, "combined_efficiency.png"))
 
 
 if __name__ == "__main__":
