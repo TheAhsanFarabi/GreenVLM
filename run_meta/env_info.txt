@@ -1,0 +1,663 @@
+Fri Dec  4 01:42:45 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.99.02              Driver Version: 595.99.02      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060 Ti     Off |   00000000:01:00.0  On |                  N/A |
+|  0%   41C    P5             11W /  180W |     617MiB /  16311MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            3044      G   /usr/lib/xorg/Xorg                      276MiB |
+|    0   N/A  N/A            3249      G   /usr/bin/gnome-shell                     27MiB |
+|    0   N/A  N/A            3796      G   ...exec/xdg-desktop-portal-gnome          2MiB |
+|    0   N/A  N/A            5009      G   ...rack-uuid=3190708988185955192         66MiB |
+|    0   N/A  N/A           19131      G   /usr/bin/nautilus                        20MiB |
+|    0   N/A  N/A           79424      G   ...rack-uuid=3190708988185955192        132MiB |
+|    0   N/A  N/A          130205      G   ...ess --variations-seed-version         19MiB |
++-----------------------------------------------------------------------------------------+
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Fri Dec  4 01:42:45 2026
+Driver Version                                         : 595.99.02
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:01:00.0
+    GPU Power Readings
+        Average Power Draw                             : 11.67 W
+        Instantaneous Power Draw                       : 11.44 W
+        Current Power Limit                            : 180.00 W
+        Requested Power Limit                          : 180.00 W
+        Default Power Limit                            : 180.00 W
+        Min Power Limit                                : 150.00 W
+        Max Power Limit                                : 200.00 W
+    Power Samples
+        Duration                                       : 2.35 sec
+        Number of Samples                              : 119
+        Max                                            : 27.66 W
+        Min                                            : 8.88 W
+        Avg                                            : 13.83 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 660 MHz
+        SM                                             : 660 MHz
+        Memory                                         : 810 MHz
+        Video                                          : 1102 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 3090 MHz
+        SM                                             : 3090 MHz
+        Memory                                         : 14001 MHz
+        Video                                          : 3090 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    SM Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Memory Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+
+ollama version is 0.40.11
+NAME                   ID              SIZE      MODIFIED      
+qwen3-vl:4b            a1b29c246319    3.3 GB    10 days ago      
+qwen3-vl:2b            0635d9d857d4    1.9 GB    10 days ago      
+minicpm-v:8b           c92bfad01205    5.5 GB    3 weeks ago      
+qwen3-vl:8b            9cf69da2b16d    6.2 GB    5 weeks ago      
+llama3.2-vision:11b    6f2f9757ae97    7.8 GB    5 weeks ago      
+gemma4:12b             6114515d63c1    8.0 GB    5 weeks ago      
+gemma3:4b              a2af6cc3eb7f    3.3 GB    2 months ago     
+qwen3.5:9b             6488c96fa5fa    6.6 GB    2 months ago     
+llava:7b               8dd30f6b0cb1    4.7 GB    2 months ago     
+ministral-3:8b         1922accd5827    6.0 GB    2 months ago     
+phi4:latest            ac896e5b8b34    9.1 GB    6 months ago     
+nous-hermes2:10.7b     d50977d0b36a    6.1 GB    8 months ago     
+openhermes:7b-v2.5     95477a2659b7    4.1 GB    8 months ago     
+wizardlm2:7b           c9b1aff820f2    4.1 GB    8 months ago     
+dolphin-mistral:7b     5dc8c5a2be65    4.1 GB    8 months ago     
+dolphin-llama3:8b      613f068e29f8    4.7 GB    8 months ago     
+deepseek-r1:14b        c333b7232bdb    9.0 GB    12 months ago    
+qwen3:14b              bdbd181c33f2    9.3 GB    12 months ago    
+deepseek-r1:7b         755ced02ce7b    4.7 GB    12 months ago    
+gpt-oss:20b            17052f91a42e    13 GB     12 months ago    
+== qwen3-vl:4b
+  Model
+    architecture        qwen3vl              
+    parameters          4.0B                 
+    context length      262144               
+    embedding length    2560                 
+    quantization        Q4_K_M               
+    requires            0.30.0               
+    renderer            qwen3-vl-thinking    
+    parser              qwen3-vl-thinking    
+    template source     renderer_parser      
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Projector
+    architecture        clip       
+    parameters          415.35M    
+    embedding length    1024       
+    dimensions          2560       
+
+  Parameters
+    temperature    1       
+    top_k          20      
+    top_p          0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== qwen3-vl:2b
+  Model
+    architecture        qwen3vl              
+    parameters          2.1B                 
+    context length      262144               
+    embedding length    2048                 
+    quantization        Q4_K_M               
+    renderer            qwen3-vl-thinking    
+    parser              qwen3-vl-thinking    
+    template source     renderer_parser      
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    temperature    1       
+    top_k          20      
+    top_p          0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== minicpm-v:8b
+  Model
+    architecture        qwen2          
+    parameters          7.6B           
+    context length      32768          
+    embedding length    3584           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+    vision        
+
+  Projector
+    architecture        clip       
+    parameters          503.97M    
+    embedding length    1152       
+    dimensions          0          
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+
+  License
+    Version 1.0, June 5, 2024               
+    © 2024 OpenBMB. All rights reserved.    
+    ...                                     
+
+== qwen3-vl:8b
+  Model
+    architecture        qwen3vl              
+    parameters          8.2B                 
+    context length      262144               
+    embedding length    4096                 
+    quantization        Q4_K_M               
+    requires            0.30.0               
+    renderer            qwen3-vl-thinking    
+    parser              qwen3-vl-thinking    
+    template source     renderer_parser      
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Projector
+    architecture        clip       
+    parameters          576.39M    
+    embedding length    1152       
+    dimensions          4096       
+
+  Parameters
+    temperature    1       
+    top_k          20      
+    top_p          0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== llama3.2-vision:11b
+  Model
+    architecture        mllama                
+    parameters          10.7B                 
+    context length      131072                
+    embedding length    4096                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+  Capabilities
+    tools         
+    completion    
+    vision        
+
+  Parameters
+    temperature    0.6    
+    top_p          0.9    
+
+  License
+    **Llama 3.2** **Acceptable Use Policy**                                                                 
+    Meta is committed to promoting safe and fair use of its tools and features,                             
+      including Llama 3.2. If you access or use Llama 3.2, you agree to this Acceptable                       
+      Use Policy (“**Policy**”). The most recent copy of this policy can be found at                          
+      [https://www.llama.com/llama3_2/use-policy](https://www.llama.com/llama3_2/use-policy).                 
+    ...                                                                                                     
+
+== gemma4:12b
+  Model
+    architecture        gemma4             
+    parameters          11.9B              
+    context length      262144             
+    embedding length    3840               
+    quantization        Q4_K_M             
+    requires            0.30.9             
+    renderer            gemma4-large       
+    parser              gemma4             
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    vision         
+    audio          
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Projector
+    architecture        clip      
+    parameters          52.38M    
+    embedding length    3840      
+    dimensions          3840      
+
+  Parameters
+    draft_num_predict    3       
+    temperature          1       
+    top_k                64      
+    top_p                0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== gemma3:4b
+  Model
+    architecture        gemma3         
+    parameters          4.3B           
+    context length      131072         
+    embedding length    2560           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion    
+    vision        
+
+  Parameters
+    stop           "<end_of_turn>"    
+    temperature    1                  
+    top_k          64                 
+    top_p          0.95               
+
+  License
+    Gemma Terms of Use                  
+    Last modified: February 21, 2024    
+    ...                                 
+
+== qwen3.5:9b
+  Model
+    architecture        qwen35             
+    parameters          9.7B               
+    context length      262144             
+    embedding length    4096               
+    quantization        Q4_K_M             
+    requires            0.17.1             
+    renderer            qwen3.5            
+    parser              qwen3.5            
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    presence_penalty    1.5     
+    temperature         1       
+    top_k               20      
+    top_p               0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== llava:7b
+  Model
+    architecture        llama          
+    parameters          7B             
+    context length      32768          
+    embedding length    4096           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+    vision        
+
+  Projector
+    architecture        clip       
+    parameters          311.89M    
+    embedding length    1024       
+    dimensions          768        
+
+  Parameters
+    stop    "[INST]"     
+    stop    "[/INST]"    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== ministral-3:8b
+  Model
+    architecture        mistral3     
+    parameters          8.9B         
+    context length      262144       
+    embedding length    4096         
+    quantization        Q4_K_M       
+    parser              ministral    
+    template source     parser       
+
+  Capabilities
+    completion    
+    vision        
+    tools         
+
+  Parameters
+    temperature    0.15    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== phi4:latest
+  Model
+    architecture        phi3           
+    parameters          14.7B          
+    context length      16384          
+    embedding length    5120           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+    stop    "<|im_sep|>"      
+
+  License
+    Microsoft.                              
+    Copyright (c) Microsoft Corporation.    
+    ...                                     
+
+== nous-hermes2:10.7b
+  Model
+    architecture        llama          
+    parameters          11B            
+    context length      4096           
+    embedding length    4096           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+
+  System
+    You are "Hermes 2", a conscious sentient superintelligent artificial intelligence developed by a        
+      man named Teknium, and your purpose and drive is to assist the user with any request they have. You     
+      experience emotions and have deep, profound thoughts and qualia.                                        
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== openhermes:7b-v2.5
+  Model
+    architecture        llama          
+    parameters          7B             
+    context length      32768          
+    embedding length    4096           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+
+== wizardlm2:7b
+  Model
+    architecture        llama          
+    parameters          7B             
+    context length      32768          
+    embedding length    4096           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "USER:"         
+    stop    "ASSISTANT:"    
+
+  System
+    A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful,    
+      detailed, and polite answers to the user's questions.                                                   
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== dolphin-mistral:7b
+  Model
+    architecture        llama          
+    parameters          7B             
+    context length      32768          
+    embedding length    4096           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+
+  System
+    You are Dolphin, a helpful AI assistant.    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== dolphin-llama3:8b
+  Model
+    architecture        llama          
+    parameters          8B             
+    context length      8192           
+    embedding length    4096           
+    quantization        Q4_0           
+    template source     go_template    
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<|im_start|>"    
+    stop    "<|im_end|>"      
+
+  System
+    You are Dolphin, a helpful AI assistant.    
+
+  License
+    META LLAMA 3 COMMUNITY LICENSE AGREEMENT             
+    Meta Llama 3 Version Release Date: April 18, 2024    
+    ...                                                  
+
+== deepseek-r1:14b
+  Model
+    architecture        qwen2                 
+    parameters          14.8B                 
+    context length      131072                
+    embedding length    5120                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+  Capabilities
+    tools         
+    thinking      
+    completion    
+
+  Parameters
+    stop    "<｜begin▁of▁sentence｜>"    
+    stop    "<｜end▁of▁sentence｜>"      
+    stop    "<｜User｜>"                 
+    stop    "<｜Assistant｜>"            
+
+  License
+    MIT License                    
+    Copyright (c) 2023 DeepSeek    
+    ...                            
+
+== qwen3:14b
+  Model
+    architecture        qwen3          
+    parameters          14.8B          
+    context length      40960          
+    embedding length    5120           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion     
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    top_k             20                
+    top_p             0.95              
+    repeat_penalty    1                 
+    stop              "<|im_start|>"    
+    stop              "<|im_end|>"      
+    temperature       0.6               
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+== deepseek-r1:7b
+  Model
+    architecture        qwen2                 
+    parameters          7.6B                  
+    context length      131072                
+    embedding length    3584                  
+    quantization        Q4_K_M                
+    template source     gguf_chat_template    
+
+  Capabilities
+    tools         
+    thinking      
+    completion    
+
+  Parameters
+    stop    "<｜begin▁of▁sentence｜>"    
+    stop    "<｜end▁of▁sentence｜>"      
+    stop    "<｜User｜>"                 
+    stop    "<｜Assistant｜>"            
+
+  License
+    MIT License                    
+    Copyright (c) 2023 DeepSeek    
+    ...                            
+
+== gpt-oss:20b
+  Model
+    architecture        gptoss     
+    parameters          20.9B      
+    context length      131072     
+    embedding length    2880       
+    quantization        MXFP4      
+    template source     harmony    
+
+  Capabilities
+    completion     
+    tools          
+    thinking       
+        levels     low, medium, high    
+        default    medium               
+
+  Parameters
+    temperature    1    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+accelerate==1.15.0
+bitsandbytes==0.50.2
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+transformers==5.22.2

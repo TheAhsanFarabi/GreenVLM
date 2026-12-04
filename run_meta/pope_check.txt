@@ -1,0 +1,16 @@
+capped/OpenGVLab_InternVL3-8B-hf/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 750, 'ChartQA': 750, 'COCO': 750, 'POPE': 738}
+capped/gemma4_12b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 745, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+capped/llava_7b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 745, 'ChartQA': 740, 'COCO': 750, 'POPE': 750}
+capped/minicpm-v_8b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 750, 'ChartQA': 750, 'COCO': 749, 'POPE': 750}
+capped/ministral-3_8b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 746, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+capped/qwen3-vl_2b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 749, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+capped/qwen3-vl_4b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 750, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+capped/qwen3-vl_8b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 749, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+uncapped/OpenGVLab_InternVL3-8B-hf/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 750, 'ChartQA': 750, 'COCO': 750, 'POPE': 738}
+uncapped/gemma4_12b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 745, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+uncapped/llava_7b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 745, 'ChartQA': 740, 'COCO': 750, 'POPE': 750}
+uncapped/minicpm-v_8b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 750, 'ChartQA': 750, 'COCO': 749, 'POPE': 750}
+uncapped/ministral-3_8b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 746, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+uncapped/qwen3-vl_2b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 749, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+uncapped/qwen3-vl_4b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 750, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}
+uncapped/qwen3-vl_8b/checkpoint.jsonl | POPE {} | gt_yes 0 | empty 0 | other {'DocVQA': 749, 'ChartQA': 750, 'COCO': 750, 'POPE': 750}

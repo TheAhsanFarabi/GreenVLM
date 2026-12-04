@@ -1,0 +1,100 @@
+  [224x224] COCO     | Acc: 45.7 toks  | See:   8.0J ( 8.3%) | Speak: 87.4J | Total:  95.4J
+  [448x448] COCO     | Acc: 48.2 toks  | See:  20.0J (17.8%) | Speak: 92.5J | Total: 112.5J
+  [896x896] COCO     | Acc: 49.7 toks  | See:  71.9J (43.1%) | Speak: 94.9J | Total: 166.8J
+
+[✓] Saved JSON results to 'results/v3/uncapped/ministral-3_8b/benchmark_results.json'
+[✓] Saved publication figure to 'results/v3/uncapped/ministral-3_8b/phase_transition_and_pareto.png'
+############## DONE: ministral-3:8b ##############
+
+############## MODEL: minicpm-v:8b  (backend=ollama) -> results/v3/uncapped/minicpm-v_8b ##############
+findfont: Failed to find font weight semibold for Liberation Sans, now using 700.
+======================================================================================
+  GreenVLM: The Illusion of 'Free' Vision in Real-World Multimodal Tasks
+======================================================================================
+Model       : minicpm-v:8b  (backend=ollama)
+Tasks       : ['DocVQA', 'ChartQA', 'POPE', 'COCO']
+Resolutions : ['224x224', '448x448', '896x896']
+Max tokens  : -1 (uniform, greedy temp=0)
+======================================================================================
+[*] Resume: loaded 2249 completed inferences from 'results/v3/uncapped/minicpm-v_8b/checkpoint.jsonl'.
+
+>>> Running Benchmark on Task: DOCVQA (250 samples)...
+  [224x224] DocVQA   | Acc: 36.74%     | See:   9.3J (21.9%) | Speak: 33.2J | Total:  42.5J
+  [448x448] DocVQA   | Acc: 50.98%     | See:   9.1J (55.4%) | Speak:  7.4J | Total:  16.5J
+  [896x896] DocVQA   | Acc: 85.09%     | See:  50.8J (85.1%) | Speak:  8.9J | Total:  59.6J
+
+>>> Running Benchmark on Task: CHARTQA (250 samples)...
+  [224x224] ChartQA  | Acc: 53.60%     | See:  11.7J (72.7%) | Speak:  4.4J | Total:  16.1J
+  [448x448] ChartQA  | Acc: 65.60%     | See:  11.3J (72.0%) | Speak:  4.4J | Total:  15.7J
+  [896x896] ChartQA  | Acc: 78.40%     | See:  57.8J (92.1%) | Speak:  4.9J | Total:  62.8J
+
+>>> Running Benchmark on Task: POPE (250 samples)...
+[*] Warming up model (loading into GPU memory)...
+[✓] Warmup complete.
+  [224x224] POPE     | Acc: 84.00%     | See:  10.8J (78.1%) | Speak:  3.0J | Total:  13.8J
+  [448x448] POPE     | Acc: 84.80%     | See:  10.4J (77.9%) | Speak:  2.9J | Total:  13.3J
+  [896x896] POPE     | Acc: 87.20%     | See:  48.3J (94.1%) | Speak:  3.0J | Total:  51.3J
+
+>>> Running Benchmark on Task: COCO (250 samples)...
+    [Error] Sample 76 failed: HTTP Error 500: Internal Server Error
+  [224x224] COCO     | Acc: 210.5 toks | See:  11.0J ( 3.1%) | Speak: 343.6J | Total: 354.6J
+  [448x448] COCO     | Acc: 242.0 toks | See:  10.6J ( 2.6%) | Speak: 393.4J | Total: 404.0J
+  [896x896] COCO     | Acc: 231.2 toks | See:  49.5J (11.7%) | Speak: 373.4J | Total: 422.9J
+
+[✓] Saved JSON results to 'results/v3/uncapped/minicpm-v_8b/benchmark_results.json'
+[✓] Saved publication figure to 'results/v3/uncapped/minicpm-v_8b/phase_transition_and_pareto.png'
+############## DONE: minicpm-v:8b ##############
+
+############## MODEL: OpenGVLab/InternVL3-8B-hf  (backend=hf) -> results/v3/uncapped/OpenGVLab_InternVL3-8B-hf ##############
+======================================================================================
+  GreenVLM: The Illusion of 'Free' Vision in Real-World Multimodal Tasks
+======================================================================================
+Model       : OpenGVLab/InternVL3-8B-hf  (backend=hf)
+Tasks       : ['DocVQA', 'ChartQA', 'POPE', 'COCO']
+Resolutions : ['224x224', '448x448', '896x896']
+Max tokens  : -1 (uniform, greedy temp=0)
+======================================================================================
+[*] Resume: loaded 2250 completed inferences from 'results/v3/uncapped/OpenGVLab_InternVL3-8B-hf/checkpoint.jsonl'.
+
+>>> Running Benchmark on Task: DOCVQA (250 samples)...
+  [224x224] DocVQA   | Acc: 39.85%     | See:  23.4J (63.9%) | Speak: 13.2J | Total:  36.6J
+  [448x448] DocVQA   | Acc: 71.18%     | See:  22.8J (68.6%) | Speak: 10.5J | Total:  33.2J
+  [896x896] DocVQA   | Acc: 89.34%     | See:  70.8J (86.5%) | Speak: 11.0J | Total:  81.8J
+
+>>> Running Benchmark on Task: CHARTQA (250 samples)...
+  [224x224] ChartQA  | Acc: 67.60%     | See:  26.4J (81.6%) | Speak:  5.9J | Total:  32.3J
+  [448x448] ChartQA  | Acc: 82.00%     | See:  26.0J (82.6%) | Speak:  5.5J | Total:  31.5J
+  [896x896] ChartQA  | Acc: 86.40%     | See:  76.8J (92.9%) | Speak:  5.9J | Total:  82.6J
+
+>>> Running Benchmark on Task: POPE (250 samples)...
+[*] Warming up model (loading into GPU memory)...
+[!] Warmup skipped: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 1 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 2 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 3 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 4 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 5 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 6 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 7 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 8 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 9 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 10 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.16 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 11 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.16 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+    [Error] Sample 12 failed: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 0 has a total capacity of 15.47 GiB of which 3.17 GiB is free. Process 344043 has 6.46 GiB memory in use. Process 349306 has 5.40 GiB memory in use. Including non-PyTorch memory, this process has 128.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+Loading weights:   0%|          | 0/781 [00:00<?, ?it/s]Loading weights:   0%|          | 1/781 [00:00<06:04,  2.14it/s]Loading weights:   0%|          | 2/781 [00:01<12:31,  1.04it/s]Loading weights:   1%|          | 4/781 [00:02<07:38,  1.69it/s]Loading weights:   1%|          | 5/781 [00:02<06:08,  2.11it/s]Loading weights:   1%|          | 6/781 [00:03<05:37,  2.30it/s]Loading weights:   1%|▏         | 10/781 [00:03<02:16,  5.63it/s]Loading weights:   2%|▏         | 16/781 [00:03<01:25,  8.99it/s]Loading weights:   2%|▏         | 18/781 [00:04<02:05,  6.10it/s]Loading weights:   3%|▎         | 22/781 [00:04<01:28,  8.61it/s]Loading weights:   4%|▎         | 28/781 [00:04<01:11, 10.51it/s]Loading weights:   4%|▍         | 30/781 [00:05<01:55,  6.49it/s]Loading weights:   5%|▍         | 36/781 [00:05<01:14, 10.03it/s]Loading weights:   5%|▌         | 40/781 [00:06<01:13, 10.13it/s]Loading weights:   5%|▌         | 42/781 [00:07<01:55,  6.38it/s]Loading weights:   6%|▌         | 48/781 [00:07<01:15,  9.66it/s]Loading weights:   7%|▋         | 52/781 [00:07<01:13,  9.89it/s]Loading weights:   7%|▋         | 54/781 [00:08<01:49,  6.62it/s]Loading weights:   8%|▊         | 60/781 [00:08<01:08, 10.51it/s]Loading weights:   8%|▊         | 64/781 [00:08<01:07, 10.55it/s]Loading weights:   9%|▊         | 67/781 [00:09<01:35,  7.48it/s]Loading weights:  10%|▉         | 76/781 [00:10<01:08, 10.36it/s]Loading weights:  10%|▉         | 78/781 [00:10<01:30,  7.73it/s]Loading weights:  10%|█         | 82/781 [00:11<01:10,  9.97it/s]Loading weights:  11%|█▏        | 88/781 [00:11<00:54, 12.63it/s]Loading weights:  12%|█▏        | 91/781 [00:11<01:06, 10.39it/s]Loading weights:  13%|█▎        | 100/781 [00:12<00:43, 15.66it/s]Loading weights:  13%|█▎        | 103/781 [00:12<00:49, 13.70it/s]Loading weights:  14%|█▍        | 112/781 [00:12<00:30, 21.88it/s]Loading weights:  15%|█▍        | 116/781 [00:12<00:28, 23.24it/s]Loading weights:  16%|█▌        | 125/781 [00:12<00:21, 30.72it/s]Loading weights:  17%|█▋        | 136/781 [00:12<00:15, 40.74it/s]Loading weights:  18%|█▊        | 142/781 [00:13<00:15, 42.09it/s]Loading weights:  19%|█▉        | 149/781 [00:13<00:13, 45.24it/s]Loading weights:  20%|██        | 160/781 [00:13<00:11, 54.58it/s]Loading weights:  21%|██▏       | 167/781 [00:13<00:11, 54.68it/s]Loading weights:  22%|██▏       | 173/781 [00:13<00:11, 52.28it/s]Loading weights:  24%|██▎       | 184/781 [00:13<00:10, 58.27it/s]Loading weights:  24%|██▍       | 190/781 [00:13<00:10, 54.24it/s]Loading weights:  25%|██▌       | 197/781 [00:14<00:10, 54.43it/s]Loading weights:  27%|██▋       | 208/781 [00:14<00:09, 60.81it/s]Loading weights:  28%|██▊       | 215/781 [00:14<00:09, 58.28it/s]Loading weights:  28%|██▊       | 221/781 [00:14<00:10, 54.10it/s]Loading weights:  30%|██▉       | 232/781 [00:14<00:09, 60.53it/s]Loading weights:  31%|███       | 239/781 [00:14<00:09, 57.48it/s]Loading weights:  31%|███▏      | 245/781 [00:14<00:09, 53.98it/s]Loading weights:  33%|███▎      | 256/781 [00:15<00:08, 59.94it/s]Loading weights:  34%|███▎      | 262/781 [00:15<00:09, 54.20it/s]Loading weights:  34%|███▍      | 269/781 [00:15<00:09, 52.59it/s]Loading weights:  35%|███▌      | 276/781 [00:15<00:09, 55.56it/s]Loading weights:  36%|███▌      | 282/781 [00:15<00:10, 47.87it/s]Loading weights:  38%|███▊      | 293/781 [00:15<00:08, 56.62it/s]Loading weights:  39%|███▉      | 304/781 [00:15<00:07, 63.21it/s]Loading weights:  40%|███▉      | 311/781 [00:15<00:07, 60.85it/s]Loading weights:  41%|████      | 318/781 [00:16<00:08, 52.49it/s]Loading weights:  42%|████▏     | 329/781 [00:16<00:07, 59.67it/s]Loading weights:  44%|████▍     | 343/781 [00:16<00:05, 77.16it/s]Loading weights:  59%|█████▊    | 457/781 [00:16<00:00, 331.68it/s]Loading weights:  74%|███████▍  | 581/781 [00:16<00:00, 559.45it/s]Loading weights:  91%|█████████ | 707/781 [00:16<00:00, 740.03it/s]Loading weights: 100%|██████████| 781/781 [00:16<00:00, 46.50it/s] 
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+findfont: Failed to find font weight semibold for Liberation Sans, now using 700.
+  [224x224] POPE     | Acc: 87.82%     | See:  26.7J (89.6%) | Speak:  3.1J | Total:  29.8J
+  [448x448] POPE     | Acc: 87.60%     | See:  23.9J (89.5%) | Speak:  2.8J | Total:  26.7J
+  [896x896] POPE     | Acc: 87.20%     | See:  65.5J (96.0%) | Speak:  2.7J | Total:  68.2J
+
+>>> Running Benchmark on Task: COCO (250 samples)...
+  [224x224] COCO     | Acc: 43.7 toks  | See:  25.3J (21.4%) | Speak: 92.9J | Total: 118.3J
+  [448x448] COCO     | Acc: 44.6 toks  | See:  24.9J (21.1%) | Speak: 93.2J | Total: 118.1J
+  [896x896] COCO     | Acc: 45.1 toks  | See:  69.8J (43.6%) | Speak: 90.2J | Total: 160.0J
+
+[✓] Saved JSON results to 'results/v3/uncapped/OpenGVLab_InternVL3-8B-hf/benchmark_results.json'
+[✓] Saved publication figure to 'results/v3/uncapped/OpenGVLab_InternVL3-8B-hf/phase_transition_and_pareto.png'
+############## DONE: OpenGVLab/InternVL3-8B-hf ##############
+
+ALL_MODELS_COMPLETE

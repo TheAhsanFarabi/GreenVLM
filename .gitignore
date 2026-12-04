@@ -19,3 +19,8 @@ venv/
 agy.txt
 scratch/
 *.log
+
+# Tidy: archived material, logs, and large per-sample checkpoints
+archive/
+logs/
+*.jsonl
