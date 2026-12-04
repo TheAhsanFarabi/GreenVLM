@@ -14,6 +14,7 @@ Usage:
 import os
 import sys
 import json
+import random
 import hashlib
 import argparse
 import datasets
@@ -47,6 +48,9 @@ def download_task_samples(task: str, target_count: int, output_dir: str):
         ds = datasets.load_dataset(cfg["path"], cfg["name"], split=cfg["split"], streaming=True)
     else:
         ds = datasets.load_dataset(cfg["path"], split=cfg["split"], streaming=True)
+
+    if task == "POPE":
+        return _download_pope_balanced(ds, cfg, target_count, task_dir)
 
     samples, seen, count = [], set(), 0
     for row in ds:
@@ -87,6 +91,60 @@ def download_task_samples(task: str, target_count: int, output_dir: str):
         print(f"    [!] {task}: only {count} unique images available in the split.")
     return samples
 
+
+def _download_pope_balanced(ds, cfg, target_count, task_dir):
+    """POPE sampler with a label-balanced design: ~50% 'yes' / 50% 'no', and a
+    DIFFERENT unique image for every question. POPE ships ~6 probes per image with a
+    skewed yes/no mix; taking the first probe per image biases the label distribution
+    (which inflates precision/accuracy). Here we keep at most one probe per image and
+    cap each label at target_count/2 so the final set is balanced and image-disjoint."""
+    half = target_count // 2
+    need = {"yes": target_count - half, "no": half}  # 50/50 (odd -> one extra 'yes')
+    counts = {"yes": 0, "no": 0}
+    used_images = set()
+    samples, idx = [], 0
+
+    for row in ds:
+        if counts["yes"] >= need["yes"] and counts["no"] >= need["no"]:
+            break
+        img = row.get(cfg["img"])
+        if img is None:
+            continue
+        if img.mode != "RGB":
+            img = img.convert("RGB")
+        h = hashlib.md5(img.tobytes()).hexdigest()
+        if h in used_images:          # one question per unique image
+            continue
+        q = row.get(cfg["q"])
+        ans = str(row.get(cfg["gt"]) or "").strip().lower()
+        if not q or ans not in ("yes", "no"):
+            continue
+        if counts[ans] >= need[ans]:  # that label is already full
+            continue
+
+        used_images.add(h)
+        path = os.path.join(task_dir, f"{cfg['prefix']}_{idx:03d}.png")
+        img.save(path)
+        samples.append({"id": idx, "task": "POPE", "image_path": path,
+                        "question": q, "ground_truth": [ans]})
+        counts[ans] += 1
+        idx += 1
+        if idx % 25 == 0:
+            print(f"    [POPE] {idx}/{target_count}  (yes={counts['yes']} no={counts['no']})")
+
+    # Interleave labels (deterministic) and renumber ids so any prefix of the set is
+    # ~balanced — avoids a "first 125 all yes" ordering artifact and keeps partial runs fair.
+    random.Random(42).shuffle(samples)
+    for i, s in enumerate(samples):
+        s["id"] = i
+
+    print(f"    [POPE] balanced set: yes={counts['yes']} no={counts['no']} total={len(samples)} "
+          f"(all images distinct, labels interleaved)")
+    if len(samples) < target_count:
+        print(f"    [!] POPE: only {len(samples)} balanced unique-image samples available.")
+    return samples
+
+
 def main():
     parser = argparse.ArgumentParser(description="Download benchmarks for GreenVLM")
     parser.add_argument("--samples", type=int, default=25, help="Number of samples per task (default: 25)")
@@ -99,11 +157,20 @@ def main():
         samples = download_task_samples(t, args.samples, args.output)
         all_meta[t] = samples
 
+    # Merge into any existing metadata so re-pulling a single task (e.g. POPE) does
+    # not drop the others already cached in this directory.
     meta_file = os.path.join(args.output, "metadata.json")
+    merged = {}
+    if os.path.exists(meta_file):
+        try:
+            merged = json.load(open(meta_file))
+        except Exception:
+            merged = {}
+    merged.update(all_meta)
     with open(meta_file, "w") as f:
-        json.dump(all_meta, f, indent=2)
+        json.dump(merged, f, indent=2)
 
-    print(f"\n[✓] Successfully cached datasets to '{args.output}/'")
+    print(f"\n[✓] Cached tasks {args.tasks} to '{args.output}/' (metadata merged).")
 
 if __name__ == "__main__":
     main()

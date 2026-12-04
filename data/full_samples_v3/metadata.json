@@ -4659,8 +4659,8 @@
     {
       "id": 0,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_000.png",
-      "question": "Is there a snowboard in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_044.png",
+      "question": "Is there a truck in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -4668,8 +4668,8 @@
     {
       "id": 1,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_001.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_098.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -4677,16 +4677,16 @@
     {
       "id": 2,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_002.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_184.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 3,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_003.png",
+      "image_path": "data/full_samples_v3/pope/pope_123.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -4695,8 +4695,8 @@
     {
       "id": 4,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_004.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_121.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -4704,41 +4704,14 @@
     {
       "id": 5,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_005.png",
-      "question": "Is there a dog in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_167.png",
+      "question": "Is there a toilet in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 6,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_006.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 7,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_007.png",
-      "question": "Is there a tv in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 8,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_008.png",
-      "question": "Is there a backpack in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 9,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_009.png",
       "question": "Is there a bird in the image?",
@@ -4747,9 +4720,36 @@
       ]
     },
     {
+      "id": 7,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_176.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 8,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_197.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 9,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_113.png",
+      "question": "Is there a cake in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
       "id": 10,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_010.png",
+      "image_path": "data/full_samples_v3/pope/pope_003.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -4758,41 +4758,14 @@
     {
       "id": 11,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_011.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_051.png",
+      "question": "Is there a baseball glove in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
       "id": 12,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_012.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 13,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_013.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 14,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_014.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 15,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_015.png",
       "question": "Is there a knife in the image?",
@@ -4801,52 +4774,43 @@
       ]
     },
     {
-      "id": 16,
+      "id": 13,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_016.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 17,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_017.png",
-      "question": "Is there a baseball glove in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 18,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_018.png",
+      "image_path": "data/full_samples_v3/pope/pope_089.png",
       "question": "Is there a sink in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 19,
+      "id": 14,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_019.png",
+      "image_path": "data/full_samples_v3/pope/pope_209.png",
+      "question": "Is there a handbag in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 15,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_085.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 20,
+      "id": 16,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_020.png",
-      "question": "Is there a bowl in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_115.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 21,
+      "id": 17,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_021.png",
       "question": "Is there a bed in the image?",
@@ -4855,70 +4819,52 @@
       ]
     },
     {
+      "id": 18,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_103.png",
+      "question": "Is there a couch in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 19,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_105.png",
+      "question": "Is there a bowl in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 20,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_200.png",
+      "question": "Is there a skis in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 21,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_243.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
       "id": 22,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_022.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_061.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
       "id": 23,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_023.png",
-      "question": "Is there a sink in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 24,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_024.png",
-      "question": "Is there a truck in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 25,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_025.png",
-      "question": "Is there a backpack in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 26,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_026.png",
-      "question": "Is there a tv in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 27,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_027.png",
-      "question": "Is there a truck in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 28,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_028.png",
-      "question": "Is there a dog in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 29,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_029.png",
       "question": "Is there a sink in the image?",
@@ -4927,142 +4873,34 @@
       ]
     },
     {
-      "id": 30,
+      "id": 24,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_030.png",
+      "image_path": "data/full_samples_v3/pope/pope_126.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
-      "id": 31,
+      "id": 25,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_031.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 32,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_032.png",
-      "question": "Is there a laptop in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 33,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_033.png",
-      "question": "Is there a snowboard in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 34,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_034.png",
-      "question": "Is there a bird in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 35,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_035.png",
-      "question": "Is there a dog in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 36,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_036.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 37,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_037.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 38,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_038.png",
-      "question": "Is there a tv in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 39,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_039.png",
-      "question": "Is there a tv in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 40,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_040.png",
+      "image_path": "data/full_samples_v3/pope/pope_222.png",
       "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
-      "id": 41,
+      "id": 26,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_041.png",
-      "question": "Is there a traffic light in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 42,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_042.png",
+      "image_path": "data/full_samples_v3/pope/pope_072.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 43,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_043.png",
-      "question": "Is there a car in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 44,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_044.png",
-      "question": "Is there a truck in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 45,
+      "id": 27,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_045.png",
       "question": "Is there a backpack in the image?",
@@ -5071,18 +4909,180 @@
       ]
     },
     {
-      "id": 46,
+      "id": 28,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_046.png",
-      "question": "Is there a couch in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_174.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 29,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_213.png",
+      "question": "Is there a traffic light in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 30,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_104.png",
+      "question": "Is there a snowboard in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
+      "id": 31,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_095.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 32,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_066.png",
+      "question": "Is there a backpack in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 33,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_164.png",
+      "question": "Is there a spoon in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 34,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_248.png",
+      "question": "Is there a skis in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 35,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_199.png",
+      "question": "Is there a bottle in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 36,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_078.png",
+      "question": "Is there a chair in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 37,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_079.png",
+      "question": "Is there a dog in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 38,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_012.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 39,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_196.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 40,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_149.png",
+      "question": "Is there a frisbee in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 41,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_027.png",
+      "question": "Is there a truck in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 42,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_081.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 43,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_099.png",
+      "question": "Is there a backpack in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 44,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_234.png",
+      "question": "Is there a skis in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 45,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_010.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 46,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_133.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
       "id": 47,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_047.png",
+      "image_path": "data/full_samples_v3/pope/pope_124.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -5091,8 +5091,8 @@
     {
       "id": 48,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_048.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_042.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5100,17 +5100,17 @@
     {
       "id": 49,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_049.png",
-      "question": "Is there a banana in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_223.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 50,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_050.png",
-      "question": "Is there a vase in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_111.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5118,14 +5118,41 @@
     {
       "id": 51,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_051.png",
-      "question": "Is there a baseball glove in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_120.png",
+      "question": "Is there a banana in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
       "id": 52,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_153.png",
+      "question": "Is there a bowl in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 53,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_130.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 54,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_004.png",
+      "question": "Is there a traffic light in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 55,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_052.png",
       "question": "Is there a person in the image?",
@@ -5134,46 +5161,19 @@
       ]
     },
     {
-      "id": 53,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_053.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 54,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_054.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 55,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_055.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
       "id": 56,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_056.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_241.png",
+      "question": "Is there a cup in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 57,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_057.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_073.png",
+      "question": "Is there a chair in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5181,17 +5181,17 @@
     {
       "id": 58,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_058.png",
+      "image_path": "data/full_samples_v3/pope/pope_218.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 59,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_059.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_005.png",
+      "question": "Is there a dog in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5208,44 +5208,44 @@
     {
       "id": 61,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_061.png",
+      "image_path": "data/full_samples_v3/pope/pope_135.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 62,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_062.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_138.png",
+      "question": "Is there a truck in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 63,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_063.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_125.png",
+      "question": "Is there a sink in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 64,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_064.png",
-      "question": "Is there a spoon in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_231.png",
+      "question": "Is there a cup in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 65,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_065.png",
-      "question": "Is there a sink in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_030.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5253,17 +5253,17 @@
     {
       "id": 66,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_066.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_204.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 67,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_067.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_046.png",
+      "question": "Is there a couch in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5271,17 +5271,17 @@
     {
       "id": 68,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_068.png",
+      "image_path": "data/full_samples_v3/pope/pope_221.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 69,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_069.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_002.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5289,329 +5289,32 @@
     {
       "id": 70,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_070.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_156.png",
+      "question": "Is there a cup in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 71,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_071.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_159.png",
+      "question": "Is there a cup in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 72,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_072.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_202.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 73,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_073.png",
-      "question": "Is there a chair in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 74,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_074.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 75,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_075.png",
-      "question": "Is there a baseball glove in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 76,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_076.png",
-      "question": "Is there a snowboard in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 77,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_077.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 78,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_078.png",
-      "question": "Is there a chair in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 79,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_079.png",
-      "question": "Is there a dog in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 80,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_080.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 81,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_081.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 82,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_082.png",
-      "question": "Is there a bird in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 83,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_083.png",
-      "question": "Is there a backpack in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 84,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_084.png",
-      "question": "Is there a vase in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 85,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_085.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 86,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_086.png",
-      "question": "Is there a tv in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 87,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_087.png",
-      "question": "Is there a chair in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 88,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_088.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 89,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_089.png",
-      "question": "Is there a sink in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 90,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_090.png",
-      "question": "Is there a truck in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 91,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_091.png",
-      "question": "Is there a traffic light in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 92,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_092.png",
-      "question": "Is there a dog in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 93,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_093.png",
-      "question": "Is there a spoon in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 94,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_094.png",
-      "question": "Is there a dog in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 95,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_095.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 96,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_096.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 97,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_097.png",
-      "question": "Is there a sink in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 98,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_098.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 99,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_099.png",
-      "question": "Is there a backpack in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 100,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_100.png",
-      "question": "Is there a tv in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 101,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_101.png",
-      "question": "Is there a motorcycle in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 102,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_102.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 103,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_103.png",
-      "question": "Is there a couch in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 104,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_104.png",
-      "question": "Is there a snowboard in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 105,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_105.png",
-      "question": "Is there a bowl in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 106,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_106.png",
       "question": "Is there a spoon in the image?",
@@ -5620,142 +5323,214 @@
       ]
     },
     {
-      "id": 107,
+      "id": 74,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_107.png",
+      "image_path": "data/full_samples_v3/pope/pope_152.png",
+      "question": "Is there a bottle in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 75,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_249.png",
+      "question": "Is there a baseball bat in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 76,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_047.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 108,
+      "id": 77,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_108.png",
-      "question": "Is there a person in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 109,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_109.png",
+      "image_path": "data/full_samples_v3/pope/pope_211.png",
       "question": "Is there a traffic light in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
-      "id": 110,
+      "id": 78,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_110.png",
+      "image_path": "data/full_samples_v3/pope/pope_171.png",
+      "question": "Is there an oven in the imange?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 79,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_077.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 111,
+      "id": 80,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_111.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_084.png",
+      "question": "Is there a vase in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 112,
+      "id": 81,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_112.png",
-      "question": "Is there a tie in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 113,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_113.png",
-      "question": "Is there a cake in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 114,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_114.png",
-      "question": "Is there a backpack in the image?",
-      "ground_truth": [
-        "yes"
-      ]
-    },
-    {
-      "id": 115,
-      "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_115.png",
+      "image_path": "data/full_samples_v3/pope/pope_038.png",
       "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 116,
+      "id": 82,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_116.png",
+      "image_path": "data/full_samples_v3/pope/pope_157.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 83,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_013.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 117,
+      "id": 84,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_117.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_201.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
-      "id": 118,
+      "id": 85,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_118.png",
+      "image_path": "data/full_samples_v3/pope/pope_235.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
-      "id": 119,
+      "id": 86,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_119.png",
+      "image_path": "data/full_samples_v3/pope/pope_064.png",
       "question": "Is there a spoon in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 120,
+      "id": 87,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_120.png",
-      "question": "Is there a banana in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_033.png",
+      "question": "Is there a snowboard in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 121,
+      "id": 88,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_121.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_000.png",
+      "question": "Is there a snowboard in the image?",
       "ground_truth": [
         "yes"
       ]
     },
     {
-      "id": 122,
+      "id": 89,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_180.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 90,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_168.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 91,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_203.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 92,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_037.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 93,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_100.png",
+      "question": "Is there a tv in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 94,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_182.png",
+      "question": "Is there a skis in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 95,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_082.png",
+      "question": "Is there a bird in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 96,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_034.png",
+      "question": "Is there a bird in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 97,
       "task": "POPE",
       "image_path": "data/full_samples_v3/pope/pope_122.png",
       "question": "Is there a chair in the image?",
@@ -5764,28 +5539,253 @@
       ]
     },
     {
-      "id": 123,
+      "id": 98,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_123.png",
+      "image_path": "data/full_samples_v3/pope/pope_224.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 99,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_227.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 100,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_119.png",
+      "question": "Is there a spoon in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 101,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_128.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 102,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_216.png",
+      "question": "Is there a chair in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 103,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_212.png",
+      "question": "Is there a bowl in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 104,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_245.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 105,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_032.png",
+      "question": "Is there a laptop in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 106,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_131.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 107,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_172.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 108,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_112.png",
+      "question": "Is there a tie in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 109,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_048.png",
+      "question": "Is there a chair in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 110,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_220.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 111,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_146.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 112,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_076.png",
+      "question": "Is there a snowboard in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 113,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_219.png",
+      "question": "Is there a tv in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 114,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_210.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 115,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_238.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 116,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_239.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 117,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_140.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 118,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_019.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
+      ]
+    },
+    {
+      "id": 119,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_148.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 120,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_110.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ]
+    },
+    {
+      "id": 121,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_225.png",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 122,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_187.png",
+      "question": "Is there a dining table in the image?",
+      "ground_truth": [
+        "no"
+      ]
+    },
+    {
+      "id": 123,
+      "task": "POPE",
+      "image_path": "data/full_samples_v3/pope/pope_177.png",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
       ]
     },
     {
       "id": 124,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_124.png",
+      "image_path": "data/full_samples_v3/pope/pope_132.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 125,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_125.png",
-      "question": "Is there a toothbrush in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_065.png",
+      "question": "Is there a sink in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5793,44 +5793,44 @@
     {
       "id": 126,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_126.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_208.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 127,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_127.png",
-      "question": "Is there a toaster in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_215.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 128,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_128.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_181.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 129,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_129.png",
-      "question": "Is there a handbag in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_144.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 130,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_130.png",
-      "question": "Is there a dog in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_109.png",
+      "question": "Is there a traffic light in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5838,17 +5838,17 @@
     {
       "id": 131,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_131.png",
-      "question": "Is there a clock in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_134.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 132,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_132.png",
-      "question": "Is there a bottle in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_063.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5856,26 +5856,26 @@
     {
       "id": 133,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_133.png",
-      "question": "Is there a fire hydrant in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_242.png",
+      "question": "Is there a bottle in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 134,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_134.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_193.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 135,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_135.png",
-      "question": "Is there a boat in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_036.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5883,17 +5883,17 @@
     {
       "id": 136,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_136.png",
+      "image_path": "data/full_samples_v3/pope/pope_190.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 137,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_137.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_101.png",
+      "question": "Is there a motorcycle in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5901,35 +5901,35 @@
     {
       "id": 138,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_138.png",
-      "question": "Is there a car in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_127.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 139,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_139.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_185.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 140,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_140.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_145.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 141,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_141.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_054.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -5937,7 +5937,7 @@
     {
       "id": 142,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_142.png",
+      "image_path": "data/full_samples_v3/pope/pope_016.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -5946,16 +5946,16 @@
     {
       "id": 143,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_143.png",
-      "question": "Is there a keyboard in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_161.png",
+      "question": "Is there a bear in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 144,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_144.png",
+      "image_path": "data/full_samples_v3/pope/pope_102.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -5964,7 +5964,7 @@
     {
       "id": 145,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_145.png",
+      "image_path": "data/full_samples_v3/pope/pope_080.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -5973,26 +5973,26 @@
     {
       "id": 146,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_146.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_232.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 147,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_147.png",
-      "question": "Is there a motorcycle in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_175.png",
+      "question": "Is there a handbag in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 148,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_148.png",
-      "question": "Is there a sink in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_014.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6000,8 +6000,8 @@
     {
       "id": 149,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_149.png",
-      "question": "Is there a dog in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_083.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6009,26 +6009,26 @@
     {
       "id": 150,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_150.png",
-      "question": "Is there a vase in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_217.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 151,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_151.png",
-      "question": "Is there a teddy bear in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_142.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 152,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_152.png",
-      "question": "Is there a sink in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_069.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6036,17 +6036,17 @@
     {
       "id": 153,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_153.png",
-      "question": "Is there a broccoli in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_170.png",
+      "question": "Is there a skis in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 154,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_154.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_118.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6054,35 +6054,35 @@
     {
       "id": 155,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_155.png",
-      "question": "Is there a vase in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_165.png",
+      "question": "Is there a handbag in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 156,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_156.png",
-      "question": "Is there a pizza in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_244.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 157,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_157.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_136.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 158,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_158.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_043.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6090,17 +6090,17 @@
     {
       "id": 159,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_159.png",
-      "question": "Is there a bowl in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_155.png",
+      "question": "Is there a potted plant in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 160,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_160.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_018.png",
+      "question": "Is there a sink in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6108,8 +6108,8 @@
     {
       "id": 161,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_161.png",
-      "question": "Is there a teddy bear in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_068.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6117,8 +6117,8 @@
     {
       "id": 162,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_162.png",
-      "question": "Is there a motorcycle in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_053.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6126,8 +6126,8 @@
     {
       "id": 163,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_163.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_090.png",
+      "question": "Is there a truck in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6135,8 +6135,8 @@
     {
       "id": 164,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_164.png",
-      "question": "Is there a donut in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_094.png",
+      "question": "Is there a dog in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6144,8 +6144,8 @@
     {
       "id": 165,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_165.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_041.png",
+      "question": "Is there a traffic light in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6153,8 +6153,8 @@
     {
       "id": 166,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_166.png",
-      "question": "Is there a banana in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_093.png",
+      "question": "Is there a spoon in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6162,16 +6162,16 @@
     {
       "id": 167,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_167.png",
-      "question": "Is there a sink in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_162.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 168,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_168.png",
+      "image_path": "data/full_samples_v3/pope/pope_116.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -6180,26 +6180,26 @@
     {
       "id": 169,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_169.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_205.png",
+      "question": "Is there a potted plant in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 170,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_170.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_198.png",
+      "question": "Is there a potted plant in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 171,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_171.png",
-      "question": "Is there a spoon in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_025.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6207,26 +6207,26 @@
     {
       "id": 172,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_172.png",
+      "image_path": "data/full_samples_v3/pope/pope_237.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 173,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_173.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_191.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 174,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_174.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_074.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6234,8 +6234,8 @@
     {
       "id": 175,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_175.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_058.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6243,26 +6243,26 @@
     {
       "id": 176,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_176.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_169.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 177,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_177.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_192.png",
+      "question": "Is there a couch in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 178,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_178.png",
-      "question": "Is there a spoon in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_017.png",
+      "question": "Is there a baseball glove in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6270,7 +6270,7 @@
     {
       "id": 179,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_179.png",
+      "image_path": "data/full_samples_v3/pope/pope_049.png",
       "question": "Is there a banana in the image?",
       "ground_truth": [
         "yes"
@@ -6279,17 +6279,17 @@
     {
       "id": 180,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_180.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_147.png",
+      "question": "Is there a bicycle in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 181,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_181.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_092.png",
+      "question": "Is there a dog in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6297,26 +6297,26 @@
     {
       "id": 182,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_182.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_158.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 183,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_183.png",
-      "question": "Is there a bowl in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_160.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 184,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_184.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_075.png",
+      "question": "Is there a baseball glove in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6324,17 +6324,17 @@
     {
       "id": 185,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_185.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_141.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 186,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_186.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_020.png",
+      "question": "Is there a bowl in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6342,8 +6342,8 @@
     {
       "id": 187,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_187.png",
-      "question": "Is there a bowl in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_096.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6351,7 +6351,7 @@
     {
       "id": 188,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_188.png",
+      "image_path": "data/full_samples_v3/pope/pope_031.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -6360,17 +6360,17 @@
     {
       "id": 189,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_189.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_137.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 190,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_190.png",
-      "question": "Is there a pizza in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_117.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6378,17 +6378,17 @@
     {
       "id": 191,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_191.png",
+      "image_path": "data/full_samples_v3/pope/pope_186.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 192,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_192.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_011.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6396,8 +6396,8 @@
     {
       "id": 193,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_193.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_067.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6405,17 +6405,17 @@
     {
       "id": 194,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_194.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_226.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 195,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_195.png",
-      "question": "Is there a pizza in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_088.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6423,8 +6423,8 @@
     {
       "id": 196,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_196.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_091.png",
+      "question": "Is there a traffic light in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6432,8 +6432,8 @@
     {
       "id": 197,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_197.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_024.png",
+      "question": "Is there a truck in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6441,8 +6441,8 @@
     {
       "id": 198,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_198.png",
-      "question": "Is there a vase in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_097.png",
+      "question": "Is there a sink in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6450,26 +6450,26 @@
     {
       "id": 199,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_199.png",
-      "question": "Is there a refrigerator in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_230.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 200,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_200.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_240.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 201,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_201.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_086.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6477,26 +6477,26 @@
     {
       "id": 202,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_202.png",
+      "image_path": "data/full_samples_v3/pope/pope_195.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 203,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_203.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_229.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 204,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_204.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_039.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6504,17 +6504,17 @@
     {
       "id": 205,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_205.png",
-      "question": "Is there a vase in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_214.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 206,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_206.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_087.png",
+      "question": "Is there a chair in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6522,26 +6522,26 @@
     {
       "id": 207,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_207.png",
-      "question": "Is there a banana in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_233.png",
+      "question": "Is there a handbag in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 208,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_208.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_178.png",
+      "question": "Is there a bowl in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 209,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_209.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_040.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6549,26 +6549,26 @@
     {
       "id": 210,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_210.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_206.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 211,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_211.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_194.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 212,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_212.png",
-      "question": "Is there a spoon in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_001.png",
+      "question": "Is there a truck in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6576,17 +6576,17 @@
     {
       "id": 213,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_213.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_207.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 214,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_214.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_071.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6594,17 +6594,17 @@
     {
       "id": 215,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_215.png",
-      "question": "Is there a pizza in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_150.png",
+      "question": "Is there a potted plant in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 216,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_216.png",
-      "question": "Is there a clock in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_114.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6612,8 +6612,8 @@
     {
       "id": 217,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_217.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_056.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6621,8 +6621,8 @@
     {
       "id": 218,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_218.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_107.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6630,44 +6630,44 @@
     {
       "id": 219,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_219.png",
-      "question": "Is there a laptop in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_236.png",
+      "question": "Is there a traffic light in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 220,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_220.png",
-      "question": "Is there a chair in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_179.png",
+      "question": "Is there an orange in the imange?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 221,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_221.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_166.png",
+      "question": "Is there a bowl in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 222,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_222.png",
+      "image_path": "data/full_samples_v3/pope/pope_183.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 223,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_223.png",
-      "question": "Is there a handbag in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_050.png",
+      "question": "Is there a vase in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6675,44 +6675,44 @@
     {
       "id": 224,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_224.png",
-      "question": "Is there a car in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_143.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 225,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_225.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_247.png",
+      "question": "Is there a dining table in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 226,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_226.png",
+      "image_path": "data/full_samples_v3/pope/pope_154.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 227,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_227.png",
+      "image_path": "data/full_samples_v3/pope/pope_129.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 228,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_228.png",
-      "question": "Is there a broccoli in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_059.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6720,8 +6720,8 @@
     {
       "id": 229,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_229.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_055.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6729,8 +6729,8 @@
     {
       "id": 230,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_230.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_023.png",
+      "question": "Is there a sink in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6738,8 +6738,8 @@
     {
       "id": 231,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_231.png",
-      "question": "Is there a bowl in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_007.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6747,8 +6747,8 @@
     {
       "id": 232,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_232.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_008.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6756,8 +6756,8 @@
     {
       "id": 233,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_233.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_108.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6765,17 +6765,17 @@
     {
       "id": 234,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_234.png",
-      "question": "Is there a backpack in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_151.png",
+      "question": "Is there a bear in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 235,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_235.png",
-      "question": "Is there a bottle in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_022.png",
+      "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6783,43 +6783,43 @@
     {
       "id": 236,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_236.png",
-      "question": "Is there a truck in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_139.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 237,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_237.png",
-      "question": "Is there a clock in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_228.png",
+      "question": "Is there a bowl in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 238,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_238.png",
-      "question": "Is there a tv in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_246.png",
+      "question": "Is there a backpack in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 239,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_239.png",
-      "question": "Is there a bowl in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_173.png",
+      "question": "Is there a handbag in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 240,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_240.png",
+      "image_path": "data/full_samples_v3/pope/pope_026.png",
       "question": "Is there a tv in the image?",
       "ground_truth": [
         "yes"
@@ -6828,17 +6828,17 @@
     {
       "id": 241,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_241.png",
-      "question": "Is there a spoon in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_188.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 242,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_242.png",
-      "question": "Is there a sink in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_035.png",
+      "question": "Is there a dog in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6846,8 +6846,8 @@
     {
       "id": 243,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_243.png",
-      "question": "Is there a person in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_057.png",
+      "question": "Is there a traffic light in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6855,8 +6855,8 @@
     {
       "id": 244,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_244.png",
-      "question": "Is there a traffic light in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_062.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6864,7 +6864,7 @@
     {
       "id": 245,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_245.png",
+      "image_path": "data/full_samples_v3/pope/pope_070.png",
       "question": "Is there a chair in the image?",
       "ground_truth": [
         "yes"
@@ -6873,16 +6873,16 @@
     {
       "id": 246,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_246.png",
-      "question": "Is there a snowboard in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_189.png",
+      "question": "Is there a person in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     },
     {
       "id": 247,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_247.png",
+      "image_path": "data/full_samples_v3/pope/pope_006.png",
       "question": "Is there a person in the image?",
       "ground_truth": [
         "yes"
@@ -6891,8 +6891,8 @@
     {
       "id": 248,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_248.png",
-      "question": "Is there a snowboard in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_028.png",
+      "question": "Is there a dog in the image?",
       "ground_truth": [
         "yes"
       ]
@@ -6900,10 +6900,10 @@
     {
       "id": 249,
       "task": "POPE",
-      "image_path": "data/full_samples_v3/pope/pope_249.png",
-      "question": "Is there a baseball glove in the image?",
+      "image_path": "data/full_samples_v3/pope/pope_163.png",
+      "question": "Is there a car in the image?",
       "ground_truth": [
-        "yes"
+        "no"
       ]
     }
   ],

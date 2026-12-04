@@ -2245,753 +2245,753 @@ DocVQA,896x896,246,Who is Richard L.Gelb?,"[""chairman of Bristol-Myers"", ""Cha
 DocVQA,896x896,247,What is the number of Investor Services Committee meetings attended by A. V. Girija Kumar?,"[""30""]",30,1.0,3,79.75
 DocVQA,896x896,248,What is the date on the table given?,"[""8/23/84""]",8/23/84,1.0,8,91.52
 DocVQA,896x896,249,what is the given document about?,"[""region monthly telmark program evaluation survey""]","The document is an evaluation survey titled ""(Attachment #3 Region Monthly Telmark Program Evaluation Survey)"" that summarizes:  1. **Retail Survey Summary**:    - Number of stores surveyed and those that received promotions, placed displays, POS materials, and were selling promotions.    - Participation in next authorized promotions.  2. **Wholesale Summary**:    - Number of accounts sold by Telmark in the region and those that received promotions shipped to, including refusals.",0.0,94,254.05
-POPE,224x224,0,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,30.4
-POPE,224x224,1,Is there a truck in the image?,"[""yes""]",No,0.0,2,13.43
-POPE,224x224,2,Is there a person in the image?,"[""yes""]",no,0.0,2,11.87
-POPE,224x224,3,Is there a person in the image?,"[""yes""]",Yes,1.0,2,11.92
-POPE,224x224,4,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,11.87
-POPE,224x224,5,Is there a dog in the image?,"[""yes""]",yes,1.0,2,11.57
-POPE,224x224,6,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.27
-POPE,224x224,7,Is there a tv in the image?,"[""yes""]",no,0.0,2,10.3
-POPE,224x224,8,Is there a backpack in the image?,"[""yes""]",no,0.0,2,10.27
-POPE,224x224,9,Is there a bird in the image?,"[""yes""]",yes,1.0,2,10.28
-POPE,224x224,10,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.21
-POPE,224x224,11,Is there a backpack in the image?,"[""yes""]",no,0.0,2,10.21
-POPE,224x224,12,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.21
-POPE,224x224,13,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.27
-POPE,224x224,14,Is there a person in the image?,"[""yes""]",Yes,1.0,2,8.21
-POPE,224x224,15,Is there a knife in the image?,"[""yes""]",yes,1.0,2,10.27
-POPE,224x224,16,Is there a person in the image?,"[""yes""]",Yes,1.0,2,8.21
-POPE,224x224,17,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,10.49
-POPE,224x224,18,Is there a sink in the image?,"[""yes""]",yes,1.0,2,10.6
-POPE,224x224,19,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.67
-POPE,224x224,20,Is there a bowl in the image?,"[""yes""]",No,0.0,2,8.47
-POPE,224x224,21,Is there a bed in the image?,"[""yes""]",yes,1.0,2,10.59
-POPE,224x224,22,Is there a tv in the image?,"[""yes""]",no,0.0,2,10.6
-POPE,224x224,23,Is there a sink in the image?,"[""yes""]",yes,1.0,2,10.6
-POPE,224x224,24,Is there a truck in the image?,"[""yes""]",no,0.0,2,10.6
-POPE,224x224,25,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,8.19
-POPE,224x224,26,Is there a tv in the image?,"[""yes""]",No,0.0,2,10.24
-POPE,224x224,27,Is there a truck in the image?,"[""yes""]",yes,1.0,2,10.28
-POPE,224x224,28,Is there a dog in the image?,"[""yes""]",yes,1.0,2,8.19
-POPE,224x224,29,Is there a sink in the image?,"[""yes""]",yes,1.0,2,10.29
-POPE,224x224,30,Is there a person in the image?,"[""yes""]",No,0.0,2,10.33
-POPE,224x224,31,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.39
-POPE,224x224,32,Is there a laptop in the image?,"[""yes""]",no,0.0,2,10.34
-POPE,224x224,33,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,10.59
-POPE,224x224,34,Is there a bird in the image?,"[""yes""]",yes,1.0,2,8.45
-POPE,224x224,35,Is there a dog in the image?,"[""yes""]",yes,1.0,2,10.57
-POPE,224x224,36,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.57
-POPE,224x224,37,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.47
-POPE,224x224,38,Is there a tv in the image?,"[""yes""]",No,0.0,2,8.36
-POPE,224x224,39,Is there a tv in the image?,"[""yes""]",no,0.0,2,10.44
-POPE,224x224,40,Is there a car in the image?,"[""yes""]",No,0.0,2,10.44
-POPE,224x224,41,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.47
-POPE,224x224,42,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.44
-POPE,224x224,43,Is there a car in the image?,"[""yes""]",No,0.0,2,10.47
-POPE,224x224,44,Is there a truck in the image?,"[""yes""]",no,0.0,2,10.46
-POPE,224x224,45,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,10.11
-POPE,224x224,46,Is there a couch in the image?,"[""yes""]",no,0.0,2,10.09
-POPE,224x224,47,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.13
-POPE,224x224,48,Is there a chair in the image?,"[""yes""]",No,0.0,2,10.01
-POPE,224x224,49,Is there a banana in the image?,"[""yes""]",yes,1.0,2,9.74
-POPE,224x224,50,Is there a vase in the image?,"[""yes""]",no,0.0,2,9.74
-POPE,224x224,51,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,9.79
-POPE,224x224,52,Is there a person in the image?,"[""yes""]",no,0.0,2,9.93
-POPE,224x224,53,Is there a person in the image?,"[""yes""]",No,0.0,2,10.07
-POPE,224x224,54,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.08
-POPE,224x224,55,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.07
-POPE,224x224,56,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,10.19
-POPE,224x224,57,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.22
-POPE,224x224,58,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.22
-POPE,224x224,59,Is there a person in the image?,"[""yes""]",no,0.0,2,10.25
-POPE,224x224,60,Is there a sandwich in the image?,"[""yes""]",yes,1.0,2,10.02
-POPE,224x224,61,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.01
-POPE,224x224,62,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.02
-POPE,224x224,63,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.02
-POPE,224x224,64,Is there a spoon in the image?,"[""yes""]",no,0.0,2,9.77
-POPE,224x224,65,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.77
-POPE,224x224,66,Is there a backpack in the image?,"[""yes""]",No,0.0,2,9.76
-POPE,224x224,67,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.85
-POPE,224x224,68,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.92
-POPE,224x224,69,Is there a tv in the image?,"[""yes""]",yes,1.0,2,9.92
-POPE,224x224,70,Is there a chair in the image?,"[""yes""]",yes,1.0,2,9.92
-POPE,224x224,71,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.15
-POPE,224x224,72,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.18
-POPE,224x224,73,Is there a chair in the image?,"[""yes""]",no,0.0,2,10.18
-POPE,224x224,74,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.17
-POPE,224x224,75,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,10.16
-POPE,224x224,76,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,10.13
-POPE,224x224,77,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.2
-POPE,224x224,78,Is there a chair in the image?,"[""yes""]",yes,1.0,2,10.14
-POPE,224x224,79,Is there a dog in the image?,"[""yes""]",yes,1.0,2,9.78
-POPE,224x224,80,Is there a person in the image?,"[""yes""]",No,0.0,2,9.75
-POPE,224x224,81,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.77
-POPE,224x224,82,Is there a bird in the image?,"[""yes""]",yes,1.0,2,9.78
-POPE,224x224,83,Is there a backpack in the image?,"[""yes""]",no,0.0,2,9.87
-POPE,224x224,84,Is there a vase in the image?,"[""yes""]",yes,1.0,2,9.85
-POPE,224x224,85,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.86
-POPE,224x224,86,Is there a tv in the image?,"[""yes""]",no,0.0,2,9.93
-POPE,224x224,87,Is there a chair in the image?,"[""yes""]",No,0.0,2,9.99
-POPE,224x224,88,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.97
-POPE,224x224,89,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.96
-POPE,224x224,90,Is there a truck in the image?,"[""yes""]",no,0.0,2,10.21
-POPE,224x224,91,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.29
-POPE,224x224,92,Is there a dog in the image?,"[""yes""]",No,0.0,2,10.21
-POPE,224x224,93,Is there a spoon in the image?,"[""yes""]",yes,1.0,2,10.26
-POPE,224x224,94,Is there a dog in the image?,"[""yes""]",yes,1.0,2,9.85
-POPE,224x224,95,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.89
-POPE,224x224,96,Is there a person in the image?,"[""yes""]",no,0.0,2,9.86
-POPE,224x224,97,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.88
-POPE,224x224,98,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.87
-POPE,224x224,99,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.94
-POPE,224x224,100,Is there a tv in the image?,"[""yes""]",no,0.0,2,9.86
-POPE,224x224,101,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,9.99
-POPE,224x224,102,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.03
-POPE,224x224,103,Is there a couch in the image?,"[""yes""]",no,0.0,2,10.06
-POPE,224x224,104,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,10.07
-POPE,224x224,105,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,10.32
-POPE,224x224,106,Is there a spoon in the image?,"[""yes""]",no,0.0,2,10.3
-POPE,224x224,107,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.29
-POPE,224x224,108,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.3
-POPE,224x224,109,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,9.88
-POPE,224x224,110,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.88
-POPE,224x224,111,Is there a person in the image?,"[""yes""]",no,0.0,2,9.88
-POPE,224x224,112,Is there a tie in the image?,"[""yes""]",no,0.0,2,7.9
-POPE,224x224,113,Is there a cake in the image?,"[""yes""]",yes,1.0,2,9.88
-POPE,224x224,114,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.84
-POPE,224x224,115,Is there a tv in the image?,"[""yes""]",yes,1.0,2,9.83
-POPE,224x224,116,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.84
-POPE,224x224,117,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.88
-POPE,224x224,118,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.87
-POPE,224x224,119,Is there a spoon in the image?,"[""yes""]",No,0.0,2,9.87
-POPE,224x224,120,Is there a banana in the image?,"[""yes""]",no,0.0,2,10.14
-POPE,224x224,121,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,10.31
-POPE,224x224,122,Is there a chair in the image?,"[""yes""]",No,0.0,2,10.31
-POPE,224x224,123,Is there a person in the image?,"[""yes""]",no,0.0,2,10.31
-POPE,224x224,124,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.35
-POPE,224x224,125,Is there a toothbrush in the image?,"[""yes""]",yes,1.0,2,10.4
-POPE,224x224,126,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.41
-POPE,224x224,127,Is there a toaster in the image?,"[""yes""]",No,0.0,2,10.42
-POPE,224x224,128,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.52
-POPE,224x224,129,Is there a handbag in the image?,"[""yes""]",No,0.0,2,10.58
-POPE,224x224,130,Is there a dog in the image?,"[""yes""]",yes,1.0,2,10.55
-POPE,224x224,131,Is there a clock in the image?,"[""yes""]",no,0.0,2,10.58
-POPE,224x224,132,Is there a bottle in the image?,"[""yes""]",No,0.0,2,9.98
-POPE,224x224,133,Is there a fire hydrant in the image?,"[""yes""]",no,0.0,2,9.97
-POPE,224x224,134,Is there a tv in the image?,"[""yes""]",yes,1.0,2,7.99
-POPE,224x224,135,Is there a boat in the image?,"[""yes""]",yes,1.0,2,10.01
-POPE,224x224,136,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.84
-POPE,224x224,137,Is there a chair in the image?,"[""yes""]",no,0.0,2,9.84
-POPE,224x224,138,Is there a car in the image?,"[""yes""]",No,0.0,2,9.84
-POPE,224x224,139,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.84
-POPE,224x224,140,Is there a tv in the image?,"[""yes""]",yes,1.0,2,9.75
-POPE,224x224,141,Is there a truck in the image?,"[""yes""]",No,0.0,2,9.79
-POPE,224x224,142,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.75
-POPE,224x224,143,Is there a keyboard in the image?,"[""yes""]",yes,1.0,2,9.89
-POPE,224x224,144,Is there a person in the image?,"[""yes""]",yes,1.0,2,8.05
-POPE,224x224,145,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.07
-POPE,224x224,146,Is there a tv in the image?,"[""yes""]",yes,1.0,2,8.06
-POPE,224x224,147,Is there a motorcycle in the image?,"[""yes""]",No,0.0,2,10.15
-POPE,224x224,148,Is there a sink in the image?,"[""yes""]",yes,1.0,2,8.39
-POPE,224x224,149,Is there a dog in the image?,"[""yes""]",no,0.0,2,10.52
-POPE,224x224,150,Is there a vase in the image?,"[""yes""]",yes,1.0,2,10.48
-POPE,224x224,151,Is there a teddy bear in the image?,"[""yes""]",yes,1.0,2,10.5
-POPE,224x224,152,Is there a sink in the image?,"[""yes""]",yes,1.0,2,8.4
-POPE,224x224,153,Is there a broccoli in the image?,"[""yes""]",yes,1.0,2,10.54
-POPE,224x224,154,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.49
-POPE,224x224,155,Is there a vase in the image?,"[""yes""]",No,0.0,2,10.55
-POPE,224x224,156,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,10.56
-POPE,224x224,157,Is there a person in the image?,"[""yes""]",No,0.0,2,10.57
-POPE,224x224,158,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.56
-POPE,224x224,159,Is there a bowl in the image?,"[""yes""]",No,0.0,2,10.34
-POPE,224x224,160,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.14
-POPE,224x224,161,Is there a teddy bear in the image?,"[""yes""]",yes,1.0,2,10.17
-POPE,224x224,162,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,10.15
-POPE,224x224,163,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.31
-POPE,224x224,164,Is there a donut in the image?,"[""yes""]",yes,1.0,2,10.34
-POPE,224x224,165,Is there a backpack in the image?,"[""yes""]",no,0.0,2,10.3
-POPE,224x224,166,Is there a banana in the image?,"[""yes""]",No,0.0,2,10.29
-POPE,224x224,167,Is there a sink in the image?,"[""yes""]",no,0.0,2,10.1
-POPE,224x224,168,Is there a person in the image?,"[""yes""]",no,0.0,2,10.05
-POPE,224x224,169,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.08
-POPE,224x224,170,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,8.04
-POPE,224x224,171,Is there a spoon in the image?,"[""yes""]",no,0.0,2,9.74
-POPE,224x224,172,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.74
-POPE,224x224,173,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.77
-POPE,224x224,174,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,9.73
-POPE,224x224,175,Is there a backpack in the image?,"[""yes""]",No,0.0,2,9.77
-POPE,224x224,176,Is there a tv in the image?,"[""yes""]",No,0.0,2,7.79
-POPE,224x224,177,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.73
-POPE,224x224,178,Is there a spoon in the image?,"[""yes""]",yes,1.0,2,9.99
-POPE,224x224,179,Is there a banana in the image?,"[""yes""]",no,0.0,2,10.44
-POPE,224x224,180,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.38
-POPE,224x224,181,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.41
-POPE,224x224,182,Is there a backpack in the image?,"[""yes""]",No,0.0,2,10.4
-POPE,224x224,183,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,10.43
-POPE,224x224,184,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.41
-POPE,224x224,185,Is there a truck in the image?,"[""yes""]",No,0.0,2,10.45
-POPE,224x224,186,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,10.36
-POPE,224x224,187,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,10.37
-POPE,224x224,188,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.34
-POPE,224x224,189,Is there a chair in the image?,"[""yes""]",No,0.0,2,10.35
-POPE,224x224,190,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,9.86
-POPE,224x224,191,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.86
-POPE,224x224,192,Is there a chair in the image?,"[""yes""]",yes,1.0,2,9.86
-POPE,224x224,193,Is there a chair in the image?,"[""yes""]",No,0.0,2,9.87
-POPE,224x224,194,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.76
-POPE,224x224,195,Is there a pizza in the image?,"[""yes""]",No,0.0,2,9.78
-POPE,224x224,196,Is there a truck in the image?,"[""yes""]",yes,1.0,2,9.76
-POPE,224x224,197,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.92
-POPE,224x224,198,Is there a vase in the image?,"[""yes""]",yes,1.0,2,10.01
-POPE,224x224,199,Is there a refrigerator in the image?,"[""yes""]",no,0.0,2,10.04
-POPE,224x224,200,Is there a backpack in the image?,"[""yes""]",no,0.0,2,10.02
-POPE,224x224,201,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.3
-POPE,224x224,202,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.34
-POPE,224x224,203,Is there a truck in the image?,"[""yes""]",yes,1.0,2,10.34
-POPE,224x224,204,Is there a truck in the image?,"[""yes""]",No,0.0,2,10.34
-POPE,224x224,205,Is there a vase in the image?,"[""yes""]",yes,1.0,2,10.4
-POPE,224x224,206,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.37
-POPE,224x224,207,Is there a banana in the image?,"[""yes""]",yes,1.0,2,10.4
-POPE,224x224,208,Is there a person in the image?,"[""yes""]",No,0.0,2,10.37
-POPE,224x224,209,Is there a backpack in the image?,"[""yes""]",No,0.0,2,10.17
-POPE,224x224,210,Is there a chair in the image?,"[""yes""]",yes,1.0,2,8.15
-POPE,224x224,211,Is there a truck in the image?,"[""yes""]",No,0.0,2,10.22
-POPE,224x224,212,Is there a spoon in the image?,"[""yes""]",no,0.0,2,10.17
-POPE,224x224,213,Is there a truck in the image?,"[""yes""]",no,0.0,2,10.14
-POPE,224x224,214,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,10.11
-POPE,224x224,215,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,10.15
-POPE,224x224,216,Is there a clock in the image?,"[""yes""]",no,0.0,2,10.03
-POPE,224x224,217,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.76
-POPE,224x224,218,Is there a chair in the image?,"[""yes""]",no,0.0,2,9.74
-POPE,224x224,219,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,9.79
-POPE,224x224,220,Is there a chair in the image?,"[""yes""]",yes,1.0,2,9.75
-POPE,224x224,221,Is there a tv in the image?,"[""yes""]",No,0.0,2,7.81
-POPE,224x224,222,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.78
-POPE,224x224,223,Is there a handbag in the image?,"[""yes""]",No,0.0,2,9.8
-POPE,224x224,224,Is there a car in the image?,"[""yes""]",no,0.0,2,10.11
-POPE,224x224,225,Is there a truck in the image?,"[""yes""]",No,0.0,2,10.36
-POPE,224x224,226,Is there a person in the image?,"[""yes""]",no,0.0,2,10.33
-POPE,224x224,227,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.36
-POPE,224x224,228,Is there a broccoli in the image?,"[""yes""]",yes,1.0,2,10.29
-POPE,224x224,229,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,10.28
-POPE,224x224,230,Is there a traffic light in the image?,"[""yes""]",No,0.0,2,10.28
-POPE,224x224,231,Is there a bowl in the image?,"[""yes""]",no,0.0,2,10.34
-POPE,224x224,232,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.93
-POPE,224x224,233,Is there a backpack in the image?,"[""yes""]",No,0.0,2,9.96
-POPE,224x224,234,Is there a backpack in the image?,"[""yes""]",No,0.0,2,9.93
-POPE,224x224,235,Is there a bottle in the image?,"[""yes""]",yes,1.0,2,9.9
-POPE,224x224,236,Is there a truck in the image?,"[""yes""]",Yes,1.0,2,9.77
-POPE,224x224,237,Is there a clock in the image?,"[""yes""]",No,0.0,2,9.76
-POPE,224x224,238,Is there a tv in the image?,"[""yes""]",yes,1.0,2,9.76
-POPE,224x224,239,Is there a bowl in the image?,"[""yes""]",no,0.0,2,9.87
-POPE,224x224,240,Is there a tv in the image?,"[""yes""]",no,0.0,2,9.9
-POPE,224x224,241,Is there a spoon in the image?,"[""yes""]",yes,1.0,2,9.98
-POPE,224x224,242,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.9
-POPE,224x224,243,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.04
-POPE,224x224,244,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.04
-POPE,224x224,245,Is there a chair in the image?,"[""yes""]",yes,1.0,2,10.06
-POPE,224x224,246,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,8.04
-POPE,224x224,247,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.89
-POPE,224x224,248,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,9.89
-POPE,224x224,249,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,9.89
-POPE,448x448,0,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,17.61
-POPE,448x448,1,Is there a truck in the image?,"[""yes""]",yes,1.0,2,19.5
-POPE,448x448,2,Is there a person in the image?,"[""yes""]",no,0.0,2,18.18
-POPE,448x448,3,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.52
-POPE,448x448,4,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,19.72
-POPE,448x448,5,Is there a dog in the image?,"[""yes""]",yes,1.0,2,20.3
-POPE,448x448,6,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.33
-POPE,448x448,7,Is there a tv in the image?,"[""yes""]",No,0.0,2,20.32
-POPE,448x448,8,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,21.83
-POPE,448x448,9,Is there a bird in the image?,"[""yes""]",yes,1.0,2,21.82
-POPE,448x448,10,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.43
-POPE,448x448,11,Is there a backpack in the image?,"[""yes""]",no,0.0,2,20.18
-POPE,448x448,12,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.83
-POPE,448x448,13,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.83
-POPE,448x448,14,Is there a person in the image?,"[""yes""]",yes,1.0,2,23.44
-POPE,448x448,15,Is there a knife in the image?,"[""yes""]",yes,1.0,2,21.1
-POPE,448x448,16,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.59
-POPE,448x448,17,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,19.56
-POPE,448x448,18,Is there a sink in the image?,"[""yes""]",yes,1.0,2,18.89
-POPE,448x448,19,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.03
-POPE,448x448,20,Is there a bowl in the image?,"[""yes""]",No,0.0,2,22.64
-POPE,448x448,21,Is there a bed in the image?,"[""yes""]",yes,1.0,2,20.21
-POPE,448x448,22,Is there a tv in the image?,"[""yes""]",No,0.0,2,19.44
-POPE,448x448,23,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.45
-POPE,448x448,24,Is there a truck in the image?,"[""yes""]",no,0.0,2,19.55
-POPE,448x448,25,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,19.24
-POPE,448x448,26,Is there a tv in the image?,"[""yes""]",yes,1.0,2,19.0
-POPE,448x448,27,Is there a truck in the image?,"[""yes""]",yes,1.0,2,21.09
-POPE,448x448,28,Is there a dog in the image?,"[""yes""]",yes,1.0,2,18.96
-POPE,448x448,29,Is there a sink in the image?,"[""yes""]",yes,1.0,2,20.13
-POPE,448x448,30,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.53
-POPE,448x448,31,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.54
-POPE,448x448,32,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,20.26
-POPE,448x448,33,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,20.11
-POPE,448x448,34,Is there a bird in the image?,"[""yes""]",yes,1.0,2,20.1
-POPE,448x448,35,Is there a dog in the image?,"[""yes""]",yes,1.0,2,20.64
-POPE,448x448,36,Is there a person in the image?,"[""yes""]",no,0.0,2,20.64
-POPE,448x448,37,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.93
-POPE,448x448,38,Is there a tv in the image?,"[""yes""]",No,0.0,2,20.63
-POPE,448x448,39,Is there a tv in the image?,"[""yes""]",no,0.0,2,19.29
-POPE,448x448,40,Is there a car in the image?,"[""yes""]",No,0.0,2,19.28
-POPE,448x448,41,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,20.06
-POPE,448x448,42,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.06
-POPE,448x448,43,Is there a car in the image?,"[""yes""]",No,0.0,2,20.65
-POPE,448x448,44,Is there a truck in the image?,"[""yes""]",no,0.0,2,22.79
-POPE,448x448,45,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,19.24
-POPE,448x448,46,Is there a couch in the image?,"[""yes""]",No,0.0,2,19.26
-POPE,448x448,47,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.81
-POPE,448x448,48,Is there a chair in the image?,"[""yes""]",No,0.0,2,22.04
-POPE,448x448,49,Is there a banana in the image?,"[""yes""]",yes,1.0,2,19.9
-POPE,448x448,50,Is there a vase in the image?,"[""yes""]",Yes,1.0,2,19.53
-POPE,448x448,51,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,21.23
-POPE,448x448,52,Is there a person in the image?,"[""yes""]",No,0.0,2,21.4
-POPE,448x448,53,Is there a person in the image?,"[""yes""]",No,0.0,2,21.5
-POPE,448x448,54,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.17
-POPE,448x448,55,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.98
-POPE,448x448,56,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,20.03
-POPE,448x448,57,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,20.32
-POPE,448x448,58,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.62
-POPE,448x448,59,Is there a person in the image?,"[""yes""]",No,0.0,2,22.56
-POPE,448x448,60,Is there a sandwich in the image?,"[""yes""]",yes,1.0,2,19.59
-POPE,448x448,61,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.66
-POPE,448x448,62,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.22
-POPE,448x448,63,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.73
-POPE,448x448,64,Is there a spoon in the image?,"[""yes""]",no,0.0,2,20.35
-POPE,448x448,65,Is there a sink in the image?,"[""yes""]",yes,1.0,2,20.35
-POPE,448x448,66,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,20.2
-POPE,448x448,67,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.25
-POPE,448x448,68,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.42
-POPE,448x448,69,Is there a tv in the image?,"[""yes""]",yes,1.0,2,19.39
-POPE,448x448,70,Is there a chair in the image?,"[""yes""]",yes,1.0,2,19.24
-POPE,448x448,71,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.28
-POPE,448x448,72,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.36
-POPE,448x448,73,Is there a chair in the image?,"[""yes""]",No,0.0,2,21.42
-POPE,448x448,74,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.17
-POPE,448x448,75,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,21.64
-POPE,448x448,76,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,19.78
-POPE,448x448,77,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.37
-POPE,448x448,78,Is there a chair in the image?,"[""yes""]",yes,1.0,2,19.01
-POPE,448x448,79,Is there a dog in the image?,"[""yes""]",yes,1.0,2,20.3
-POPE,448x448,80,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.55
-POPE,448x448,81,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.14
-POPE,448x448,82,Is there a bird in the image?,"[""yes""]",yes,1.0,2,20.11
-POPE,448x448,83,Is there a backpack in the image?,"[""yes""]",No,0.0,2,22.31
-POPE,448x448,84,Is there a vase in the image?,"[""yes""]",yes,1.0,2,20.07
-POPE,448x448,85,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.4
-POPE,448x448,86,Is there a tv in the image?,"[""yes""]",no,0.0,2,19.27
-POPE,448x448,87,Is there a chair in the image?,"[""yes""]",No,0.0,2,20.39
-POPE,448x448,88,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.62
-POPE,448x448,89,Is there a sink in the image?,"[""yes""]",yes,1.0,2,20.32
-POPE,448x448,90,Is there a truck in the image?,"[""yes""]",yes,1.0,2,19.21
-POPE,448x448,91,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,18.35
-POPE,448x448,92,Is there a dog in the image?,"[""yes""]",No,0.0,2,18.69
-POPE,448x448,93,Is there a spoon in the image?,"[""yes""]",No,0.0,2,21.25
-POPE,448x448,94,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.05
-POPE,448x448,95,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.11
-POPE,448x448,96,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.15
-POPE,448x448,97,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.24
-POPE,448x448,98,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.33
-POPE,448x448,99,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,20.3
-POPE,448x448,100,Is there a tv in the image?,"[""yes""]",No,0.0,2,20.28
-POPE,448x448,101,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,22.53
-POPE,448x448,102,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.59
-POPE,448x448,103,Is there a couch in the image?,"[""yes""]",yes,1.0,2,19.57
-POPE,448x448,104,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,20.36
-POPE,448x448,105,Is there a bowl in the image?,"[""yes""]",no,0.0,2,20.35
-POPE,448x448,106,Is there a spoon in the image?,"[""yes""]",No,0.0,2,19.36
-POPE,448x448,107,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.49
-POPE,448x448,108,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.78
-POPE,448x448,109,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,20.48
-POPE,448x448,110,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.18
-POPE,448x448,111,Is there a person in the image?,"[""yes""]",no,0.0,2,20.14
-POPE,448x448,112,Is there a tie in the image?,"[""yes""]",yes,1.0,2,22.13
-POPE,448x448,113,Is there a cake in the image?,"[""yes""]",yes,1.0,2,19.57
-POPE,448x448,114,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,21.24
-POPE,448x448,115,Is there a tv in the image?,"[""yes""]",yes,1.0,2,19.22
-POPE,448x448,116,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.26
-POPE,448x448,117,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,22.16
-POPE,448x448,118,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.12
-POPE,448x448,119,Is there a spoon in the image?,"[""yes""]",No,0.0,2,20.27
-POPE,448x448,120,Is there a banana in the image?,"[""yes""]",yes,1.0,2,22.5
-POPE,448x448,121,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,22.07
-POPE,448x448,122,Is there a chair in the image?,"[""yes""]",No,0.0,2,19.88
-POPE,448x448,123,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.2
-POPE,448x448,124,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.2
-POPE,448x448,125,Is there a toothbrush in the image?,"[""yes""]",yes,1.0,2,23.0
-POPE,448x448,126,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,20.71
-POPE,448x448,127,Is there a toaster in the image?,"[""yes""]",No,0.0,2,20.42
-POPE,448x448,128,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.7
-POPE,448x448,129,Is there a handbag in the image?,"[""yes""]",yes,1.0,2,20.69
-POPE,448x448,130,Is there a dog in the image?,"[""yes""]",yes,1.0,2,22.72
-POPE,448x448,131,Is there a clock in the image?,"[""yes""]",yes,1.0,2,19.61
-POPE,448x448,132,Is there a bottle in the image?,"[""yes""]",yes,1.0,2,19.06
-POPE,448x448,133,Is there a fire hydrant in the image?,"[""yes""]",yes,1.0,2,18.46
-POPE,448x448,134,Is there a tv in the image?,"[""yes""]",yes,1.0,2,18.99
-POPE,448x448,135,Is there a boat in the image?,"[""yes""]",yes,1.0,2,21.37
-POPE,448x448,136,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.06
-POPE,448x448,137,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,18.97
-POPE,448x448,138,Is there a car in the image?,"[""yes""]",No,0.0,2,22.09
-POPE,448x448,139,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.27
-POPE,448x448,140,Is there a tv in the image?,"[""yes""]",yes,1.0,2,21.85
-POPE,448x448,141,Is there a truck in the image?,"[""yes""]",No,0.0,2,19.6
-POPE,448x448,142,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.0
-POPE,448x448,143,Is there a keyboard in the image?,"[""yes""]",yes,1.0,2,20.01
-POPE,448x448,144,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.1
-POPE,448x448,145,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.33
-POPE,448x448,146,Is there a tv in the image?,"[""yes""]",yes,1.0,2,20.02
-POPE,448x448,147,Is there a motorcycle in the image?,"[""yes""]",No,0.0,2,22.24
-POPE,448x448,148,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.96
-POPE,448x448,149,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.96
-POPE,448x448,150,Is there a vase in the image?,"[""yes""]",yes,1.0,2,20.69
-POPE,448x448,151,Is there a teddy bear in the image?,"[""yes""]",yes,1.0,2,20.68
-POPE,448x448,152,Is there a sink in the image?,"[""yes""]",yes,1.0,2,18.87
-POPE,448x448,153,Is there a broccoli in the image?,"[""yes""]",yes,1.0,2,18.85
-POPE,448x448,154,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,20.63
-POPE,448x448,155,Is there a vase in the image?,"[""yes""]",No,0.0,2,20.58
-POPE,448x448,156,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,20.38
-POPE,448x448,157,Is there a person in the image?,"[""yes""]",No,0.0,2,20.11
-POPE,448x448,158,Is there a person in the image?,"[""yes""]",Yes,1.0,2,21.23
-POPE,448x448,159,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,19.13
-POPE,448x448,160,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.21
-POPE,448x448,161,Is there a teddy bear in the image?,"[""yes""]",yes,1.0,2,19.38
-POPE,448x448,162,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,21.77
-POPE,448x448,163,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.91
-POPE,448x448,164,Is there a donut in the image?,"[""yes""]",yes,1.0,2,20.14
-POPE,448x448,165,Is there a backpack in the image?,"[""yes""]",no,0.0,2,21.76
-POPE,448x448,166,Is there a banana in the image?,"[""yes""]",No,0.0,2,18.99
-POPE,448x448,167,Is there a sink in the image?,"[""yes""]",no,0.0,2,18.96
-POPE,448x448,168,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.97
-POPE,448x448,169,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.26
-POPE,448x448,170,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,20.26
-POPE,448x448,171,Is there a spoon in the image?,"[""yes""]",no,0.0,2,19.32
-POPE,448x448,172,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.31
-POPE,448x448,173,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,18.85
-POPE,448x448,174,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,18.89
-POPE,448x448,175,Is there a backpack in the image?,"[""yes""]",No,0.0,2,22.28
-POPE,448x448,176,Is there a tv in the image?,"[""yes""]",no,0.0,2,20.04
-POPE,448x448,177,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.96
-POPE,448x448,178,Is there a spoon in the image?,"[""yes""]",no,0.0,2,19.88
-POPE,448x448,179,Is there a banana in the image?,"[""yes""]",no,0.0,2,19.75
-POPE,448x448,180,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.96
-POPE,448x448,181,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.83
-POPE,448x448,182,Is there a backpack in the image?,"[""yes""]",no,0.0,2,22.12
-POPE,448x448,183,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,22.24
-POPE,448x448,184,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.63
-POPE,448x448,185,Is there a truck in the image?,"[""yes""]",No,0.0,2,21.31
-POPE,448x448,186,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,19.5
-POPE,448x448,187,Is there a bowl in the image?,"[""yes""]",Yes,1.0,2,19.78
-POPE,448x448,188,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.21
-POPE,448x448,189,Is there a chair in the image?,"[""yes""]",yes,1.0,2,20.09
-POPE,448x448,190,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,19.0
-POPE,448x448,191,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.04
-POPE,448x448,192,Is there a chair in the image?,"[""yes""]",yes,1.0,2,20.29
-POPE,448x448,193,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,22.54
-POPE,448x448,194,Is there a person in the image?,"[""yes""]",yes,1.0,2,23.03
-POPE,448x448,195,Is there a pizza in the image?,"[""yes""]",No,0.0,2,20.75
-POPE,448x448,196,Is there a truck in the image?,"[""yes""]",yes,1.0,2,22.69
-POPE,448x448,197,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.7
-POPE,448x448,198,Is there a vase in the image?,"[""yes""]",yes,1.0,2,19.16
-POPE,448x448,199,Is there a refrigerator in the image?,"[""yes""]",yes,1.0,2,18.78
-POPE,448x448,200,Is there a backpack in the image?,"[""yes""]",No,0.0,2,20.05
-POPE,448x448,201,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.0
-POPE,448x448,202,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.97
-POPE,448x448,203,Is there a truck in the image?,"[""yes""]",No,0.0,2,18.82
-POPE,448x448,204,Is there a truck in the image?,"[""yes""]",no,0.0,2,19.83
-POPE,448x448,205,Is there a vase in the image?,"[""yes""]",yes,1.0,2,19.71
-POPE,448x448,206,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.46
-POPE,448x448,207,Is there a banana in the image?,"[""yes""]",yes,1.0,2,19.84
-POPE,448x448,208,Is there a person in the image?,"[""yes""]",No,0.0,2,20.94
-POPE,448x448,209,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,20.46
-POPE,448x448,210,Is there a chair in the image?,"[""yes""]",no,0.0,2,19.32
-POPE,448x448,211,Is there a truck in the image?,"[""yes""]",No,0.0,2,21.24
-POPE,448x448,212,Is there a spoon in the image?,"[""yes""]",No,0.0,2,18.98
-POPE,448x448,213,Is there a truck in the image?,"[""yes""]",Yes,1.0,2,21.83
-POPE,448x448,214,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,19.92
-POPE,448x448,215,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,21.26
-POPE,448x448,216,Is there a clock in the image?,"[""yes""]",no,0.0,2,18.97
-POPE,448x448,217,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.31
-POPE,448x448,218,Is there a chair in the image?,"[""yes""]",yes,1.0,2,22.51
-POPE,448x448,219,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,20.3
-POPE,448x448,220,Is there a chair in the image?,"[""yes""]",yes,1.0,2,20.28
-POPE,448x448,221,Is there a tv in the image?,"[""yes""]",No,0.0,2,19.91
-POPE,448x448,222,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.93
-POPE,448x448,223,Is there a handbag in the image?,"[""yes""]",No,0.0,2,19.03
-POPE,448x448,224,Is there a car in the image?,"[""yes""]",no,0.0,2,18.85
-POPE,448x448,225,Is there a truck in the image?,"[""yes""]",No,0.0,2,20.56
-POPE,448x448,226,Is there a person in the image?,"[""yes""]",No,0.0,2,20.9
-POPE,448x448,227,Is there a person in the image?,"[""yes""]",Yes,1.0,2,19.28
-POPE,448x448,228,Is there a broccoli in the image?,"[""yes""]",yes,1.0,2,19.6
-POPE,448x448,229,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,22.28
-POPE,448x448,230,Is there a traffic light in the image?,"[""yes""]",No,0.0,2,20.02
-POPE,448x448,231,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,22.23
-POPE,448x448,232,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.24
-POPE,448x448,233,Is there a backpack in the image?,"[""yes""]",No,0.0,2,22.55
-POPE,448x448,234,Is there a backpack in the image?,"[""yes""]",No,0.0,2,22.52
-POPE,448x448,235,Is there a bottle in the image?,"[""yes""]",yes,1.0,2,20.29
-POPE,448x448,236,Is there a truck in the image?,"[""yes""]",yes,1.0,2,21.99
-POPE,448x448,237,Is there a clock in the image?,"[""yes""]",no,0.0,2,19.78
-POPE,448x448,238,Is there a tv in the image?,"[""yes""]",yes,1.0,2,20.37
-POPE,448x448,239,Is there a bowl in the image?,"[""yes""]",no,0.0,2,20.3
-POPE,448x448,240,Is there a tv in the image?,"[""yes""]",No,0.0,2,22.37
-POPE,448x448,241,Is there a spoon in the image?,"[""yes""]",yes,1.0,2,20.13
-POPE,448x448,242,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.77
-POPE,448x448,243,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.77
-POPE,448x448,244,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,19.36
-POPE,448x448,245,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,21.49
-POPE,448x448,246,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,20.89
-POPE,448x448,247,Is there a person in the image?,"[""yes""]",yes,1.0,2,23.24
-POPE,448x448,248,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,20.98
-POPE,448x448,249,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,20.84
-POPE,896x896,0,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,59.86
-POPE,896x896,1,Is there a truck in the image?,"[""yes""]",yes,1.0,2,79.03
-POPE,896x896,2,Is there a person in the image?,"[""yes""]",Yes,1.0,2,75.17
-POPE,896x896,3,Is there a person in the image?,"[""yes""]",yes,1.0,2,70.82
-POPE,896x896,4,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,80.4
-POPE,896x896,5,Is there a dog in the image?,"[""yes""]",yes,1.0,2,77.88
-POPE,896x896,6,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.11
-POPE,896x896,7,Is there a tv in the image?,"[""yes""]",No,0.0,2,72.36
-POPE,896x896,8,Is there a backpack in the image?,"[""yes""]",No,0.0,2,69.02
-POPE,896x896,9,Is there a bird in the image?,"[""yes""]",yes,1.0,2,72.45
-POPE,896x896,10,Is there a person in the image?,"[""yes""]",yes,1.0,2,84.85
-POPE,896x896,11,Is there a backpack in the image?,"[""yes""]",No,0.0,2,72.4
-POPE,896x896,12,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.21
-POPE,896x896,13,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.91
-POPE,896x896,14,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.47
-POPE,896x896,15,Is there a knife in the image?,"[""yes""]",yes,1.0,2,70.75
-POPE,896x896,16,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.62
-POPE,896x896,17,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,78.96
-POPE,896x896,18,Is there a sink in the image?,"[""yes""]",yes,1.0,2,76.89
-POPE,896x896,19,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.35
-POPE,896x896,20,Is there a bowl in the image?,"[""yes""]",No,0.0,2,71.8
-POPE,896x896,21,Is there a bed in the image?,"[""yes""]",yes,1.0,2,73.61
-POPE,896x896,22,Is there a tv in the image?,"[""yes""]",No,0.0,2,69.12
-POPE,896x896,23,Is there a sink in the image?,"[""yes""]",yes,1.0,2,74.22
-POPE,896x896,24,Is there a truck in the image?,"[""yes""]",no,0.0,2,81.67
-POPE,896x896,25,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,75.32
-POPE,896x896,26,Is there a tv in the image?,"[""yes""]",yes,1.0,2,71.85
-POPE,896x896,27,Is there a truck in the image?,"[""yes""]",yes,1.0,2,71.4
-POPE,896x896,28,Is there a dog in the image?,"[""yes""]",yes,1.0,2,74.78
-POPE,896x896,29,Is there a sink in the image?,"[""yes""]",yes,1.0,2,77.12
-POPE,896x896,30,Is there a person in the image?,"[""yes""]",Yes,1.0,2,78.11
-POPE,896x896,31,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.55
-POPE,896x896,32,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,69.94
-POPE,896x896,33,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,70.06
-POPE,896x896,34,Is there a bird in the image?,"[""yes""]",yes,1.0,2,74.79
-POPE,896x896,35,Is there a dog in the image?,"[""yes""]",yes,1.0,2,80.53
-POPE,896x896,36,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.03
-POPE,896x896,37,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.26
-POPE,896x896,38,Is there a tv in the image?,"[""yes""]",No,0.0,2,74.0
-POPE,896x896,39,Is there a tv in the image?,"[""yes""]",no,0.0,2,77.11
-POPE,896x896,40,Is there a car in the image?,"[""yes""]",No,0.0,2,78.41
-POPE,896x896,41,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,74.1
-POPE,896x896,42,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.28
-POPE,896x896,43,Is there a car in the image?,"[""yes""]",No,0.0,2,75.83
-POPE,896x896,44,Is there a truck in the image?,"[""yes""]",No,0.0,2,74.25
-POPE,896x896,45,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,77.68
-POPE,896x896,46,Is there a couch in the image?,"[""yes""]",No,0.0,2,73.07
-POPE,896x896,47,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.37
-POPE,896x896,48,Is there a chair in the image?,"[""yes""]",No,0.0,2,78.24
-POPE,896x896,49,Is there a banana in the image?,"[""yes""]",yes,1.0,2,74.96
-POPE,896x896,50,Is there a vase in the image?,"[""yes""]",Yes,1.0,2,74.07
-POPE,896x896,51,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,74.73
-POPE,896x896,52,Is there a person in the image?,"[""yes""]",Yes,1.0,2,69.51
-POPE,896x896,53,Is there a person in the image?,"[""yes""]",No,0.0,2,68.73
-POPE,896x896,54,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.02
-POPE,896x896,55,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.28
-POPE,896x896,56,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,71.54
-POPE,896x896,57,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,71.65
-POPE,896x896,58,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.37
-POPE,896x896,59,Is there a person in the image?,"[""yes""]",No,0.0,2,73.71
-POPE,896x896,60,Is there a sandwich in the image?,"[""yes""]",yes,1.0,2,77.74
-POPE,896x896,61,Is there a person in the image?,"[""yes""]",Yes,1.0,2,78.57
-POPE,896x896,62,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.15
-POPE,896x896,63,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.59
-POPE,896x896,64,Is there a spoon in the image?,"[""yes""]",no,0.0,2,70.38
-POPE,896x896,65,Is there a sink in the image?,"[""yes""]",yes,1.0,2,70.82
-POPE,896x896,66,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,71.25
-POPE,896x896,67,Is there a person in the image?,"[""yes""]",yes,1.0,2,79.45
-POPE,896x896,68,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.29
-POPE,896x896,69,Is there a tv in the image?,"[""yes""]",yes,1.0,2,72.02
-POPE,896x896,70,Is there a chair in the image?,"[""yes""]",yes,1.0,2,71.37
-POPE,896x896,71,Is there a person in the image?,"[""yes""]",yes,1.0,2,68.56
-POPE,896x896,72,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.6
-POPE,896x896,73,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,75.39
-POPE,896x896,74,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.9
-POPE,896x896,75,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,76.65
-POPE,896x896,76,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,74.1
-POPE,896x896,77,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.22
-POPE,896x896,78,Is there a chair in the image?,"[""yes""]",yes,1.0,2,71.58
-POPE,896x896,79,Is there a dog in the image?,"[""yes""]",yes,1.0,2,78.37
-POPE,896x896,80,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.16
-POPE,896x896,81,Is there a person in the image?,"[""yes""]",Yes,1.0,2,73.88
-POPE,896x896,82,Is there a bird in the image?,"[""yes""]",yes,1.0,2,71.48
-POPE,896x896,83,Is there a backpack in the image?,"[""yes""]",No,0.0,2,75.57
-POPE,896x896,84,Is there a vase in the image?,"[""yes""]",no,0.0,2,82.27
-POPE,896x896,85,Is there a person in the image?,"[""yes""]",yes,1.0,2,77.87
-POPE,896x896,86,Is there a tv in the image?,"[""yes""]",No,0.0,2,71.16
-POPE,896x896,87,Is there a chair in the image?,"[""yes""]",No,0.0,2,71.2
-POPE,896x896,88,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.24
-POPE,896x896,89,Is there a sink in the image?,"[""yes""]",yes,1.0,2,70.96
-POPE,896x896,90,Is there a truck in the image?,"[""yes""]",Yes,1.0,2,69.95
-POPE,896x896,91,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,72.72
-POPE,896x896,92,Is there a dog in the image?,"[""yes""]",No,0.0,2,74.5
-POPE,896x896,93,Is there a spoon in the image?,"[""yes""]",no,0.0,2,74.9
-POPE,896x896,94,Is there a dog in the image?,"[""yes""]",yes,1.0,2,68.68
-POPE,896x896,95,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.64
-POPE,896x896,96,Is there a person in the image?,"[""yes""]",No,0.0,2,75.04
-POPE,896x896,97,Is there a sink in the image?,"[""yes""]",yes,1.0,2,76.72
-POPE,896x896,98,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.9
-POPE,896x896,99,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,72.85
-POPE,896x896,100,Is there a tv in the image?,"[""yes""]",yes,1.0,2,71.5
-POPE,896x896,101,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,71.77
-POPE,896x896,102,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.78
-POPE,896x896,103,Is there a couch in the image?,"[""yes""]",yes,1.0,2,76.0
-POPE,896x896,104,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,78.29
-POPE,896x896,105,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,69.82
-POPE,896x896,106,Is there a spoon in the image?,"[""yes""]",No,0.0,2,71.41
-POPE,896x896,107,Is there a person in the image?,"[""yes""]",Yes,1.0,2,70.89
-POPE,896x896,108,Is there a person in the image?,"[""yes""]",yes,1.0,2,77.21
-POPE,896x896,109,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,77.11
-POPE,896x896,110,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.69
-POPE,896x896,111,Is there a person in the image?,"[""yes""]",No,0.0,2,74.94
-POPE,896x896,112,Is there a tie in the image?,"[""yes""]",no,0.0,2,69.11
-POPE,896x896,113,Is there a cake in the image?,"[""yes""]",yes,1.0,2,73.46
-POPE,896x896,114,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,70.55
-POPE,896x896,115,Is there a tv in the image?,"[""yes""]",yes,1.0,2,76.52
-POPE,896x896,116,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.93
-POPE,896x896,117,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,73.57
-POPE,896x896,118,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.79
-POPE,896x896,119,Is there a spoon in the image?,"[""yes""]",No,0.0,2,71.16
-POPE,896x896,120,Is there a banana in the image?,"[""yes""]",no,0.0,2,70.98
-POPE,896x896,121,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,77.35
-POPE,896x896,122,Is there a chair in the image?,"[""yes""]",No,0.0,2,81.24
-POPE,896x896,123,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.35
-POPE,896x896,124,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.66
-POPE,896x896,125,Is there a toothbrush in the image?,"[""yes""]",yes,1.0,2,74.98
-POPE,896x896,126,Is there a traffic light in the image?,"[""yes""]",No,0.0,2,71.92
-POPE,896x896,127,Is there a toaster in the image?,"[""yes""]",No,0.0,2,83.0
-POPE,896x896,128,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.95
-POPE,896x896,129,Is there a handbag in the image?,"[""yes""]",yes,1.0,2,70.45
-POPE,896x896,130,Is there a dog in the image?,"[""yes""]",yes,1.0,2,71.03
-POPE,896x896,131,Is there a clock in the image?,"[""yes""]",yes,1.0,2,73.02
-POPE,896x896,132,Is there a bottle in the image?,"[""yes""]",Yes,1.0,2,73.06
-POPE,896x896,133,Is there a fire hydrant in the image?,"[""yes""]",yes,1.0,2,77.29
-POPE,896x896,134,Is there a tv in the image?,"[""yes""]",yes,1.0,2,75.15
-POPE,896x896,135,Is there a boat in the image?,"[""yes""]",yes,1.0,2,78.69
-POPE,896x896,136,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.86
-POPE,896x896,137,Is there a chair in the image?,"[""yes""]",No,0.0,2,69.14
-POPE,896x896,138,Is there a car in the image?,"[""yes""]",No,0.0,2,79.09
-POPE,896x896,139,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.87
-POPE,896x896,140,Is there a tv in the image?,"[""yes""]",yes,1.0,2,73.82
-POPE,896x896,141,Is there a truck in the image?,"[""yes""]",no,0.0,2,73.99
-POPE,896x896,142,Is there a person in the image?,"[""yes""]",yes,1.0,2,67.96
-POPE,896x896,143,Is there a keyboard in the image?,"[""yes""]",yes,1.0,2,68.93
-POPE,896x896,144,Is there a person in the image?,"[""yes""]",yes,1.0,2,81.73
-POPE,896x896,145,Is there a person in the image?,"[""yes""]",yes,1.0,2,78.79
-POPE,896x896,146,Is there a tv in the image?,"[""yes""]",yes,1.0,2,72.54
-POPE,896x896,147,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,76.84
-POPE,896x896,148,Is there a sink in the image?,"[""yes""]",yes,1.0,2,79.23
-POPE,896x896,149,Is there a dog in the image?,"[""yes""]",yes,1.0,2,78.29
-POPE,896x896,150,Is there a vase in the image?,"[""yes""]",yes,1.0,2,70.12
-POPE,896x896,151,Is there a teddy bear in the image?,"[""yes""]",yes,1.0,2,68.44
-POPE,896x896,152,Is there a sink in the image?,"[""yes""]",yes,1.0,2,69.44
-POPE,896x896,153,Is there a broccoli in the image?,"[""yes""]",yes,1.0,2,82.67
-POPE,896x896,154,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,72.65
-POPE,896x896,155,Is there a vase in the image?,"[""yes""]",Yes,1.0,2,73.7
-POPE,896x896,156,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,73.8
-POPE,896x896,157,Is there a person in the image?,"[""yes""]",No,0.0,2,68.24
-POPE,896x896,158,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.89
-POPE,896x896,159,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,78.71
-POPE,896x896,160,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.57
-POPE,896x896,161,Is there a teddy bear in the image?,"[""yes""]",yes,1.0,2,70.71
-POPE,896x896,162,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,71.3
-POPE,896x896,163,Is there a person in the image?,"[""yes""]",yes,1.0,2,67.16
-POPE,896x896,164,Is there a donut in the image?,"[""yes""]",yes,1.0,2,79.81
-POPE,896x896,165,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,75.39
-POPE,896x896,166,Is there a banana in the image?,"[""yes""]",no,0.0,2,75.2
-POPE,896x896,167,Is there a sink in the image?,"[""yes""]",No,0.0,2,72.75
-POPE,896x896,168,Is there a person in the image?,"[""yes""]",yes,1.0,2,70.66
-POPE,896x896,169,Is there a person in the image?,"[""yes""]",yes,1.0,2,68.94
-POPE,896x896,170,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,75.27
-POPE,896x896,171,Is there a spoon in the image?,"[""yes""]",No,0.0,2,70.54
-POPE,896x896,172,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.11
-POPE,896x896,173,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,75.64
-POPE,896x896,174,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,74.31
-POPE,896x896,175,Is there a backpack in the image?,"[""yes""]",No,0.0,2,72.6
-POPE,896x896,176,Is there a tv in the image?,"[""yes""]",No,0.0,2,70.99
-POPE,896x896,177,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.94
-POPE,896x896,178,Is there a spoon in the image?,"[""yes""]",no,0.0,2,73.97
-POPE,896x896,179,Is there a banana in the image?,"[""yes""]",yes,1.0,2,70.1
-POPE,896x896,180,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.58
-POPE,896x896,181,Is there a person in the image?,"[""yes""]",yes,1.0,2,77.54
-POPE,896x896,182,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,82.7
-POPE,896x896,183,Is there a bowl in the image?,"[""yes""]",Yes,1.0,2,75.28
-POPE,896x896,184,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.37
-POPE,896x896,185,Is there a truck in the image?,"[""yes""]",Yes,1.0,2,77.18
-POPE,896x896,186,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,79.88
-POPE,896x896,187,Is there a bowl in the image?,"[""yes""]",Yes,1.0,2,71.89
-POPE,896x896,188,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.29
-POPE,896x896,189,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,70.78
-POPE,896x896,190,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,68.1
-POPE,896x896,191,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.36
-POPE,896x896,192,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,73.02
-POPE,896x896,193,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,83.21
-POPE,896x896,194,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.38
-POPE,896x896,195,Is there a pizza in the image?,"[""yes""]",No,0.0,2,68.97
-POPE,896x896,196,Is there a truck in the image?,"[""yes""]",yes,1.0,2,71.64
-POPE,896x896,197,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.26
-POPE,896x896,198,Is there a vase in the image?,"[""yes""]",yes,1.0,2,78.14
-POPE,896x896,199,Is there a refrigerator in the image?,"[""yes""]",yes,1.0,2,73.62
-POPE,896x896,200,Is there a backpack in the image?,"[""yes""]",no,0.0,2,72.38
-POPE,896x896,201,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.56
-POPE,896x896,202,Is there a person in the image?,"[""yes""]",Yes,1.0,2,72.18
-POPE,896x896,203,Is there a truck in the image?,"[""yes""]",no,0.0,2,78.88
-POPE,896x896,204,Is there a truck in the image?,"[""yes""]",No,0.0,2,82.25
-POPE,896x896,205,Is there a vase in the image?,"[""yes""]",yes,1.0,2,73.92
-POPE,896x896,206,Is there a person in the image?,"[""yes""]",yes,1.0,2,79.14
-POPE,896x896,207,Is there a banana in the image?,"[""yes""]",yes,1.0,2,84.37
-POPE,896x896,208,Is there a person in the image?,"[""yes""]",No,0.0,2,75.79
-POPE,896x896,209,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,71.89
-POPE,896x896,210,Is there a chair in the image?,"[""yes""]",No,0.0,2,71.78
-POPE,896x896,211,Is there a truck in the image?,"[""yes""]",No,0.0,2,74.2
-POPE,896x896,212,Is there a spoon in the image?,"[""yes""]",No,0.0,2,67.67
-POPE,896x896,213,Is there a truck in the image?,"[""yes""]",Yes,1.0,2,77.63
-POPE,896x896,214,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,80.78
-POPE,896x896,215,Is there a pizza in the image?,"[""yes""]",yes,1.0,2,72.64
-POPE,896x896,216,Is there a clock in the image?,"[""yes""]",no,0.0,2,67.0
-POPE,896x896,217,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.33
-POPE,896x896,218,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,74.17
-POPE,896x896,219,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,75.19
-POPE,896x896,220,Is there a chair in the image?,"[""yes""]",yes,1.0,2,77.45
-POPE,896x896,221,Is there a tv in the image?,"[""yes""]",No,0.0,2,73.75
-POPE,896x896,222,Is there a person in the image?,"[""yes""]",Yes,1.0,2,73.82
-POPE,896x896,223,Is there a handbag in the image?,"[""yes""]",No,0.0,2,71.59
-POPE,896x896,224,Is there a car in the image?,"[""yes""]",no,0.0,2,68.96
-POPE,896x896,225,Is there a truck in the image?,"[""yes""]",No,0.0,2,81.95
-POPE,896x896,226,Is there a person in the image?,"[""yes""]",No,0.0,2,84.18
-POPE,896x896,227,Is there a person in the image?,"[""yes""]",Yes,1.0,2,76.88
-POPE,896x896,228,Is there a broccoli in the image?,"[""yes""]",yes,1.0,2,69.26
-POPE,896x896,229,Is there a backpack in the image?,"[""yes""]",No,0.0,2,71.36
-POPE,896x896,230,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,73.13
-POPE,896x896,231,Is there a bowl in the image?,"[""yes""]",Yes,1.0,2,79.0
-POPE,896x896,232,Is there a person in the image?,"[""yes""]",yes,1.0,2,79.28
-POPE,896x896,233,Is there a backpack in the image?,"[""yes""]",No,0.0,2,74.27
-POPE,896x896,234,Is there a backpack in the image?,"[""yes""]",no,0.0,2,74.84
-POPE,896x896,235,Is there a bottle in the image?,"[""yes""]",yes,1.0,2,74.55
-POPE,896x896,236,Is there a truck in the image?,"[""yes""]",yes,1.0,2,82.29
-POPE,896x896,237,Is there a clock in the image?,"[""yes""]",yes,1.0,2,74.32
-POPE,896x896,238,Is there a tv in the image?,"[""yes""]",yes,1.0,2,71.07
-POPE,896x896,239,Is there a bowl in the image?,"[""yes""]",Yes,1.0,2,70.78
-POPE,896x896,240,Is there a tv in the image?,"[""yes""]",No,0.0,2,71.3
-POPE,896x896,241,Is there a spoon in the image?,"[""yes""]",yes,1.0,2,73.38
-POPE,896x896,242,Is there a sink in the image?,"[""yes""]",yes,1.0,2,72.05
-POPE,896x896,243,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.45
-POPE,896x896,244,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,77.4
-POPE,896x896,245,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,72.7
-POPE,896x896,246,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,68.91
-POPE,896x896,247,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.83
-POPE,896x896,248,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,74.3
-POPE,896x896,249,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,68.8
+POPE,224x224,0,Is there a truck in the image?,"[""yes""]",No,0.0,2,14.74
+POPE,224x224,1,Is there a person in the image?,"[""yes""]",Yes,1.0,2,14.74
+POPE,224x224,2,Is there a car in the image?,"[""no""]",No,1.0,2,14.78
+POPE,224x224,3,Is there a person in the image?,"[""yes""]",no,0.0,2,14.26
+POPE,224x224,4,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,12.33
+POPE,224x224,5,Is there a toilet in the image?,"[""no""]",No,1.0,2,12.34
+POPE,224x224,6,Is there a bird in the image?,"[""yes""]",yes,1.0,2,12.37
+POPE,224x224,7,Is there a person in the image?,"[""no""]",no,1.0,2,11.54
+POPE,224x224,8,Is there a car in the image?,"[""no""]",No,1.0,2,10.37
+POPE,224x224,9,Is there a cake in the image?,"[""yes""]",yes,1.0,2,10.37
+POPE,224x224,10,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.37
+POPE,224x224,11,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,10.12
+POPE,224x224,12,Is there a knife in the image?,"[""yes""]",yes,1.0,2,9.73
+POPE,224x224,13,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.74
+POPE,224x224,14,Is there a handbag in the image?,"[""no""]",No,1.0,2,9.73
+POPE,224x224,15,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.73
+POPE,224x224,16,Is there a tv in the image?,"[""yes""]",yes,1.0,2,9.72
+POPE,224x224,17,Is there a bed in the image?,"[""yes""]",yes,1.0,2,9.72
+POPE,224x224,18,Is there a couch in the image?,"[""yes""]",no,0.0,2,9.74
+POPE,224x224,19,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,9.66
+POPE,224x224,20,Is there a skis in the image?,"[""no""]",No,1.0,2,9.65
+POPE,224x224,21,Is there a car in the image?,"[""no""]",No,1.0,2,9.66
+POPE,224x224,22,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.68
+POPE,224x224,23,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.87
+POPE,224x224,24,Is there a person in the image?,"[""no""]",no,1.0,2,10.02
+POPE,224x224,25,Is there a car in the image?,"[""no""]",No,1.0,2,9.92
+POPE,224x224,26,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.92
+POPE,224x224,27,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.98
+POPE,224x224,28,Is there a person in the image?,"[""no""]",no,1.0,2,10.05
+POPE,224x224,29,Is there a traffic light in the image?,"[""no""]",no,1.0,2,9.99
+POPE,224x224,30,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,9.99
+POPE,224x224,31,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.98
+POPE,224x224,32,Is there a backpack in the image?,"[""yes""]",No,0.0,2,9.98
+POPE,224x224,33,Is there a spoon in the image?,"[""no""]",no,1.0,2,9.99
+POPE,224x224,34,Is there a skis in the image?,"[""no""]",No,1.0,2,9.98
+POPE,224x224,35,Is there a bottle in the image?,"[""no""]",no,1.0,2,10.15
+POPE,224x224,36,Is there a chair in the image?,"[""yes""]",yes,1.0,2,10.13
+POPE,224x224,37,Is there a dog in the image?,"[""yes""]",yes,1.0,2,10.14
+POPE,224x224,38,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.14
+POPE,224x224,39,Is there a car in the image?,"[""no""]",No,1.0,2,10.01
+POPE,224x224,40,Is there a frisbee in the image?,"[""no""]",No,1.0,2,10.0
+POPE,224x224,41,Is there a truck in the image?,"[""yes""]",yes,1.0,2,10.01
+POPE,224x224,42,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.98
+POPE,224x224,43,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.74
+POPE,224x224,44,Is there a skis in the image?,"[""no""]",No,1.0,2,9.76
+POPE,224x224,45,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.74
+POPE,224x224,46,Is there a person in the image?,"[""no""]",yes,0.0,2,9.7
+POPE,224x224,47,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.63
+POPE,224x224,48,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.64
+POPE,224x224,49,Is there a person in the image?,"[""no""]",No,1.0,2,9.64
+POPE,224x224,50,Is there a person in the image?,"[""yes""]",no,0.0,2,9.61
+POPE,224x224,51,Is there a banana in the image?,"[""yes""]",no,0.0,2,9.5
+POPE,224x224,52,Is there a bowl in the image?,"[""no""]",no,1.0,2,9.5
+POPE,224x224,53,Is there a car in the image?,"[""no""]",No,1.0,2,9.5
+POPE,224x224,54,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,9.53
+POPE,224x224,55,Is there a person in the image?,"[""yes""]",No,0.0,2,9.46
+POPE,224x224,56,Is there a cup in the image?,"[""no""]",No,1.0,2,9.46
+POPE,224x224,57,Is there a chair in the image?,"[""yes""]",no,0.0,2,9.46
+POPE,224x224,58,Is there a person in the image?,"[""no""]",No,1.0,2,9.61
+POPE,224x224,59,Is there a dog in the image?,"[""yes""]",yes,1.0,2,9.62
+POPE,224x224,60,Is there a sandwich in the image?,"[""yes""]",yes,1.0,2,9.62
+POPE,224x224,61,Is there a person in the image?,"[""no""]",No,1.0,2,9.62
+POPE,224x224,62,Is there a truck in the image?,"[""no""]",No,1.0,2,9.86
+POPE,224x224,63,Is there a sink in the image?,"[""no""]",No,1.0,2,9.92
+POPE,224x224,64,Is there a cup in the image?,"[""no""]",no,1.0,2,9.93
+POPE,224x224,65,Is there a person in the image?,"[""yes""]",No,0.0,2,9.96
+POPE,224x224,66,Is there a person in the image?,"[""no""]",No,1.0,2,10.07
+POPE,224x224,67,Is there a couch in the image?,"[""yes""]",no,0.0,2,10.1
+POPE,224x224,68,Is there a person in the image?,"[""no""]",No,1.0,2,10.06
+POPE,224x224,69,Is there a person in the image?,"[""yes""]",no,0.0,2,10.1
+POPE,224x224,70,Is there a cup in the image?,"[""no""]",No,1.0,2,10.12
+POPE,224x224,71,Is there a cup in the image?,"[""no""]",No,1.0,2,10.12
+POPE,224x224,72,Is there a car in the image?,"[""no""]",No,1.0,2,10.15
+POPE,224x224,73,Is there a spoon in the image?,"[""yes""]",no,0.0,2,10.12
+POPE,224x224,74,Is there a bottle in the image?,"[""no""]",No,1.0,2,8.1
+POPE,224x224,75,Is there a baseball bat in the image?,"[""no""]",no,1.0,2,10.15
+POPE,224x224,76,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.13
+POPE,224x224,77,Is there a traffic light in the image?,"[""no""]",no,1.0,2,10.15
+POPE,224x224,78,Is there an oven in the imange?,"[""no""]",No,1.0,2,10.03
+POPE,224x224,79,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.02
+POPE,224x224,80,Is there a vase in the image?,"[""yes""]",yes,1.0,2,10.07
+POPE,224x224,81,Is there a tv in the image?,"[""yes""]",No,0.0,2,10.04
+POPE,224x224,82,Is there a car in the image?,"[""no""]",No,1.0,2,10.02
+POPE,224x224,83,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.03
+POPE,224x224,84,Is there a car in the image?,"[""no""]",No,1.0,2,10.03
+POPE,224x224,85,Is there a person in the image?,"[""no""]",No,1.0,2,10.05
+POPE,224x224,86,Is there a spoon in the image?,"[""yes""]",no,0.0,2,10.23
+POPE,224x224,87,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,10.19
+POPE,224x224,88,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,8.15
+POPE,224x224,89,Is there a car in the image?,"[""no""]",No,1.0,2,10.19
+POPE,224x224,90,Is there a dining table in the image?,"[""no""]",No,1.0,2,10.17
+POPE,224x224,91,Is there a person in the image?,"[""no""]",No,1.0,2,10.18
+POPE,224x224,92,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.17
+POPE,224x224,93,Is there a tv in the image?,"[""yes""]",no,0.0,2,8.17
+POPE,224x224,94,Is there a skis in the image?,"[""no""]",No,1.0,2,9.96
+POPE,224x224,95,Is there a bird in the image?,"[""yes""]",yes,1.0,2,9.96
+POPE,224x224,96,Is there a bird in the image?,"[""yes""]",yes,1.0,2,9.96
+POPE,224x224,97,Is there a chair in the image?,"[""yes""]",No,0.0,2,10.0
+POPE,224x224,98,Is there a person in the image?,"[""no""]",No,1.0,2,10.2
+POPE,224x224,99,Is there a car in the image?,"[""no""]",No,1.0,2,10.2
+POPE,224x224,100,Is there a spoon in the image?,"[""yes""]",no,0.0,2,10.2
+POPE,224x224,101,Is there a car in the image?,"[""no""]",No,1.0,2,8.2
+POPE,224x224,102,Is there a chair in the image?,"[""no""]",no,1.0,2,10.2
+POPE,224x224,103,Is there a bowl in the image?,"[""no""]",No,1.0,2,8.16
+POPE,224x224,104,Is there a dining table in the image?,"[""no""]",no,1.0,2,10.23
+POPE,224x224,105,Is there a laptop in the image?,"[""yes""]",no,0.0,2,10.2
+POPE,224x224,106,Is there a person in the image?,"[""no""]",No,1.0,2,10.15
+POPE,224x224,107,Is there a car in the image?,"[""no""]",No,1.0,2,10.05
+POPE,224x224,108,Is there a tie in the image?,"[""yes""]",no,0.0,2,10.05
+POPE,224x224,109,Is there a chair in the image?,"[""yes""]",No,0.0,2,10.08
+POPE,224x224,110,Is there a dining table in the image?,"[""no""]",No,1.0,2,10.03
+POPE,224x224,111,Is there a dining table in the image?,"[""no""]",No,1.0,2,8.06
+POPE,224x224,112,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,8.03
+POPE,224x224,113,Is there a tv in the image?,"[""no""]",No,1.0,2,8.06
+POPE,224x224,114,Is there a person in the image?,"[""no""]",No,1.0,2,10.04
+POPE,224x224,115,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.98
+POPE,224x224,116,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.95
+POPE,224x224,117,Is there a person in the image?,"[""no""]",No,1.0,2,9.96
+POPE,224x224,118,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.08
+POPE,224x224,119,Is there a person in the image?,"[""no""]",No,1.0,2,10.11
+POPE,224x224,120,Is there a person in the image?,"[""yes""]",no,0.0,2,10.13
+POPE,224x224,121,Is there a person in the image?,"[""no""]",No,1.0,2,10.11
+POPE,224x224,122,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.89
+POPE,224x224,123,Is there a car in the image?,"[""no""]",No,1.0,2,9.91
+POPE,224x224,124,Is there a person in the image?,"[""no""]",No,1.0,2,9.92
+POPE,224x224,125,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.92
+POPE,224x224,126,Is there a car in the image?,"[""no""]",No,1.0,2,10.1
+POPE,224x224,127,Is there a person in the image?,"[""no""]",No,1.0,2,8.05
+POPE,224x224,128,Is there a car in the image?,"[""no""]",No,1.0,2,10.07
+POPE,224x224,129,Is there a car in the image?,"[""no""]",No,1.0,2,10.12
+POPE,224x224,130,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,10.2
+POPE,224x224,131,Is there a dining table in the image?,"[""no""]",No,1.0,2,10.23
+POPE,224x224,132,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.18
+POPE,224x224,133,Is there a bottle in the image?,"[""no""]",No,1.0,2,10.18
+POPE,224x224,134,Is there a dining table in the image?,"[""no""]",No,1.0,2,10.15
+POPE,224x224,135,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.17
+POPE,224x224,136,Is there a person in the image?,"[""no""]",No,1.0,2,10.19
+POPE,224x224,137,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,10.2
+POPE,224x224,138,Is there a tv in the image?,"[""no""]",No,1.0,2,10.03
+POPE,224x224,139,Is there a car in the image?,"[""no""]",No,1.0,2,10.04
+POPE,224x224,140,Is there a car in the image?,"[""no""]",No,1.0,2,10.04
+POPE,224x224,141,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.06
+POPE,224x224,142,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.96
+POPE,224x224,143,Is there a bear in the image?,"[""no""]",No,1.0,2,9.96
+POPE,224x224,144,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.97
+POPE,224x224,145,Is there a person in the image?,"[""yes""]",No,0.0,2,9.94
+POPE,224x224,146,Is there a car in the image?,"[""no""]",No,1.0,2,9.87
+POPE,224x224,147,Is there a handbag in the image?,"[""no""]",No,1.0,2,9.9
+POPE,224x224,148,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.87
+POPE,224x224,149,Is there a backpack in the image?,"[""yes""]",No,0.0,2,9.78
+POPE,224x224,150,Is there a car in the image?,"[""no""]",No,1.0,2,9.66
+POPE,224x224,151,Is there a car in the image?,"[""no""]",No,1.0,2,9.66
+POPE,224x224,152,Is there a tv in the image?,"[""yes""]",yes,1.0,2,9.69
+POPE,224x224,153,Is there a skis in the image?,"[""no""]",no,1.0,2,9.51
+POPE,224x224,154,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.44
+POPE,224x224,155,Is there a handbag in the image?,"[""no""]",No,1.0,2,9.41
+POPE,224x224,156,Is there a car in the image?,"[""no""]",No,1.0,2,7.53
+POPE,224x224,157,Is there a car in the image?,"[""no""]",No,1.0,2,9.64
+POPE,224x224,158,Is there a car in the image?,"[""yes""]",No,0.0,2,9.81
+POPE,224x224,159,Is there a potted plant in the image?,"[""no""]",No,1.0,2,9.79
+POPE,224x224,160,Is there a sink in the image?,"[""yes""]",yes,1.0,2,9.8
+POPE,224x224,161,Is there a person in the image?,"[""yes""]",yes,1.0,2,8.04
+POPE,224x224,162,Is there a person in the image?,"[""yes""]",No,0.0,2,10.04
+POPE,224x224,163,Is there a truck in the image?,"[""yes""]",no,0.0,2,10.03
+POPE,224x224,164,Is there a dog in the image?,"[""yes""]",no,0.0,2,10.04
+POPE,224x224,165,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.12
+POPE,224x224,166,Is there a spoon in the image?,"[""yes""]",yes,1.0,2,10.12
+POPE,224x224,167,Is there a person in the image?,"[""no""]",No,1.0,2,10.11
+POPE,224x224,168,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.12
+POPE,224x224,169,Is there a potted plant in the image?,"[""no""]",No,1.0,2,8.13
+POPE,224x224,170,Is there a potted plant in the image?,"[""no""]",No,1.0,2,10.18
+POPE,224x224,171,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,10.18
+POPE,224x224,172,Is there a person in the image?,"[""no""]",No,1.0,2,10.18
+POPE,224x224,173,Is there a car in the image?,"[""no""]",No,1.0,2,8.16
+POPE,224x224,174,Is there a person in the image?,"[""yes""]",yes,1.0,2,8.16
+POPE,224x224,175,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.22
+POPE,224x224,176,Is there a car in the image?,"[""no""]",No,1.0,2,10.21
+POPE,224x224,177,Is there a couch in the image?,"[""no""]",No,1.0,2,10.23
+POPE,224x224,178,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,10.3
+POPE,224x224,179,Is there a banana in the image?,"[""yes""]",yes,1.0,2,10.25
+POPE,224x224,180,Is there a bicycle in the image?,"[""no""]",No,1.0,2,10.29
+POPE,224x224,181,Is there a dog in the image?,"[""yes""]",No,0.0,2,10.1
+POPE,224x224,182,Is there a car in the image?,"[""no""]",No,1.0,2,10.07
+POPE,224x224,183,Is there a car in the image?,"[""no""]",No,1.0,2,10.05
+POPE,224x224,184,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,10.11
+POPE,224x224,185,Is there a car in the image?,"[""no""]",No,1.0,2,10.01
+POPE,224x224,186,Is there a bowl in the image?,"[""yes""]",No,0.0,2,10.0
+POPE,224x224,187,Is there a person in the image?,"[""yes""]",no,0.0,2,10.02
+POPE,224x224,188,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.0
+POPE,224x224,189,Is there a dining table in the image?,"[""no""]",No,1.0,2,10.1
+POPE,224x224,190,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,10.13
+POPE,224x224,191,Is there a person in the image?,"[""no""]",no,1.0,2,8.14
+POPE,224x224,192,Is there a backpack in the image?,"[""yes""]",no,0.0,2,10.13
+POPE,224x224,193,Is there a person in the image?,"[""yes""]",yes,1.0,2,10.13
+POPE,224x224,194,Is there a dining table in the image?,"[""no""]",No,1.0,2,10.17
+POPE,224x224,195,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.14
+POPE,224x224,196,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,10.14
+POPE,224x224,197,Is there a truck in the image?,"[""yes""]",no,0.0,2,10.14
+POPE,224x224,198,Is there a sink in the image?,"[""yes""]",yes,1.0,2,10.13
+POPE,224x224,199,Is there a car in the image?,"[""no""]",No,1.0,2,10.17
+POPE,224x224,200,Is there a person in the image?,"[""no""]",No,1.0,2,10.14
+POPE,224x224,201,Is there a tv in the image?,"[""yes""]",no,0.0,2,9.98
+POPE,224x224,202,Is there a person in the image?,"[""no""]",No,1.0,2,10.0
+POPE,224x224,203,Is there a person in the image?,"[""no""]",No,1.0,2,9.98
+POPE,224x224,204,Is there a tv in the image?,"[""yes""]",no,0.0,2,9.92
+POPE,224x224,205,Is there a car in the image?,"[""no""]",No,1.0,2,9.72
+POPE,224x224,206,Is there a chair in the image?,"[""yes""]",No,0.0,2,9.71
+POPE,224x224,207,Is there a handbag in the image?,"[""no""]",No,1.0,2,9.72
+POPE,224x224,208,Is there a bowl in the image?,"[""no""]",no,1.0,2,9.76
+POPE,224x224,209,Is there a car in the image?,"[""yes""]",No,0.0,2,7.78
+POPE,224x224,210,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.75
+POPE,224x224,211,Is there a car in the image?,"[""no""]",No,1.0,2,9.73
+POPE,224x224,212,Is there a truck in the image?,"[""yes""]",No,0.0,2,9.76
+POPE,224x224,213,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.95
+POPE,224x224,214,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.95
+POPE,224x224,215,Is there a potted plant in the image?,"[""no""]",yes,0.0,2,9.96
+POPE,224x224,216,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,9.84
+POPE,224x224,217,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,9.66
+POPE,224x224,218,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.66
+POPE,224x224,219,Is there a traffic light in the image?,"[""no""]",No,1.0,2,9.66
+POPE,224x224,220,Is there an orange in the imange?,"[""no""]",No,1.0,2,9.55
+POPE,224x224,221,Is there a bowl in the image?,"[""no""]",No,1.0,2,9.43
+POPE,224x224,222,Is there a person in the image?,"[""no""]",No,1.0,2,9.43
+POPE,224x224,223,Is there a vase in the image?,"[""yes""]",no,0.0,2,9.43
+POPE,224x224,224,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.71
+POPE,224x224,225,Is there a dining table in the image?,"[""no""]",No,1.0,2,9.86
+POPE,224x224,226,Is there a person in the image?,"[""no""]",No,1.0,2,9.86
+POPE,224x224,227,Is there a person in the image?,"[""no""]",No,1.0,2,9.86
+POPE,224x224,228,Is there a person in the image?,"[""yes""]",no,0.0,2,10.01
+POPE,224x224,229,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.04
+POPE,224x224,230,Is there a sink in the image?,"[""yes""]",yes,1.0,2,10.04
+POPE,224x224,231,Is there a tv in the image?,"[""yes""]",no,0.0,2,10.05
+POPE,224x224,232,Is there a backpack in the image?,"[""yes""]",no,0.0,2,10.1
+POPE,224x224,233,Is there a person in the image?,"[""yes""]",Yes,1.0,2,10.05
+POPE,224x224,234,Is there a bear in the image?,"[""no""]",yes,0.0,2,10.06
+POPE,224x224,235,Is there a tv in the image?,"[""yes""]",no,0.0,2,10.04
+POPE,224x224,236,Is there a car in the image?,"[""no""]",No,1.0,2,10.19
+POPE,224x224,237,Is there a bowl in the image?,"[""no""]",yes,0.0,2,10.19
+POPE,224x224,238,Is there a backpack in the image?,"[""no""]",no,1.0,2,10.24
+POPE,224x224,239,Is there a handbag in the image?,"[""no""]",yes,0.0,2,10.09
+POPE,224x224,240,Is there a tv in the image?,"[""yes""]",No,0.0,2,9.71
+POPE,224x224,241,Is there a car in the image?,"[""no""]",No,1.0,2,9.71
+POPE,224x224,242,Is there a dog in the image?,"[""yes""]",yes,1.0,2,9.74
+POPE,224x224,243,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,9.54
+POPE,224x224,244,Is there a person in the image?,"[""yes""]",Yes,1.0,2,9.31
+POPE,224x224,245,Is there a chair in the image?,"[""yes""]",yes,1.0,2,9.28
+POPE,224x224,246,Is there a person in the image?,"[""no""]",No,1.0,2,9.28
+POPE,224x224,247,Is there a person in the image?,"[""yes""]",yes,1.0,2,9.38
+POPE,224x224,248,Is there a dog in the image?,"[""yes""]",yes,1.0,2,9.44
+POPE,224x224,249,Is there a car in the image?,"[""no""]",No,1.0,2,7.52
+POPE,448x448,0,Is there a truck in the image?,"[""yes""]",No,0.0,2,18.81
+POPE,448x448,1,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.82
+POPE,448x448,2,Is there a car in the image?,"[""no""]",No,1.0,2,17.46
+POPE,448x448,3,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.86
+POPE,448x448,4,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,22.62
+POPE,448x448,5,Is there a toilet in the image?,"[""no""]",No,1.0,2,19.22
+POPE,448x448,6,Is there a bird in the image?,"[""yes""]",yes,1.0,2,21.56
+POPE,448x448,7,Is there a person in the image?,"[""no""]",No,1.0,2,21.73
+POPE,448x448,8,Is there a car in the image?,"[""no""]",No,1.0,2,20.72
+POPE,448x448,9,Is there a cake in the image?,"[""yes""]",yes,1.0,2,20.49
+POPE,448x448,10,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.52
+POPE,448x448,11,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,20.52
+POPE,448x448,12,Is there a knife in the image?,"[""yes""]",yes,1.0,2,19.77
+POPE,448x448,13,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.77
+POPE,448x448,14,Is there a handbag in the image?,"[""no""]",No,1.0,2,21.36
+POPE,448x448,15,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.29
+POPE,448x448,16,Is there a tv in the image?,"[""yes""]",yes,1.0,2,18.87
+POPE,448x448,17,Is there a bed in the image?,"[""yes""]",yes,1.0,2,21.09
+POPE,448x448,18,Is there a couch in the image?,"[""yes""]",yes,1.0,2,19.14
+POPE,448x448,19,Is there a bowl in the image?,"[""yes""]",no,0.0,2,19.16
+POPE,448x448,20,Is there a skis in the image?,"[""no""]",No,1.0,2,21.3
+POPE,448x448,21,Is there a car in the image?,"[""no""]",No,1.0,2,21.28
+POPE,448x448,22,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.28
+POPE,448x448,23,Is there a sink in the image?,"[""yes""]",yes,1.0,2,18.83
+POPE,448x448,24,Is there a person in the image?,"[""no""]",No,1.0,2,20.76
+POPE,448x448,25,Is there a car in the image?,"[""no""]",No,1.0,2,21.19
+POPE,448x448,26,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.36
+POPE,448x448,27,Is there a backpack in the image?,"[""yes""]",no,0.0,2,21.69
+POPE,448x448,28,Is there a person in the image?,"[""no""]",no,1.0,2,19.59
+POPE,448x448,29,Is there a traffic light in the image?,"[""no""]",no,1.0,2,20.78
+POPE,448x448,30,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,18.5
+POPE,448x448,31,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.62
+POPE,448x448,32,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,18.6
+POPE,448x448,33,Is there a spoon in the image?,"[""no""]",no,1.0,2,19.5
+POPE,448x448,34,Is there a skis in the image?,"[""no""]",No,1.0,2,19.8
+POPE,448x448,35,Is there a bottle in the image?,"[""no""]",Yes,0.0,2,19.2
+POPE,448x448,36,Is there a chair in the image?,"[""yes""]",yes,1.0,2,19.19
+POPE,448x448,37,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.81
+POPE,448x448,38,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.81
+POPE,448x448,39,Is there a car in the image?,"[""no""]",no,1.0,2,21.77
+POPE,448x448,40,Is there a frisbee in the image?,"[""no""]",No,1.0,2,19.59
+POPE,448x448,41,Is there a truck in the image?,"[""yes""]",yes,1.0,2,21.52
+POPE,448x448,42,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.39
+POPE,448x448,43,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,19.58
+POPE,448x448,44,Is there a skis in the image?,"[""no""]",No,1.0,2,21.74
+POPE,448x448,45,Is there a person in the image?,"[""yes""]",yes,1.0,2,23.25
+POPE,448x448,46,Is there a person in the image?,"[""no""]",No,1.0,2,20.79
+POPE,448x448,47,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.24
+POPE,448x448,48,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.66
+POPE,448x448,49,Is there a person in the image?,"[""no""]",No,1.0,2,18.46
+POPE,448x448,50,Is there a person in the image?,"[""yes""]",no,0.0,2,20.96
+POPE,448x448,51,Is there a banana in the image?,"[""yes""]",yes,1.0,2,21.66
+POPE,448x448,52,Is there a bowl in the image?,"[""no""]",no,1.0,2,19.1
+POPE,448x448,53,Is there a car in the image?,"[""no""]",No,1.0,2,20.99
+POPE,448x448,54,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,18.82
+POPE,448x448,55,Is there a person in the image?,"[""yes""]",No,0.0,2,20.78
+POPE,448x448,56,Is there a cup in the image?,"[""no""]",No,1.0,2,18.56
+POPE,448x448,57,Is there a chair in the image?,"[""yes""]",No,0.0,2,18.56
+POPE,448x448,58,Is there a person in the image?,"[""no""]",No,1.0,2,21.52
+POPE,448x448,59,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.57
+POPE,448x448,60,Is there a sandwich in the image?,"[""yes""]",yes,1.0,2,22.0
+POPE,448x448,61,Is there a person in the image?,"[""no""]",No,1.0,2,22.0
+POPE,448x448,62,Is there a truck in the image?,"[""no""]",No,1.0,2,21.42
+POPE,448x448,63,Is there a sink in the image?,"[""no""]",No,1.0,2,19.28
+POPE,448x448,64,Is there a cup in the image?,"[""no""]",yes,0.0,2,21.7
+POPE,448x448,65,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.7
+POPE,448x448,66,Is there a person in the image?,"[""no""]",No,1.0,2,19.81
+POPE,448x448,67,Is there a couch in the image?,"[""yes""]",No,0.0,2,19.75
+POPE,448x448,68,Is there a person in the image?,"[""no""]",No,1.0,2,20.02
+POPE,448x448,69,Is there a person in the image?,"[""yes""]",no,0.0,2,22.23
+POPE,448x448,70,Is there a cup in the image?,"[""no""]",No,1.0,2,19.4
+POPE,448x448,71,Is there a cup in the image?,"[""no""]",Yes,0.0,2,21.6
+POPE,448x448,72,Is there a car in the image?,"[""no""]",No,1.0,2,22.11
+POPE,448x448,73,Is there a spoon in the image?,"[""yes""]",No,0.0,2,21.74
+POPE,448x448,74,Is there a bottle in the image?,"[""no""]",No,1.0,2,18.76
+POPE,448x448,75,Is there a baseball bat in the image?,"[""no""]",no,1.0,2,18.69
+POPE,448x448,76,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.56
+POPE,448x448,77,Is there a traffic light in the image?,"[""no""]",No,1.0,2,18.92
+POPE,448x448,78,Is there an oven in the imange?,"[""no""]",No,1.0,2,19.43
+POPE,448x448,79,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.33
+POPE,448x448,80,Is there a vase in the image?,"[""yes""]",yes,1.0,2,19.05
+POPE,448x448,81,Is there a tv in the image?,"[""yes""]",No,0.0,2,20.71
+POPE,448x448,82,Is there a car in the image?,"[""no""]",No,1.0,2,18.53
+POPE,448x448,83,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.38
+POPE,448x448,84,Is there a car in the image?,"[""no""]",No,1.0,2,19.26
+POPE,448x448,85,Is there a person in the image?,"[""no""]",No,1.0,2,19.78
+POPE,448x448,86,Is there a spoon in the image?,"[""yes""]",no,0.0,2,19.8
+POPE,448x448,87,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,19.4
+POPE,448x448,88,Is there a snowboard in the image?,"[""yes""]",no,0.0,2,19.39
+POPE,448x448,89,Is there a car in the image?,"[""no""]",No,1.0,2,22.2
+POPE,448x448,90,Is there a dining table in the image?,"[""no""]",No,1.0,2,20.06
+POPE,448x448,91,Is there a person in the image?,"[""no""]",No,1.0,2,20.35
+POPE,448x448,92,Is there a person in the image?,"[""yes""]",yes,1.0,2,22.61
+POPE,448x448,93,Is there a tv in the image?,"[""yes""]",No,0.0,2,20.3
+POPE,448x448,94,Is there a skis in the image?,"[""no""]",No,1.0,2,22.55
+POPE,448x448,95,Is there a bird in the image?,"[""yes""]",yes,1.0,2,22.81
+POPE,448x448,96,Is there a bird in the image?,"[""yes""]",yes,1.0,2,20.39
+POPE,448x448,97,Is there a chair in the image?,"[""yes""]",No,0.0,2,19.76
+POPE,448x448,98,Is there a person in the image?,"[""no""]",No,1.0,2,21.82
+POPE,448x448,99,Is there a car in the image?,"[""no""]",No,1.0,2,21.61
+POPE,448x448,100,Is there a spoon in the image?,"[""yes""]",No,0.0,2,19.31
+POPE,448x448,101,Is there a car in the image?,"[""no""]",No,1.0,2,21.04
+POPE,448x448,102,Is there a chair in the image?,"[""no""]",no,1.0,2,18.8
+POPE,448x448,103,Is there a bowl in the image?,"[""no""]",No,1.0,2,18.57
+POPE,448x448,104,Is there a dining table in the image?,"[""no""]",No,1.0,2,18.98
+POPE,448x448,105,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,19.29
+POPE,448x448,106,Is there a person in the image?,"[""no""]",No,1.0,2,18.9
+POPE,448x448,107,Is there a car in the image?,"[""no""]",No,1.0,2,18.69
+POPE,448x448,108,Is there a tie in the image?,"[""yes""]",yes,1.0,2,18.6
+POPE,448x448,109,Is there a chair in the image?,"[""yes""]",No,0.0,2,20.62
+POPE,448x448,110,Is there a dining table in the image?,"[""no""]",No,1.0,2,19.58
+POPE,448x448,111,Is there a dining table in the image?,"[""no""]",No,1.0,2,21.98
+POPE,448x448,112,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,18.69
+POPE,448x448,113,Is there a tv in the image?,"[""no""]",No,1.0,2,18.69
+POPE,448x448,114,Is there a person in the image?,"[""no""]",No,1.0,2,18.78
+POPE,448x448,115,Is there a dining table in the image?,"[""no""]",No,1.0,2,18.79
+POPE,448x448,116,Is there a dining table in the image?,"[""no""]",No,1.0,2,19.2
+POPE,448x448,117,Is there a person in the image?,"[""no""]",No,1.0,2,21.33
+POPE,448x448,118,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.51
+POPE,448x448,119,Is there a person in the image?,"[""no""]",No,1.0,2,22.62
+POPE,448x448,120,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.35
+POPE,448x448,121,Is there a person in the image?,"[""no""]",No,1.0,2,21.7
+POPE,448x448,122,Is there a dining table in the image?,"[""no""]",No,1.0,2,20.24
+POPE,448x448,123,Is there a car in the image?,"[""no""]",No,1.0,2,22.49
+POPE,448x448,124,Is there a person in the image?,"[""no""]",No,1.0,2,20.35
+POPE,448x448,125,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.84
+POPE,448x448,126,Is there a car in the image?,"[""no""]",No,1.0,2,18.84
+POPE,448x448,127,Is there a person in the image?,"[""no""]",No,1.0,2,21.1
+POPE,448x448,128,Is there a car in the image?,"[""no""]",No,1.0,2,19.31
+POPE,448x448,129,Is there a car in the image?,"[""no""]",No,1.0,2,19.52
+POPE,448x448,130,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,22.35
+POPE,448x448,131,Is there a dining table in the image?,"[""no""]",No,1.0,2,19.71
+POPE,448x448,132,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.27
+POPE,448x448,133,Is there a bottle in the image?,"[""no""]",No,1.0,2,18.93
+POPE,448x448,134,Is there a dining table in the image?,"[""no""]",No,1.0,2,20.79
+POPE,448x448,135,Is there a person in the image?,"[""yes""]",no,0.0,2,21.31
+POPE,448x448,136,Is there a person in the image?,"[""no""]",No,1.0,2,19.66
+POPE,448x448,137,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,21.97
+POPE,448x448,138,Is there a tv in the image?,"[""no""]",No,1.0,2,19.9
+POPE,448x448,139,Is there a car in the image?,"[""no""]",No,1.0,2,21.87
+POPE,448x448,140,Is there a car in the image?,"[""no""]",No,1.0,2,21.53
+POPE,448x448,141,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.4
+POPE,448x448,142,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.17
+POPE,448x448,143,Is there a bear in the image?,"[""no""]",Yes,0.0,2,20.98
+POPE,448x448,144,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.81
+POPE,448x448,145,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.34
+POPE,448x448,146,Is there a car in the image?,"[""no""]",No,1.0,2,19.28
+POPE,448x448,147,Is there a handbag in the image?,"[""no""]",No,1.0,2,18.73
+POPE,448x448,148,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.64
+POPE,448x448,149,Is there a backpack in the image?,"[""yes""]",No,0.0,2,20.8
+POPE,448x448,150,Is there a car in the image?,"[""no""]",No,1.0,2,20.84
+POPE,448x448,151,Is there a car in the image?,"[""no""]",No,1.0,2,19.78
+POPE,448x448,152,Is there a tv in the image?,"[""yes""]",yes,1.0,2,19.92
+POPE,448x448,153,Is there a skis in the image?,"[""no""]",No,1.0,2,19.13
+POPE,448x448,154,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.13
+POPE,448x448,155,Is there a handbag in the image?,"[""no""]",No,1.0,2,20.89
+POPE,448x448,156,Is there a car in the image?,"[""no""]",No,1.0,2,18.8
+POPE,448x448,157,Is there a car in the image?,"[""no""]",No,1.0,2,19.14
+POPE,448x448,158,Is there a car in the image?,"[""yes""]",No,0.0,2,19.22
+POPE,448x448,159,Is there a potted plant in the image?,"[""no""]",No,1.0,2,19.9
+POPE,448x448,160,Is there a sink in the image?,"[""yes""]",yes,1.0,2,22.18
+POPE,448x448,161,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.22
+POPE,448x448,162,Is there a person in the image?,"[""yes""]",No,0.0,2,19.99
+POPE,448x448,163,Is there a truck in the image?,"[""yes""]",yes,1.0,2,19.24
+POPE,448x448,164,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.15
+POPE,448x448,165,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,18.98
+POPE,448x448,166,Is there a spoon in the image?,"[""yes""]",no,0.0,2,21.31
+POPE,448x448,167,Is there a person in the image?,"[""no""]",No,1.0,2,19.53
+POPE,448x448,168,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.42
+POPE,448x448,169,Is there a potted plant in the image?,"[""no""]",No,1.0,2,19.32
+POPE,448x448,170,Is there a potted plant in the image?,"[""no""]",No,1.0,2,19.3
+POPE,448x448,171,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,19.15
+POPE,448x448,172,Is there a person in the image?,"[""no""]",No,1.0,2,21.27
+POPE,448x448,173,Is there a car in the image?,"[""no""]",No,1.0,2,19.14
+POPE,448x448,174,Is there a person in the image?,"[""yes""]",yes,1.0,2,18.79
+POPE,448x448,175,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.69
+POPE,448x448,176,Is there a car in the image?,"[""no""]",No,1.0,2,19.17
+POPE,448x448,177,Is there a couch in the image?,"[""no""]",No,1.0,2,21.46
+POPE,448x448,178,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,19.87
+POPE,448x448,179,Is there a banana in the image?,"[""yes""]",yes,1.0,2,19.89
+POPE,448x448,180,Is there a bicycle in the image?,"[""no""]",no,1.0,2,22.1
+POPE,448x448,181,Is there a dog in the image?,"[""yes""]",No,0.0,2,19.89
+POPE,448x448,182,Is there a car in the image?,"[""no""]",No,1.0,2,19.94
+POPE,448x448,183,Is there a car in the image?,"[""no""]",No,1.0,2,20.0
+POPE,448x448,184,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,22.16
+POPE,448x448,185,Is there a car in the image?,"[""no""]",No,1.0,2,22.2
+POPE,448x448,186,Is there a bowl in the image?,"[""yes""]",No,0.0,2,19.58
+POPE,448x448,187,Is there a person in the image?,"[""yes""]",Yes,1.0,2,21.62
+POPE,448x448,188,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.77
+POPE,448x448,189,Is there a dining table in the image?,"[""no""]",No,1.0,2,19.68
+POPE,448x448,190,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,19.16
+POPE,448x448,191,Is there a person in the image?,"[""no""]",no,1.0,2,21.13
+POPE,448x448,192,Is there a backpack in the image?,"[""yes""]",no,0.0,2,19.01
+POPE,448x448,193,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.12
+POPE,448x448,194,Is there a dining table in the image?,"[""no""]",No,1.0,2,21.92
+POPE,448x448,195,Is there a person in the image?,"[""yes""]",Yes,1.0,2,19.93
+POPE,448x448,196,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,19.91
+POPE,448x448,197,Is there a truck in the image?,"[""yes""]",no,0.0,2,19.91
+POPE,448x448,198,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.05
+POPE,448x448,199,Is there a car in the image?,"[""no""]",No,1.0,2,19.04
+POPE,448x448,200,Is there a person in the image?,"[""no""]",No,1.0,2,21.22
+POPE,448x448,201,Is there a tv in the image?,"[""yes""]",No,0.0,2,19.12
+POPE,448x448,202,Is there a person in the image?,"[""no""]",No,1.0,2,21.2
+POPE,448x448,203,Is there a person in the image?,"[""no""]",No,1.0,2,19.09
+POPE,448x448,204,Is there a tv in the image?,"[""yes""]",no,0.0,2,21.2
+POPE,448x448,205,Is there a car in the image?,"[""no""]",No,1.0,2,19.13
+POPE,448x448,206,Is there a chair in the image?,"[""yes""]",No,0.0,2,21.56
+POPE,448x448,207,Is there a handbag in the image?,"[""no""]",No,1.0,2,19.5
+POPE,448x448,208,Is there a bowl in the image?,"[""no""]",yes,0.0,2,20.51
+POPE,448x448,209,Is there a car in the image?,"[""yes""]",No,0.0,2,20.45
+POPE,448x448,210,Is there a dining table in the image?,"[""no""]",No,1.0,2,20.35
+POPE,448x448,211,Is there a car in the image?,"[""no""]",No,1.0,2,20.36
+POPE,448x448,212,Is there a truck in the image?,"[""yes""]",yes,1.0,2,23.37
+POPE,448x448,213,Is there a dining table in the image?,"[""no""]",No,1.0,2,20.98
+POPE,448x448,214,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.76
+POPE,448x448,215,Is there a potted plant in the image?,"[""no""]",No,1.0,2,19.98
+POPE,448x448,216,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,18.47
+POPE,448x448,217,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,18.84
+POPE,448x448,218,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.24
+POPE,448x448,219,Is there a traffic light in the image?,"[""no""]",No,1.0,2,21.33
+POPE,448x448,220,Is there an orange in the imange?,"[""no""]",No,1.0,2,19.26
+POPE,448x448,221,Is there a bowl in the image?,"[""no""]",No,1.0,2,19.35
+POPE,448x448,222,Is there a person in the image?,"[""no""]",No,1.0,2,21.55
+POPE,448x448,223,Is there a vase in the image?,"[""yes""]",Yes,1.0,2,19.5
+POPE,448x448,224,Is there a dining table in the image?,"[""no""]",No,1.0,2,19.53
+POPE,448x448,225,Is there a dining table in the image?,"[""no""]",No,1.0,2,21.15
+POPE,448x448,226,Is there a person in the image?,"[""no""]",No,1.0,2,18.82
+POPE,448x448,227,Is there a person in the image?,"[""no""]",No,1.0,2,18.71
+POPE,448x448,228,Is there a person in the image?,"[""yes""]",No,0.0,2,20.77
+POPE,448x448,229,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.93
+POPE,448x448,230,Is there a sink in the image?,"[""yes""]",yes,1.0,2,19.93
+POPE,448x448,231,Is there a tv in the image?,"[""yes""]",No,0.0,2,19.99
+POPE,448x448,232,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,22.15
+POPE,448x448,233,Is there a person in the image?,"[""yes""]",yes,1.0,2,21.53
+POPE,448x448,234,Is there a bear in the image?,"[""no""]",yes,0.0,2,19.41
+POPE,448x448,235,Is there a tv in the image?,"[""yes""]",No,0.0,2,19.15
+POPE,448x448,236,Is there a car in the image?,"[""no""]",No,1.0,2,19.27
+POPE,448x448,237,Is there a bowl in the image?,"[""no""]",no,1.0,2,22.32
+POPE,448x448,238,Is there a backpack in the image?,"[""no""]",No,1.0,2,19.61
+POPE,448x448,239,Is there a handbag in the image?,"[""no""]",Yes,0.0,2,20.71
+POPE,448x448,240,Is there a tv in the image?,"[""yes""]",yes,1.0,2,19.03
+POPE,448x448,241,Is there a car in the image?,"[""no""]",No,1.0,2,21.67
+POPE,448x448,242,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.09
+POPE,448x448,243,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,18.89
+POPE,448x448,244,Is there a person in the image?,"[""yes""]",yes,1.0,2,20.78
+POPE,448x448,245,Is there a chair in the image?,"[""yes""]",yes,1.0,2,18.66
+POPE,448x448,246,Is there a person in the image?,"[""no""]",No,1.0,2,21.63
+POPE,448x448,247,Is there a person in the image?,"[""yes""]",yes,1.0,2,19.73
+POPE,448x448,248,Is there a dog in the image?,"[""yes""]",yes,1.0,2,19.91
+POPE,448x448,249,Is there a car in the image?,"[""no""]",No,1.0,2,19.93
+POPE,896x896,0,Is there a truck in the image?,"[""yes""]",No,0.0,2,66.69
+POPE,896x896,1,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.34
+POPE,896x896,2,Is there a car in the image?,"[""no""]",No,1.0,2,70.8
+POPE,896x896,3,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.94
+POPE,896x896,4,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,82.51
+POPE,896x896,5,Is there a toilet in the image?,"[""no""]",No,1.0,2,70.6
+POPE,896x896,6,Is there a bird in the image?,"[""yes""]",yes,1.0,2,70.6
+POPE,896x896,7,Is there a person in the image?,"[""no""]",No,1.0,2,71.19
+POPE,896x896,8,Is there a car in the image?,"[""no""]",No,1.0,2,75.93
+POPE,896x896,9,Is there a cake in the image?,"[""yes""]",yes,1.0,2,76.82
+POPE,896x896,10,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.37
+POPE,896x896,11,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,74.76
+POPE,896x896,12,Is there a knife in the image?,"[""yes""]",yes,1.0,2,68.16
+POPE,896x896,13,Is there a sink in the image?,"[""yes""]",yes,1.0,2,66.49
+POPE,896x896,14,Is there a handbag in the image?,"[""no""]",No,1.0,2,76.25
+POPE,896x896,15,Is there a person in the image?,"[""yes""]",yes,1.0,2,77.55
+POPE,896x896,16,Is there a tv in the image?,"[""yes""]",yes,1.0,2,71.93
+POPE,896x896,17,Is there a bed in the image?,"[""yes""]",yes,1.0,2,72.08
+POPE,896x896,18,Is there a couch in the image?,"[""yes""]",yes,1.0,2,68.19
+POPE,896x896,19,Is there a bowl in the image?,"[""yes""]",yes,1.0,2,74.82
+POPE,896x896,20,Is there a skis in the image?,"[""no""]",No,1.0,2,74.79
+POPE,896x896,21,Is there a car in the image?,"[""no""]",No,1.0,2,75.26
+POPE,896x896,22,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.15
+POPE,896x896,23,Is there a sink in the image?,"[""yes""]",yes,1.0,2,68.34
+POPE,896x896,24,Is there a person in the image?,"[""no""]",Yes,0.0,2,68.08
+POPE,896x896,25,Is there a car in the image?,"[""no""]",No,1.0,2,80.35
+POPE,896x896,26,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.57
+POPE,896x896,27,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,75.42
+POPE,896x896,28,Is there a person in the image?,"[""no""]",No,1.0,2,71.59
+POPE,896x896,29,Is there a traffic light in the image?,"[""no""]",No,1.0,2,72.55
+POPE,896x896,30,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,77.09
+POPE,896x896,31,Is there a person in the image?,"[""yes""]",yes,1.0,2,76.7
+POPE,896x896,32,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,67.92
+POPE,896x896,33,Is there a spoon in the image?,"[""no""]",no,1.0,2,73.36
+POPE,896x896,34,Is there a skis in the image?,"[""no""]",No,1.0,2,70.2
+POPE,896x896,35,Is there a bottle in the image?,"[""no""]",No,1.0,2,66.98
+POPE,896x896,36,Is there a chair in the image?,"[""yes""]",yes,1.0,2,71.69
+POPE,896x896,37,Is there a dog in the image?,"[""yes""]",yes,1.0,2,80.84
+POPE,896x896,38,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.19
+POPE,896x896,39,Is there a car in the image?,"[""no""]",no,1.0,2,76.68
+POPE,896x896,40,Is there a frisbee in the image?,"[""no""]",No,1.0,2,74.19
+POPE,896x896,41,Is there a truck in the image?,"[""yes""]",yes,1.0,2,73.3
+POPE,896x896,42,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.48
+POPE,896x896,43,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,78.39
+POPE,896x896,44,Is there a skis in the image?,"[""no""]",No,1.0,2,79.21
+POPE,896x896,45,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.47
+POPE,896x896,46,Is there a person in the image?,"[""no""]",No,1.0,2,72.71
+POPE,896x896,47,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.85
+POPE,896x896,48,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.8
+POPE,896x896,49,Is there a person in the image?,"[""no""]",No,1.0,2,74.46
+POPE,896x896,50,Is there a person in the image?,"[""yes""]",No,0.0,2,77.12
+POPE,896x896,51,Is there a banana in the image?,"[""yes""]",no,0.0,2,72.12
+POPE,896x896,52,Is there a bowl in the image?,"[""no""]",No,1.0,2,73.2
+POPE,896x896,53,Is there a car in the image?,"[""no""]",No,1.0,2,72.79
+POPE,896x896,54,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,70.68
+POPE,896x896,55,Is there a person in the image?,"[""yes""]",Yes,1.0,2,75.95
+POPE,896x896,56,Is there a cup in the image?,"[""no""]",No,1.0,2,73.87
+POPE,896x896,57,Is there a chair in the image?,"[""yes""]",Yes,1.0,2,71.14
+POPE,896x896,58,Is there a person in the image?,"[""no""]",No,1.0,2,74.67
+POPE,896x896,59,Is there a dog in the image?,"[""yes""]",yes,1.0,2,71.51
+POPE,896x896,60,Is there a sandwich in the image?,"[""yes""]",yes,1.0,2,71.34
+POPE,896x896,61,Is there a person in the image?,"[""no""]",No,1.0,2,73.44
+POPE,896x896,62,Is there a truck in the image?,"[""no""]",No,1.0,2,74.54
+POPE,896x896,63,Is there a sink in the image?,"[""no""]",No,1.0,2,73.01
+POPE,896x896,64,Is there a cup in the image?,"[""no""]",yes,0.0,2,77.43
+POPE,896x896,65,Is there a person in the image?,"[""yes""]",Yes,1.0,2,76.24
+POPE,896x896,66,Is there a person in the image?,"[""no""]",No,1.0,2,74.19
+POPE,896x896,67,Is there a couch in the image?,"[""yes""]",No,0.0,2,72.71
+POPE,896x896,68,Is there a person in the image?,"[""no""]",No,1.0,2,79.49
+POPE,896x896,69,Is there a person in the image?,"[""yes""]",Yes,1.0,2,78.68
+POPE,896x896,70,Is there a cup in the image?,"[""no""]",No,1.0,2,72.93
+POPE,896x896,71,Is there a cup in the image?,"[""no""]",Yes,0.0,2,75.01
+POPE,896x896,72,Is there a car in the image?,"[""no""]",No,1.0,2,72.87
+POPE,896x896,73,Is there a spoon in the image?,"[""yes""]",No,0.0,2,71.78
+POPE,896x896,74,Is there a bottle in the image?,"[""no""]",No,1.0,2,77.8
+POPE,896x896,75,Is there a baseball bat in the image?,"[""no""]",no,1.0,2,75.66
+POPE,896x896,76,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.51
+POPE,896x896,77,Is there a traffic light in the image?,"[""no""]",No,1.0,2,72.12
+POPE,896x896,78,Is there an oven in the imange?,"[""no""]",No,1.0,2,72.37
+POPE,896x896,79,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.3
+POPE,896x896,80,Is there a vase in the image?,"[""yes""]",No,0.0,2,71.13
+POPE,896x896,81,Is there a tv in the image?,"[""yes""]",No,0.0,2,75.52
+POPE,896x896,82,Is there a car in the image?,"[""no""]",No,1.0,2,70.84
+POPE,896x896,83,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.79
+POPE,896x896,84,Is there a car in the image?,"[""no""]",No,1.0,2,73.05
+POPE,896x896,85,Is there a person in the image?,"[""no""]",No,1.0,2,71.6
+POPE,896x896,86,Is there a spoon in the image?,"[""yes""]",no,0.0,2,69.45
+POPE,896x896,87,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,68.23
+POPE,896x896,88,Is there a snowboard in the image?,"[""yes""]",yes,1.0,2,74.4
+POPE,896x896,89,Is there a car in the image?,"[""no""]",No,1.0,2,79.96
+POPE,896x896,90,Is there a dining table in the image?,"[""no""]",No,1.0,2,71.95
+POPE,896x896,91,Is there a person in the image?,"[""no""]",No,1.0,2,70.89
+POPE,896x896,92,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.87
+POPE,896x896,93,Is there a tv in the image?,"[""yes""]",yes,1.0,2,75.83
+POPE,896x896,94,Is there a skis in the image?,"[""no""]",No,1.0,2,79.36
+POPE,896x896,95,Is there a bird in the image?,"[""yes""]",yes,1.0,2,74.16
+POPE,896x896,96,Is there a bird in the image?,"[""yes""]",yes,1.0,2,70.3
+POPE,896x896,97,Is there a chair in the image?,"[""yes""]",No,0.0,2,72.11
+POPE,896x896,98,Is there a person in the image?,"[""no""]",No,1.0,2,77.32
+POPE,896x896,99,Is there a car in the image?,"[""no""]",No,1.0,2,81.1
+POPE,896x896,100,Is there a spoon in the image?,"[""yes""]",No,0.0,2,74.14
+POPE,896x896,101,Is there a car in the image?,"[""no""]",No,1.0,2,72.21
+POPE,896x896,102,Is there a chair in the image?,"[""no""]",no,1.0,2,69.0
+POPE,896x896,103,Is there a bowl in the image?,"[""no""]",No,1.0,2,71.66
+POPE,896x896,104,Is there a dining table in the image?,"[""no""]",No,1.0,2,71.47
+POPE,896x896,105,Is there a laptop in the image?,"[""yes""]",yes,1.0,2,69.63
+POPE,896x896,106,Is there a person in the image?,"[""no""]",No,1.0,2,73.65
+POPE,896x896,107,Is there a car in the image?,"[""no""]",No,1.0,2,69.73
+POPE,896x896,108,Is there a tie in the image?,"[""yes""]",yes,1.0,2,74.01
+POPE,896x896,109,Is there a chair in the image?,"[""yes""]",No,0.0,2,74.71
+POPE,896x896,110,Is there a dining table in the image?,"[""no""]",No,1.0,2,72.07
+POPE,896x896,111,Is there a dining table in the image?,"[""no""]",No,1.0,2,72.42
+POPE,896x896,112,Is there a snowboard in the image?,"[""yes""]",No,0.0,2,70.75
+POPE,896x896,113,Is there a tv in the image?,"[""no""]",no,1.0,2,70.2
+POPE,896x896,114,Is there a person in the image?,"[""no""]",No,1.0,2,74.45
+POPE,896x896,115,Is there a dining table in the image?,"[""no""]",No,1.0,2,69.78
+POPE,896x896,116,Is there a dining table in the image?,"[""no""]",No,1.0,2,71.41
+POPE,896x896,117,Is there a person in the image?,"[""no""]",No,1.0,2,73.38
+POPE,896x896,118,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.95
+POPE,896x896,119,Is there a person in the image?,"[""no""]",No,1.0,2,71.82
+POPE,896x896,120,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.59
+POPE,896x896,121,Is there a person in the image?,"[""no""]",No,1.0,2,73.32
+POPE,896x896,122,Is there a dining table in the image?,"[""no""]",No,1.0,2,72.31
+POPE,896x896,123,Is there a car in the image?,"[""no""]",No,1.0,2,73.32
+POPE,896x896,124,Is there a person in the image?,"[""no""]",No,1.0,2,71.76
+POPE,896x896,125,Is there a sink in the image?,"[""yes""]",yes,1.0,2,75.95
+POPE,896x896,126,Is there a car in the image?,"[""no""]",No,1.0,2,72.24
+POPE,896x896,127,Is there a person in the image?,"[""no""]",No,1.0,2,71.73
+POPE,896x896,128,Is there a car in the image?,"[""no""]",No,1.0,2,68.41
+POPE,896x896,129,Is there a car in the image?,"[""no""]",No,1.0,2,71.74
+POPE,896x896,130,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,75.65
+POPE,896x896,131,Is there a dining table in the image?,"[""no""]",No,1.0,2,76.42
+POPE,896x896,132,Is there a person in the image?,"[""yes""]",yes,1.0,2,79.26
+POPE,896x896,133,Is there a bottle in the image?,"[""no""]",No,1.0,2,69.54
+POPE,896x896,134,Is there a dining table in the image?,"[""no""]",No,1.0,2,72.97
+POPE,896x896,135,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.38
+POPE,896x896,136,Is there a person in the image?,"[""no""]",No,1.0,2,71.54
+POPE,896x896,137,Is there a motorcycle in the image?,"[""yes""]",yes,1.0,2,75.98
+POPE,896x896,138,Is there a tv in the image?,"[""no""]",No,1.0,2,78.0
+POPE,896x896,139,Is there a car in the image?,"[""no""]",No,1.0,2,78.04
+POPE,896x896,140,Is there a car in the image?,"[""no""]",No,1.0,2,71.8
+POPE,896x896,141,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.88
+POPE,896x896,142,Is there a person in the image?,"[""yes""]",yes,1.0,2,74.54
+POPE,896x896,143,Is there a bear in the image?,"[""no""]",yes,0.0,2,72.9
+POPE,896x896,144,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.36
+POPE,896x896,145,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.8
+POPE,896x896,146,Is there a car in the image?,"[""no""]",No,1.0,2,75.43
+POPE,896x896,147,Is there a handbag in the image?,"[""no""]",No,1.0,2,69.76
+POPE,896x896,148,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.58
+POPE,896x896,149,Is there a backpack in the image?,"[""yes""]",No,0.0,2,75.44
+POPE,896x896,150,Is there a car in the image?,"[""no""]",No,1.0,2,85.08
+POPE,896x896,151,Is there a car in the image?,"[""no""]",No,1.0,2,73.18
+POPE,896x896,152,Is there a tv in the image?,"[""yes""]",yes,1.0,2,72.2
+POPE,896x896,153,Is there a skis in the image?,"[""no""]",No,1.0,2,71.25
+POPE,896x896,154,Is there a person in the image?,"[""yes""]",yes,1.0,2,72.15
+POPE,896x896,155,Is there a handbag in the image?,"[""no""]",Yes,0.0,2,69.49
+POPE,896x896,156,Is there a car in the image?,"[""no""]",No,1.0,2,75.4
+POPE,896x896,157,Is there a car in the image?,"[""no""]",No,1.0,2,73.0
+POPE,896x896,158,Is there a car in the image?,"[""yes""]",No,0.0,2,71.61
+POPE,896x896,159,Is there a potted plant in the image?,"[""no""]",Yes,0.0,2,76.77
+POPE,896x896,160,Is there a sink in the image?,"[""yes""]",yes,1.0,2,72.82
+POPE,896x896,161,Is there a person in the image?,"[""yes""]",yes,1.0,2,68.8
+POPE,896x896,162,Is there a person in the image?,"[""yes""]",No,0.0,2,74.86
+POPE,896x896,163,Is there a truck in the image?,"[""yes""]",Yes,1.0,2,72.17
+POPE,896x896,164,Is there a dog in the image?,"[""yes""]",yes,1.0,2,70.37
+POPE,896x896,165,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,70.4
+POPE,896x896,166,Is there a spoon in the image?,"[""yes""]",no,0.0,2,72.87
+POPE,896x896,167,Is there a person in the image?,"[""no""]",No,1.0,2,73.26
+POPE,896x896,168,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.05
+POPE,896x896,169,Is there a potted plant in the image?,"[""no""]",No,1.0,2,73.14
+POPE,896x896,170,Is there a potted plant in the image?,"[""no""]",No,1.0,2,74.33
+POPE,896x896,171,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,68.72
+POPE,896x896,172,Is there a person in the image?,"[""no""]",No,1.0,2,72.23
+POPE,896x896,173,Is there a car in the image?,"[""no""]",No,1.0,2,77.32
+POPE,896x896,174,Is there a person in the image?,"[""yes""]",yes,1.0,2,78.64
+POPE,896x896,175,Is there a person in the image?,"[""yes""]",yes,1.0,2,77.03
+POPE,896x896,176,Is there a car in the image?,"[""no""]",No,1.0,2,71.24
+POPE,896x896,177,Is there a couch in the image?,"[""no""]",No,1.0,2,69.61
+POPE,896x896,178,Is there a baseball glove in the image?,"[""yes""]",yes,1.0,2,72.18
+POPE,896x896,179,Is there a banana in the image?,"[""yes""]",yes,1.0,2,69.57
+POPE,896x896,180,Is there a bicycle in the image?,"[""no""]",Yes,0.0,2,80.06
+POPE,896x896,181,Is there a dog in the image?,"[""yes""]",No,0.0,2,79.05
+POPE,896x896,182,Is there a car in the image?,"[""no""]",No,1.0,2,71.01
+POPE,896x896,183,Is there a car in the image?,"[""no""]",No,1.0,2,73.35
+POPE,896x896,184,Is there a baseball glove in the image?,"[""yes""]",no,0.0,2,70.81
+POPE,896x896,185,Is there a car in the image?,"[""no""]",no,1.0,2,81.69
+POPE,896x896,186,Is there a bowl in the image?,"[""yes""]",No,0.0,2,75.67
+POPE,896x896,187,Is there a person in the image?,"[""yes""]",No,0.0,2,71.25
+POPE,896x896,188,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.05
+POPE,896x896,189,Is there a dining table in the image?,"[""no""]",No,1.0,2,70.41
+POPE,896x896,190,Is there a backpack in the image?,"[""yes""]",yes,1.0,2,69.72
+POPE,896x896,191,Is there a person in the image?,"[""no""]",No,1.0,2,75.25
+POPE,896x896,192,Is there a backpack in the image?,"[""yes""]",No,0.0,2,78.22
+POPE,896x896,193,Is there a person in the image?,"[""yes""]",yes,1.0,2,79.02
+POPE,896x896,194,Is there a dining table in the image?,"[""no""]",No,1.0,2,76.68
+POPE,896x896,195,Is there a person in the image?,"[""yes""]",yes,1.0,2,71.81
+POPE,896x896,196,Is there a traffic light in the image?,"[""yes""]",yes,1.0,2,72.46
+POPE,896x896,197,Is there a truck in the image?,"[""yes""]",no,0.0,2,72.63
+POPE,896x896,198,Is there a sink in the image?,"[""yes""]",yes,1.0,2,73.48
+POPE,896x896,199,Is there a car in the image?,"[""no""]",No,1.0,2,74.94
+POPE,896x896,200,Is there a person in the image?,"[""no""]",No,1.0,2,73.62
+POPE,896x896,201,Is there a tv in the image?,"[""yes""]",No,0.0,2,71.38
+POPE,896x896,202,Is there a person in the image?,"[""no""]",No,1.0,2,72.71
+POPE,896x896,203,Is there a person in the image?,"[""no""]",No,1.0,2,70.79
+POPE,896x896,204,Is there a tv in the image?,"[""yes""]",yes,1.0,2,75.43
+POPE,896x896,205,Is there a car in the image?,"[""no""]",No,1.0,2,79.59
+POPE,896x896,206,Is there a chair in the image?,"[""yes""]",No,0.0,2,73.44
+POPE,896x896,207,Is there a handbag in the image?,"[""no""]",No,1.0,2,72.65
+POPE,896x896,208,Is there a bowl in the image?,"[""no""]",Yes,0.0,2,72.87
+POPE,896x896,209,Is there a car in the image?,"[""yes""]",No,0.0,2,67.72
+POPE,896x896,210,Is there a dining table in the image?,"[""no""]",No,1.0,2,86.53
+POPE,896x896,211,Is there a car in the image?,"[""no""]",No,1.0,2,75.86
+POPE,896x896,212,Is there a truck in the image?,"[""yes""]",yes,1.0,2,72.99
+POPE,896x896,213,Is there a dining table in the image?,"[""no""]",No,1.0,2,68.8
+POPE,896x896,214,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.28
+POPE,896x896,215,Is there a potted plant in the image?,"[""no""]",No,1.0,2,69.5
+POPE,896x896,216,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,77.07
+POPE,896x896,217,Is there a backpack in the image?,"[""yes""]",Yes,1.0,2,74.03
+POPE,896x896,218,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.21
+POPE,896x896,219,Is there a traffic light in the image?,"[""no""]",No,1.0,2,73.07
+POPE,896x896,220,Is there an orange in the imange?,"[""no""]",No,1.0,2,72.61
+POPE,896x896,221,Is there a bowl in the image?,"[""no""]",No,1.0,2,69.87
+POPE,896x896,222,Is there a person in the image?,"[""no""]",No,1.0,2,72.35
+POPE,896x896,223,Is there a vase in the image?,"[""yes""]",Yes,1.0,2,70.62
+POPE,896x896,224,Is there a dining table in the image?,"[""no""]",No,1.0,2,77.29
+POPE,896x896,225,Is there a dining table in the image?,"[""no""]",No,1.0,2,79.17
+POPE,896x896,226,Is there a person in the image?,"[""no""]",No,1.0,2,68.68
+POPE,896x896,227,Is there a person in the image?,"[""no""]",No,1.0,2,70.67
+POPE,896x896,228,Is there a person in the image?,"[""yes""]",No,0.0,2,75.15
+POPE,896x896,229,Is there a person in the image?,"[""yes""]",yes,1.0,2,69.99
+POPE,896x896,230,Is there a sink in the image?,"[""yes""]",yes,1.0,2,73.57
+POPE,896x896,231,Is there a tv in the image?,"[""yes""]",No,0.0,2,77.08
+POPE,896x896,232,Is there a backpack in the image?,"[""yes""]",No,0.0,2,69.43
+POPE,896x896,233,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.8
+POPE,896x896,234,Is there a bear in the image?,"[""no""]",yes,0.0,2,69.42
+POPE,896x896,235,Is there a tv in the image?,"[""yes""]",No,0.0,2,68.96
+POPE,896x896,236,Is there a car in the image?,"[""no""]",No,1.0,2,72.7
+POPE,896x896,237,Is there a bowl in the image?,"[""no""]",yes,0.0,2,66.97
+POPE,896x896,238,Is there a backpack in the image?,"[""no""]",Yes,0.0,2,73.61
+POPE,896x896,239,Is there a handbag in the image?,"[""no""]",yes,0.0,2,67.31
+POPE,896x896,240,Is there a tv in the image?,"[""yes""]",yes,1.0,2,75.13
+POPE,896x896,241,Is there a car in the image?,"[""no""]",No,1.0,2,74.54
+POPE,896x896,242,Is there a dog in the image?,"[""yes""]",yes,1.0,2,72.38
+POPE,896x896,243,Is there a traffic light in the image?,"[""yes""]",no,0.0,2,69.07
+POPE,896x896,244,Is there a person in the image?,"[""yes""]",yes,1.0,2,73.15
+POPE,896x896,245,Is there a chair in the image?,"[""yes""]",yes,1.0,2,70.17
+POPE,896x896,246,Is there a person in the image?,"[""no""]",No,1.0,2,72.23
+POPE,896x896,247,Is there a person in the image?,"[""yes""]",yes,1.0,2,75.9
+POPE,896x896,248,Is there a dog in the image?,"[""yes""]",yes,1.0,2,76.34
+POPE,896x896,249,Is there a car in the image?,"[""no""]",No,1.0,2,74.56
