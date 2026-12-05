@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "name": "minicpm-v:8b",
+      "model": "minicpm-v:8b",
+      "size": 4558442986,
+      "digest": "c92bfad0120556eda311984f1ac2f0d0a589b8d68c4053c13486b526276aa205",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2",
+          "clip"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_0"
+      },
+      "expires_at": "2026-12-05T02:24:38.128432628+06:00",
+      "size_vram": 4558442986,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  ]
+}

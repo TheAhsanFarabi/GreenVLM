@@ -72,15 +72,15 @@
     },
     "POPE": {
       "224x224": {
-        "accuracy": 87.81512605042016,
+        "accuracy": 88.4,
         "metric": "binary_acc",
-        "see_j": 25.85577049964943,
-        "speak_j": 3.058168460166493,
-        "tot_j": 28.91393895981592,
-        "see_t": 0.2034898135630252,
-        "speak_t": 0.024771217260504196,
-        "out_toks": 3.403361344537815,
-        "rho_pre": 89.42320358213152
+        "see_j": 25.668423753778487,
+        "speak_j": 3.0395067534265228,
+        "tot_j": 28.70793050720501,
+        "see_t": 0.20338210130800002,
+        "speak_t": 0.024742798147999998,
+        "out_toks": 3.4,
+        "rho_pre": 89.41230977041805
       },
       "448x448": {
         "accuracy": 87.6,
@@ -27597,6 +27597,222 @@
       "tot_j": 84.15708730220797,
       "t_see": 0.593381995,
       "t_speak": 0.06827262
+    },
+    {
+      "task": "POPE",
+      "sample_id": 0,
+      "resolution": "224x224",
+      "question": "Is there a truck in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 11.123086541450155,
+      "speak_j": 1.008669426882136,
+      "tot_j": 12.13175596833229,
+      "t_see": 0.203233078,
+      "t_speak": 0.018429686
+    },
+    {
+      "task": "POPE",
+      "sample_id": 1,
+      "resolution": "224x224",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "Yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 11.775507267982132,
+      "speak_j": 1.0406096827682183,
+      "tot_j": 12.81611695075035,
+      "t_see": 0.201133796,
+      "t_speak": 0.017774332
+    },
+    {
+      "task": "POPE",
+      "sample_id": 2,
+      "resolution": "224x224",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ],
+      "prediction": "No.",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 4,
+      "see_j": 19.697991965175575,
+      "speak_j": 3.4168555680504373,
+      "tot_j": 23.114847533226012,
+      "t_see": 0.20085637,
+      "t_speak": 0.034840973
+    },
+    {
+      "task": "POPE",
+      "sample_id": 3,
+      "resolution": "224x224",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "Yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 22.09697888855895,
+      "speak_j": 1.9537420951847155,
+      "tot_j": 24.050720983743666,
+      "t_see": 0.200738217,
+      "t_speak": 0.017748612
+    },
+    {
+      "task": "POPE",
+      "sample_id": 4,
+      "resolution": "224x224",
+      "question": "Is there a backpack in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 26.345169015138982,
+      "speak_j": 2.3845340273681845,
+      "tot_j": 28.729703042507168,
+      "t_see": 0.200986752,
+      "t_speak": 0.018191561
+    },
+    {
+      "task": "POPE",
+      "sample_id": 5,
+      "resolution": "224x224",
+      "question": "Is there a toilet in the image?",
+      "ground_truth": [
+        "no"
+      ],
+      "prediction": "No.",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 4,
+      "see_j": 24.42724421230024,
+      "speak_j": 4.197702314942419,
+      "tot_j": 28.62494652724266,
+      "t_see": 0.200744998,
+      "t_speak": 0.034497045
+    },
+    {
+      "task": "POPE",
+      "sample_id": 6,
+      "resolution": "224x224",
+      "question": "Is there a bird in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "Yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 24.540254564998808,
+      "speak_j": 3.091700582267582,
+      "tot_j": 27.63195514726639,
+      "t_see": 0.200837042,
+      "t_speak": 0.025302427
+    },
+    {
+      "task": "POPE",
+      "sample_id": 7,
+      "resolution": "224x224",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "no"
+      ],
+      "prediction": "No.",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 4,
+      "see_j": 23.597551120142843,
+      "speak_j": 4.0354183372450825,
+      "tot_j": 27.632969457387926,
+      "t_see": 0.202031445,
+      "t_speak": 0.034549407
+    },
+    {
+      "task": "POPE",
+      "sample_id": 8,
+      "resolution": "224x224",
+      "question": "Is there a car in the image?",
+      "ground_truth": [
+        "no"
+      ],
+      "prediction": "No.",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 4,
+      "see_j": 23.52964869748731,
+      "speak_j": 4.109843211778205,
+      "tot_j": 27.639491909265516,
+      "t_see": 0.200742629,
+      "t_speak": 0.035063028
+    },
+    {
+      "task": "POPE",
+      "sample_id": 9,
+      "resolution": "224x224",
+      "question": "Is there a cake in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "Yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 25.508314689522255,
+      "speak_j": 2.2345528627581657,
+      "tot_j": 27.74286755228042,
+      "t_see": 0.201491056,
+      "t_speak": 0.01765081
+    },
+    {
+      "task": "POPE",
+      "sample_id": 10,
+      "resolution": "224x224",
+      "question": "Is there a person in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "Yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 25.56172533933574,
+      "speak_j": 2.256117609100997,
+      "tot_j": 27.817842948436738,
+      "t_see": 0.200833003,
+      "t_speak": 0.017725833
+    },
+    {
+      "task": "POPE",
+      "sample_id": 11,
+      "resolution": "224x224",
+      "question": "Is there a baseball glove in the image?",
+      "ground_truth": [
+        "yes"
+      ],
+      "prediction": "yes",
+      "score": 1.0,
+      "acc": 1.0,
+      "out_tok": 3,
+      "see_j": 25.229087225964413,
+      "speak_j": 2.302849118659151,
+      "tot_j": 27.531936344623563,
+      "t_see": 0.201321313,
+      "t_speak": 0.018376115
     },
     {
       "task": "POPE",
