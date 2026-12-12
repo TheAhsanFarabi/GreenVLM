@@ -8,7 +8,29 @@ GreenVLM: official benchmark metrics.
 
 Each metric is implemented to match the original benchmark definition exactly.
 """
+import os
+import shutil
 from typing import List, Dict
+
+# Meteor resolves its paraphrase data from the jar's OWN location, which breaks when
+# the project path contains spaces (URL double-encoding bug). Fix: run Meteor from a
+# space-free copy of its jar + data under ~/.cache/greenvlm/meteor/.
+_METEOR_CACHE = os.path.expanduser("~/.cache/greenvlm/meteor")
+
+
+def _ensure_meteor_nospace():
+    import pycocoevalcap
+    src = os.path.join(list(pycocoevalcap.__path__)[0], "meteor")
+    jar_dst = os.path.join(_METEOR_CACHE, "meteor-1.5.jar")
+    data_dst = os.path.join(_METEOR_CACHE, "data")
+    os.makedirs(_METEOR_CACHE, exist_ok=True)
+    if not os.path.exists(jar_dst):
+        shutil.copy2(os.path.join(src, "meteor-1.5.jar"), jar_dst)
+    if not os.path.isdir(data_dst):
+        shutil.copytree(os.path.join(src, "data"), data_dst)
+    from pycocoevalcap.meteor import meteor as _mt
+    _mt.METEOR_JAR = jar_dst          # absolute, space-free -> data URL resolves correctly
+    return _mt.Meteor
 
 
 # ----------------------------------------------------------------------------
@@ -167,7 +189,7 @@ def coco_caption_scores(references: Dict, predictions: Dict, skip_meteor: bool =
 
     scorers = [(Bleu(4), ["Bleu_1", "Bleu_2", "Bleu_3", "Bleu_4"])]
     if not skip_meteor:
-        from pycocoevalcap.meteor.meteor import Meteor
+        Meteor = _ensure_meteor_nospace()      # space-free jar so Meteor finds its data
         scorers.append((Meteor(), "METEOR"))
     scorers += [(Rouge(), "ROUGE_L"), (Cider(), "CIDEr")]
     out = {}

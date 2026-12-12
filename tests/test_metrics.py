@@ -44,14 +44,11 @@ def test_coco_toolkit():
             1: ["a dog is sleeping on a couch", "a dog lies on the sofa"]}
     preds = {0: ["a man is riding a bicycle on the street"],
              1: ["a dog is sleeping on a couch"]}
-    # NOTE: METEOR is skipped here ONLY because this project path contains spaces,
-    # which breaks Meteor's paraphrase-data file URL (known pycocoevalcap bug).
-    # Production scoring keeps METEOR (skip_meteor=False) and errors loudly if broken.
-    out = M.coco_caption_scores(refs, preds, skip_meteor=True)
-    assert "CIDEr" in out and "Bleu_4" in out and "ROUGE_L" in out
-    assert out["Bleu_1"] > 50.0        # near-exact predictions -> high BLEU-1
-    print("   COCO toolkit scores (METEOR skipped, path-space bug):",
-          {k: round(v, 1) for k, v in out.items()})
+    # Full toolkit incl. METEOR (option A: space-free Meteor copy handles the path-space bug).
+    out = M.coco_caption_scores(refs, preds)
+    assert all(k in out for k in ("CIDEr", "Bleu_4", "ROUGE_L", "METEOR"))
+    assert out["Bleu_1"] > 50.0 and out["METEOR"] > 0.0   # near-exact predictions
+    print("   COCO toolkit scores:", {k: round(v, 1) for k, v in out.items()})
 
 
 if __name__ == "__main__":
