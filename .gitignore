@@ -24,3 +24,6 @@ scratch/
 archive/
 logs/
 *.jsonl
+
+# v4 dataset image blobs (large scans; regenerable from seed 42, see metadata.json)
+data/full_samples_v4/**/*.png
