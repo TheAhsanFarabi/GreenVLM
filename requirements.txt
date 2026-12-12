@@ -21,3 +21,7 @@ bitsandbytes>=0.43.0
 timm>=1.0.0
 einops>=0.7.0
 sentencepiece>=0.2.0
+
+# COCO caption metrics (PART 2d); needs Java for METEOR/PTB tokenizer
+pycocoevalcap>=1.2
+nltk>=3.8
