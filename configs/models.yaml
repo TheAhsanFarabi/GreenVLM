@@ -23,7 +23,8 @@ models:
     quant: 4bit
 
 # Default run settings (overridable by environment variables in run_full_benchmark.sh).
+# Task order is cache-safe: the 3 POPE splits (which share images) are never adjacent.
 defaults:
   resolutions: "224 448 896"
-  tasks: "DocVQA ChartQA POPE COCO"
+  tasks: "DocVQA POPE_random ChartQA POPE_popular COCO POPE_adversarial"
   max_tokens: 512

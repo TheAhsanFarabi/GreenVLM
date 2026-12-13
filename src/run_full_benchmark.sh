@@ -32,8 +32,8 @@ CONFIG="configs/models.yaml"
 
 # Read defaults from the YAML (env vars win if set).
 read_default() { "$PY" -c "import yaml,sys; print(yaml.safe_load(open('$CONFIG')).get('defaults',{}).get('$1',''))"; }
-DATA_DIR="${DATA_DIR:-data/full_samples}"
-OUT_ROOT="${OUT_ROOT:-results/full}"
+DATA_DIR="${DATA_DIR:-data/full_samples_v4}"
+OUT_ROOT="${OUT_ROOT:-results/v4/capped}"
 RESOLUTIONS="${RESOLUTIONS:-$(read_default resolutions)}"
 TASKS="${TASKS:-$(read_default tasks)}"
 MAX_TOKENS="${MAX_TOKENS:-$(read_default max_tokens)}"
@@ -78,7 +78,12 @@ while IFS='|' read -r BACKEND NAME QUANT; do
   echo ""
   echo "############## MODEL: $NAME  (backend=$BACKEND) -> $OUT ##############"
   EXTRA=""
-  if [ "$BACKEND" = "hf" ]; then EXTRA="--backend hf --quant $QUANT"; fi
+  if [ "$BACKEND" = "hf" ]; then
+    EXTRA="--backend hf --quant $QUANT"
+    # Free ALL Ollama models from VRAM before the HF (InternVL) model loads.
+    echo "[*] Unloading all Ollama models before HF backend ..."
+    for m in $(ollama ps 2>/dev/null | awk 'NR>1{print $1}'); do ollama stop "$m" 2>/dev/null; done
+  fi
   "$PY" src/main_benchmark.py \
       --model "$NAME" $EXTRA \
       --tasks $TASKS \

@@ -65,11 +65,6 @@ def hf_query(model_id: str, prompt: str, image_b64: str, max_tokens: int = 30,
 
     load_model(model_id, quant)
 
-    # max_tokens <= 0 means "uncapped": transformers needs a finite number, so use a
-    # high practical ceiling and let the model stop at EOS on its own.
-    if not max_tokens or max_tokens <= 0:
-        max_tokens = 4096
-
     img = Image.open(io.BytesIO(base64.b64decode(image_b64))).convert("RGB")
     messages = [{
         "role": "user",
@@ -80,16 +75,24 @@ def hf_query(model_id: str, prompt: str, image_b64: str, max_tokens: int = 30,
         return_dict=True, return_tensors="pt",
     )
     inputs = {k: (v.to(_MODEL.device) if hasattr(v, "to") else v) for k, v in inputs.items()}
+    input_len = int(inputs["input_ids"].shape[-1])
+
+    # Capped: max_new_tokens = 512. Uncapped (max_tokens <= 0): fill the 8192 context,
+    # i.e. 8192 - input_tokens, so the budget matches the Ollama uncapped num_ctx=8192.
+    if not max_tokens or max_tokens <= 0:
+        new_tokens = max(8192 - input_len, 16)
+    else:
+        new_tokens = max_tokens
 
     streamer = TextIteratorStreamer(_tokenizer(), skip_prompt=True, skip_special_tokens=True)
-    gen_kwargs = dict(**inputs, max_new_tokens=max_tokens, do_sample=False, streamer=streamer)
+    gen_kwargs = dict(**inputs, max_new_tokens=new_tokens, do_sample=False, streamer=streamer)
 
-    err = {}
+    err, holder = {}, {}
 
     def _run():
         try:
             with torch.no_grad():
-                _MODEL.generate(**gen_kwargs)
+                holder["out"] = _MODEL.generate(**gen_kwargs)
         except Exception as e:  # surface generate() failures to the caller
             err["e"] = e
 
@@ -97,19 +100,23 @@ def hf_query(model_id: str, prompt: str, image_b64: str, max_tokens: int = 30,
     t0 = time.perf_counter()
     th.start()
 
-    text, t_first, n_tok = "", None, 0
+    text, t_first = "", None
     for chunk in streamer:
         if t_first is None:
-            t_first = time.perf_counter()
+            t_first = time.perf_counter()   # time-to-first-token = prefill boundary
         text += chunk
-        n_tok += 1
     th.join()
     t_end = time.perf_counter()
 
     if err:
         raise err["e"]
-    if t_first is None:  # nothing generated
+    if t_first is None:
         t_first = t_end
+
+    # Output token count from the generated token IDs (not streamer chunks).
+    out = holder.get("out")
+    n_out = int(out.shape[-1] - input_len) if out is not None else 0
+    done_reason = "length" if n_out >= new_tokens else "stop"
 
     prefill_s = max(t_first - t0, 1e-6)
     decode_s = max(t_end - t_first, 1e-6)
@@ -117,5 +124,10 @@ def hf_query(model_id: str, prompt: str, image_b64: str, max_tokens: int = 30,
         "response": text.strip(),
         "prompt_eval_duration": int(prefill_s * 1e9),
         "eval_duration": int(decode_s * 1e9),
-        "eval_count": n_tok,
+        "total_duration": int((t_end - t0) * 1e9),
+        "load_duration": 0,
+        "prompt_eval_count": input_len,
+        "eval_count": n_out,
+        "done_reason": done_reason,
+        "thinking_chars": 0,
     }

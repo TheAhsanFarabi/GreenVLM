@@ -25,6 +25,7 @@ import os
 import re
 import sys
 import json
+import time
 import base64
 import argparse
 import urllib.request
@@ -38,6 +39,26 @@ import numpy as np
 from PIL import Image
 
 from energy_profiler import HardwareEnergyTracker, can_read_rapl
+
+# Cache-safe task order: the three POPE splits (which share the same 250 images) are
+# never adjacent, so the KV cache of one split cannot be reused by the next.
+TASK_ORDER_V4 = ["DocVQA", "POPE_random", "ChartQA", "POPE_popular", "COCO", "POPE_adversarial"]
+
+# NVML hardware total-energy counter (nvmlDeviceGetTotalEnergyConsumption, millijoules
+# cumulative). Read before/after each request for a direct energy measurement.
+_NVML = {"handle": None, "init": False}
+
+
+def _nvml_energy_mj():
+    try:
+        import pynvml
+        if not _NVML["init"]:
+            pynvml.nvmlInit()
+            _NVML["handle"] = pynvml.nvmlDeviceGetHandleByIndex(0)
+            _NVML["init"] = True
+        return pynvml.nvmlDeviceGetTotalEnergyConsumption(_NVML["handle"])
+    except Exception:
+        return None
 
 
 # -------------------------------------------------------------
@@ -131,7 +152,9 @@ def query_model(model: str, prompt: str, image_b64: str, max_tokens: int = 512) 
         "model": model,
         "messages": [{"role": "user", "content": prompt, "images": [image_b64]}],
         "stream": False,
-        "options": {"temperature": 0.0, "num_predict": num_predict}
+        # num_ctx fixed at 8192 for EVERY request (capped and uncapped) so the context
+        # window never silently differs across models/tasks.
+        "options": {"temperature": 0.0, "num_predict": num_predict, "num_ctx": 8192},
     }
     # gemma thinking models hide the answer unless thinking is explicitly disabled.
     # (llama3.2-vision is not a thinking model and errors if 'think' is sent.)
@@ -141,11 +164,25 @@ def query_model(model: str, prompt: str, image_b64: str, max_tokens: int = 512) 
         payload["think"] = False
 
     req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=300) as resp:
+    with urllib.request.urlopen(req, timeout=600) as resp:
         res = json.loads(resp.read().decode("utf-8"))
-        if "message" in res and "content" in res["message"]:
-            res["response"] = res["message"]["content"]
+        msg = res.get("message", {}) or {}
+        if "content" in msg:
+            res["response"] = msg["content"]            # final answer only (never thinking)
+        res["thinking_chars"] = len(msg.get("thinking") or "")
         return res
+
+
+def unload_ollama_model(model: str):
+    """Free the model from VRAM by sending a keep_alive=0 request (Ollama unloads it)."""
+    try:
+        req = urllib.request.Request(
+            "http://localhost:11434/api/generate",
+            data=json.dumps({"model": model, "keep_alive": 0}).encode("utf-8"),
+            headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=60).read()
+    except Exception as e:
+        print(f"[!] unload of {model} failed (non-fatal): {e}")
 
 def resize_image_b64(path: str, size: tuple) -> str:
     with Image.open(path) as img:
@@ -215,9 +252,9 @@ def generate_plots(summary: Dict[str, Any], output_path: str):
 def main():
     parser = argparse.ArgumentParser(description="GreenVLM Multi-Task Energy Benchmark")
     parser.add_argument("--model", type=str, default="moondream:latest", help="VLM name in Ollama")
-    parser.add_argument("--tasks", nargs="+", default=["DocVQA", "ChartQA", "POPE", "COCO"], help="Tasks to benchmark")
+    parser.add_argument("--tasks", nargs="+", default=list(TASK_ORDER_V4), help="Tasks to benchmark")
     parser.add_argument("--resolutions", nargs="+", type=int, default=[224, 448, 896], help="Square resolutions (e.g. 224 448 896)")
-    parser.add_argument("--data-dir", type=str, default="data/multitask_samples", help="Path to sample images and metadata")
+    parser.add_argument("--data-dir", type=str, default="data/full_samples_v4", help="Path to sample images and metadata")
     parser.add_argument("--output-dir", type=str, default="results", help="Directory to save JSON logs and figures")
     parser.add_argument("--limit", type=int, default=0, help="Max samples per task (0 = all). Use for a quick pilot.")
     parser.add_argument("--max-tokens", type=int, default=512,
@@ -228,6 +265,10 @@ def main():
                         help="Quantization for the HF backend (default 4bit).")
     args = parser.parse_args()
 
+    # Enforce the cache-safe task order (never run two POPE splits back-to-back).
+    args.tasks = [t for t in TASK_ORDER_V4 if t in args.tasks] + \
+                 [t for t in args.tasks if t not in TASK_ORDER_V4]
+
     # Unified query dispatch so the energy tracker, evaluators, checkpointing and
     # plotting are identical across backends.
     if args.backend == "hf":
@@ -237,6 +278,24 @@ def main():
     else:
         def run_query(prompt, img_b64, max_tokens):
             return query_model(args.model, prompt, img_b64, max_tokens=max_tokens)
+
+    # Retry once (after 5 s) on a transient error; the caller records an "error" if it
+    # still fails so the sample is retried on the next resume (never silently skipped).
+    def run_query_retry(prompt, img_b64, max_tokens):
+        try:
+            return run_query(prompt, img_b64, max_tokens)
+        except Exception:
+            time.sleep(5)
+            return run_query(prompt, img_b64, max_tokens)
+
+    def eval_task(task, ans, gts, out_tok):
+        if task == "DocVQA":
+            return compute_anls(ans, gts), "anls"
+        if task == "ChartQA":
+            return eval_chartqa(ans, gts), "relaxed_acc"
+        if task.startswith("POPE"):
+            return eval_pope(ans, gts[0] if gts else "no"), "binary_acc"
+        return float(out_tok), "caption_tokens"     # COCO: caption length proxy
 
     os.makedirs(args.output_dir, exist_ok=True)
     res_tuples = [(r, r) for r in args.resolutions]
@@ -267,9 +326,6 @@ def main():
     print(f"Max tokens  : {args.max_tokens} (uniform, greedy temp=0)")
     print("=" * 86)
 
-    # Which metric the 'accuracy' field holds per task. COCO has no ground truth,
-    # so its value is the mean number of generated caption tokens, NOT a percentage.
-    task_metric = {"DocVQA": "anls", "ChartQA": "relaxed_acc", "POPE": "binary_acc", "COCO": "caption_tokens"}
     full_log = []
     summary = {t: {} for t in args.tasks}
 
@@ -322,86 +378,103 @@ def main():
             res_str = f"{res[0]}x{res[1]}"
             acc_list, see_t_list, speak_t_list, see_j_list, speak_j_list, tot_j_list, out_tok_list = [], [], [], [], [], [], []
 
+            cell_recs = []
             for idx, s in enumerate(samples, start=1):
                 key = (task, res_str, s["id"])
-                if key in done:
+                if key in done and "error" not in done[key]:
                     rec = done[key]
                     acc_list.append(rec["acc"]); see_t_list.append(rec["t_see"]); speak_t_list.append(rec["t_speak"])
                     see_j_list.append(rec["see_j"]); speak_j_list.append(rec["speak_j"]); tot_j_list.append(rec["tot_j"])
-                    out_tok_list.append(rec["out_tok"]); full_log.append(rec)
+                    out_tok_list.append(rec["out_tok"]); full_log.append(rec); cell_recs.append(rec)
                     continue
 
                 q = s["question"]
                 gts = s["ground_truth"]
+                prompt = s.get("prompt") or f"{q}\nAnswer the question using a single word or phrase."
                 img_path = s["image_path"]
                 if not os.path.exists(img_path):
                     cand = os.path.join(data_base, img_path)
                     if os.path.exists(cand):
                         img_path = cand
 
-                if task == "DocVQA":
-                    prompt = f"Question: {q}\nAnswer directly and concisely using words from the document."
-                elif task == "ChartQA":
-                    prompt = f"Question: {q}\nAnswer concisely with the exact value or category from the chart."
-                elif task == "POPE":
-                    prompt = f"Question: {q}\nAnswer with exactly one word: 'yes' or 'no'."
-                else:
-                    prompt = "Describe this image concisely in 2 sentences."
-
                 img_b64 = resize_image_b64(img_path, res)
                 ensure_warm(img_b64)
 
                 tracker = HardwareEnergyTracker(interval_sec=0.02)
-                tracker.start()
-
+                e0 = _nvml_energy_mj(); t0 = time.perf_counter(); tracker.start()
                 try:
-                    resp = run_query(prompt, img_b64, max_tokens=args.max_tokens)
+                    resp = run_query_retry(prompt, img_b64, max_tokens=args.max_tokens)
                 except Exception as e:
-                    tracker.stop()
-                    print(f"    [Error] Sample {idx} failed: {e}")
+                    p_stats = tracker.stop(); wall_s = time.perf_counter() - t0
+                    rec = {"task": task, "sample_id": s["id"], "resolution": res_str,
+                           "question": q, "ground_truth": gts, "prompt": prompt,
+                           "prediction": "", "error": str(e)[:300], "wall_s": wall_s}
+                    ckpt_file.write(json.dumps(rec) + "\n"); ckpt_file.flush(); os.fsync(ckpt_file.fileno())
+                    done[key] = rec
+                    print(f"    [Error] {task} {res_str} sample {s['id']}: {str(e)[:120]}")
                     continue
 
-                p_stats = tracker.stop()
+                p_stats = tracker.stop(); wall_s = time.perf_counter() - t0
+                e1 = _nvml_energy_mj()
+                E_counter_j = (e1 - e0) / 1000.0 if (e0 is not None and e1 is not None and e1 >= e0) else None
 
                 t_see = resp.get("prompt_eval_duration", 0) / 1e9
                 t_speak = resp.get("eval_duration", 0) / 1e9
-                tot_j = p_stats["energy_joules"]
+                E_sampled_j = p_stats["energy_joules"]
                 t_act = max(t_see + t_speak, 0.001)
                 rho_see = t_see / t_act
-                see_j = tot_j * rho_see
-                speak_j = tot_j * (1.0 - rho_see)
+                see_j = E_sampled_j * rho_see
+                speak_j = E_sampled_j * (1.0 - rho_see)
 
-                ans = resp.get("response", "").strip()
+                ans = resp.get("response", "").strip()      # final answer only (no thinking)
                 out_tok = resp.get("eval_count", 0)
-
-                if task == "DocVQA":
-                    acc = compute_anls(ans, gts)
-                elif task == "ChartQA":
-                    acc = eval_chartqa(ans, gts)
-                elif task == "POPE":
-                    acc = eval_pope(ans, gts[0] if gts else "no")
-                else:
-                    acc = float(out_tok)
+                acc, metric = eval_task(task, ans, gts, out_tok)
 
                 rec = {
                     "task": task, "sample_id": s["id"], "resolution": res_str,
-                    "question": q, "ground_truth": gts,
+                    "question": q, "ground_truth": gts, "prompt": prompt, "metric": metric,
                     "prediction": ans, "score": acc, "acc": acc, "out_tok": out_tok,
-                    "see_j": see_j, "speak_j": speak_j, "tot_j": tot_j,
-                    "t_see": t_see, "t_speak": t_speak
+                    # energy (both measurements) + time-split for continuity
+                    "see_j": see_j, "speak_j": speak_j, "tot_j": E_sampled_j,
+                    "E_sampled_j": E_sampled_j, "E_counter_j": E_counter_j,
+                    "t_see": t_see, "t_speak": t_speak,
+                    # raw per-inference telemetry
+                    "prompt_eval_count": resp.get("prompt_eval_count"),
+                    "eval_count": resp.get("eval_count"),
+                    "prompt_eval_duration": resp.get("prompt_eval_duration"),
+                    "eval_duration": resp.get("eval_duration"),
+                    "total_duration": resp.get("total_duration"),
+                    "load_duration": resp.get("load_duration"),
+                    "wall_s": wall_s, "done_reason": resp.get("done_reason"),
+                    "thinking_chars": resp.get("thinking_chars", 0),
+                    "cache_flag": False,
                 }
+                for extra in ("chartqa_type", "pope_split"):
+                    if extra in s:
+                        rec[extra] = s[extra]
                 # Persist immediately so an interruption loses at most this one sample.
                 ckpt_file.write(json.dumps(rec) + "\n"); ckpt_file.flush(); os.fsync(ckpt_file.fileno())
                 done[key] = rec
 
-                acc_list.append(acc)
-                see_t_list.append(t_see)
-                speak_t_list.append(t_speak)
-                see_j_list.append(see_j)
-                speak_j_list.append(speak_j)
-                tot_j_list.append(tot_j)
-                out_tok_list.append(out_tok)
-                full_log.append(rec)
+                acc_list.append(acc); see_t_list.append(t_see); speak_t_list.append(t_speak)
+                see_j_list.append(see_j); speak_j_list.append(speak_j); tot_j_list.append(E_sampled_j)
+                out_tok_list.append(out_tok); full_log.append(rec); cell_recs.append(rec)
+
+            # Cache-hit detector: flag samples whose prompt_eval (prefill) token count is
+            # < 0.9x the cell median -> the image/prompt prefix was likely served from a
+            # warm KV cache instead of being recomputed.
+            pecs = [r.get("prompt_eval_count") for r in cell_recs
+                    if "error" not in r and r.get("prompt_eval_count")]
+            if pecs:
+                med = float(np.median(pecs)); thr = 0.9 * med; flagged = 0
+                for r in cell_recs:
+                    if "error" in r:
+                        continue
+                    if (r.get("prompt_eval_count") or 0) < thr:
+                        r["cache_flag"] = True; flagged += 1
+                if flagged:
+                    print(f"    [cache-flag] {task} {res_str}: {flagged}/{len(pecs)} samples "
+                          f"prompt_eval_count < 0.9*median({med:.0f}) — possible cache reuse")
 
             mean_acc = float(np.mean(acc_list)) * (1.0 if task == "COCO" else 100.0)
             mean_tot_j = float(np.mean(tot_j_list))
@@ -409,8 +482,9 @@ def main():
             mean_speak_j = float(np.mean(speak_j_list))
             rho_pre = (mean_see_j / mean_tot_j * 100.0) if mean_tot_j > 0 else 0.0
 
+            _, cell_metric = eval_task(task, "", [], 0)
             summary[task][res_str] = {
-                "accuracy": mean_acc, "metric": task_metric.get(task, "accuracy"),
+                "accuracy": mean_acc, "metric": cell_metric,
                 "see_j": mean_see_j, "speak_j": mean_speak_j,
                 "tot_j": mean_tot_j, "see_t": float(np.mean(see_t_list)),
                 "speak_t": float(np.mean(speak_t_list)), "out_toks": float(np.mean(out_tok_list)),
@@ -420,6 +494,18 @@ def main():
             print(f"  [{res_str}] {task:<8} | Acc: {metric_label:<10} | See: {mean_see_j:5.1f}J ({rho_pre:4.1f}%) | Speak: {mean_speak_j:4.1f}J | Total: {mean_tot_j:5.1f}J")
 
     ckpt_file.close()
+
+    # Rewrite the checkpoint so the cache_flag annotations (computed per cell, after
+    # each record was already appended) are persisted. full_log holds every record
+    # object (reused + new), so this is the authoritative final state.
+    with open(ckpt_path, "w") as cf:
+        for rec in full_log:
+            cf.write(json.dumps(rec) + "\n")
+
+    # Free VRAM: unload this Ollama model so the next model (or InternVL) starts clean.
+    if args.backend == "ollama":
+        unload_ollama_model(args.model)
+        print(f"[*] Unloaded Ollama model '{args.model}'.")
 
     # Save Results
     json_path = os.path.join(args.output_dir, "benchmark_results.json")
