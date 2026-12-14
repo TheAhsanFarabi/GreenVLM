@@ -1,0 +1,123 @@
+Sun Dec 13 07:07:46 AM +06 2026
+Sun Dec 13 07:07:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.99.02              Driver Version: 595.99.02      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060 Ti     Off |   00000000:01:00.0  On |                  N/A |
+|  0%   38C    P5             11W /  180W |     318MiB /  16311MiB |      1%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            3255      G   /usr/lib/xorg/Xorg                      151MiB |
+|    0   N/A  N/A            3472      G   /usr/bin/gnome-shell                     36MiB |
+|    0   N/A  N/A            6794      G   /usr/bin/nautilus                        14MiB |
+|    0   N/A  N/A            7976      G   ...rack-uuid=3190708988185955192         69MiB |
++-----------------------------------------------------------------------------------------+
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Sun Dec 13 07:07:46 2026
+Driver Version                                         : 595.99.02
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:01:00.0
+    GPU Power Readings
+        Average Power Draw                             : 11.29 W
+        Instantaneous Power Draw                       : 8.88 W
+        Current Power Limit                            : 180.00 W
+        Requested Power Limit                          : 180.00 W
+        Default Power Limit                            : 180.00 W
+        Min Power Limit                                : 150.00 W
+        Max Power Limit                                : 200.00 W
+    Power Samples
+        Duration                                       : 2.36 sec
+        Number of Samples                              : 119
+        Max                                            : 20.14 W
+        Min                                            : 8.58 W
+        Avg                                            : 10.27 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 315 MHz
+        SM                                             : 315 MHz
+        Memory                                         : 810 MHz
+        Video                                          : 990 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 3090 MHz
+        SM                                             : 3090 MHz
+        Memory                                         : 14001 MHz
+        Video                                          : 3090 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    SM Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Memory Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+
+ollama version is 0.40.11
+NAME                   ID              SIZE      MODIFIED      
+qwen3-vl:4b            a1b29c246319    3.3 GB    2 weeks ago      
+qwen3-vl:2b            0635d9d857d4    1.9 GB    2 weeks ago      
+minicpm-v:8b           c92bfad01205    5.5 GB    4 weeks ago      
+qwen3-vl:8b            9cf69da2b16d    6.2 GB    6 weeks ago      
+llama3.2-vision:11b    6f2f9757ae97    7.8 GB    6 weeks ago      
+gemma4:12b             6114515d63c1    8.0 GB    6 weeks ago      
+gemma3:4b              a2af6cc3eb7f    3.3 GB    2 months ago     
+qwen3.5:9b             6488c96fa5fa    6.6 GB    2 months ago     
+llava:7b               8dd30f6b0cb1    4.7 GB    2 months ago     
+ministral-3:8b         1922accd5827    6.0 GB    2 months ago     
+phi4:latest            ac896e5b8b34    9.1 GB    6 months ago     
+nous-hermes2:10.7b     d50977d0b36a    6.1 GB    8 months ago     
+openhermes:7b-v2.5     95477a2659b7    4.1 GB    8 months ago     
+wizardlm2:7b           c9b1aff820f2    4.1 GB    8 months ago     
+dolphin-mistral:7b     5dc8c5a2be65    4.1 GB    8 months ago     
+dolphin-llama3:8b      613f068e29f8    4.7 GB    8 months ago     
+deepseek-r1:14b        c333b7232bdb    9.0 GB    12 months ago    
+qwen3:14b              bdbd181c33f2    9.3 GB    12 months ago    
+deepseek-r1:7b         755ced02ce7b    4.7 GB    12 months ago    
+gpt-oss:20b            17052f91a42e    13 GB     12 months ago    
+accelerate==1.15.0
+bitsandbytes==0.50.2
+pycocoevalcap==1.2
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+transformers==5.22.2
