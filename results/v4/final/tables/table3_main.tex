@@ -1,0 +1,108 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Task & Res & Vis. tok & Quality & CI & Energy J & Seeing \% \\
+\midrule
+InternVL3-8B & DocVQA & 224 & 259 & 40.3 & $\pm$5.3 & 35.7 & 69.8 \\
+InternVL3-8B & DocVQA & 448 & 259 & 70.0 & $\pm$5.1 & 35.3 & 69.3 \\
+InternVL3-8B & DocVQA & 896 & 1283 & 91.0 & $\pm$3.2 & 89.1 & 86.7 \\
+InternVL3-8B & ChartQA & 224 & 259 & 68.4 & $\pm$5.8 & 33.6 & 79.7 \\
+InternVL3-8B & ChartQA & 448 & 259 & 86.4 & $\pm$4.2 & 33.2 & 79.9 \\
+InternVL3-8B & ChartQA & 896 & 1283 & 89.6 & $\pm$3.8 & 85.8 & 92.0 \\
+InternVL3-8B & POPE (3 splits) & 224 & 259 & 92.7 & $\pm$1.9 & 29.4 & 91.9 \\
+InternVL3-8B & POPE (3 splits) & 448 & 259 & 91.5 & $\pm$2.0 & 28.5 & 91.9 \\
+InternVL3-8B & POPE (3 splits) & 896 & 1283 & 92.1 & $\pm$1.9 & 78.6 & 97.0 \\
+InternVL3-8B & COCO & 224 & 259 & 24.8 &  & 119.4 & 22.1 \\
+InternVL3-8B & COCO & 448 & 259 & 25.1 &  & 120.7 & 21.7 \\
+InternVL3-8B & COCO & 896 & 1283 & 25.0 &  & 175.2 & 44.6 \\
+Gemma4-12B & DocVQA & 224 & 83 & 31.7 & $\pm$5.3 & 52.9 & 40.2 \\
+Gemma4-12B & DocVQA & 448 & 83 & 42.7 & $\pm$5.2 & 47.4 & 44.4 \\
+Gemma4-12B & DocVQA & 896 & 363 & 90.6 & $\pm$3.0 & 52.9 & 84.9 \\
+Gemma4-12B & ChartQA & 224 & 83 & 53.6 & $\pm$6.2 & 34.8 & 67.5 \\
+Gemma4-12B & ChartQA & 448 & 83 & 73.2 & $\pm$5.4 & 32.0 & 73.4 \\
+Gemma4-12B & ChartQA & 896 & 363 & 86.4 & $\pm$4.0 & 54.4 & 86.0 \\
+Gemma4-12B & POPE (3 splits) & 224 & 83 & 84.8 & $\pm$2.5 & 26.2 & 81.9 \\
+Gemma4-12B & POPE (3 splits) & 448 & 83 & 84.7 & $\pm$2.6 & 24.4 & 81.8 \\
+Gemma4-12B & POPE (3 splits) & 896 & 363 & 88.5 & $\pm$2.3 & 50.2 & 90.0 \\
+Gemma4-12B & COCO & 224 & 83 & 22.8 &  & 99.2 & 22.2 \\
+Gemma4-12B & COCO & 448 & 83 & 21.9 &  & 100.5 & 21.5 \\
+Gemma4-12B & COCO & 896 & 363 & 23.9 &  & 122.9 & 39.7 \\
+MiniCPM-V-8B & DocVQA & 224 & 66 & 35.9 & $\pm$5.6 & 16.0 & 58.0 \\
+MiniCPM-V-8B & DocVQA & 448 & 66 & 50.8 & $\pm$5.8 & 15.9 & 60.9 \\
+MiniCPM-V-8B & DocVQA & 896 & 331 & 84.9 & $\pm$4.0 & 65.4 & 86.5 \\
+MiniCPM-V-8B & ChartQA & 224 & 66 & 49.6 & $\pm$6.2 & 17.1 & 68.9 \\
+MiniCPM-V-8B & ChartQA & 448 & 66 & 70.0 & $\pm$5.8 & 15.7 & 69.3 \\
+MiniCPM-V-8B & ChartQA & 896 & 331 & 83.2 & $\pm$4.6 & 63.5 & 91.2 \\
+MiniCPM-V-8B & POPE (3 splits) & 224 & 66 & 89.9 & $\pm$2.1 & 12.8 & 87.2 \\
+MiniCPM-V-8B & POPE (3 splits) & 448 & 66 & 88.4 & $\pm$2.3 & 10.6 & 87.2 \\
+MiniCPM-V-8B & POPE (3 splits) & 896 & 331 & 89.5 & $\pm$2.1 & 59.5 & 97.0 \\
+MiniCPM-V-8B & COCO & 224 & 66 & 14.4 &  & 95.2 & 11.3 \\
+MiniCPM-V-8B & COCO & 448 & 66 & 14.2 &  & 101.6 & 10.6 \\
+MiniCPM-V-8B & COCO & 896 & 331 & 14.2 &  & 155.2 & 35.2 \\
+Ministral-3-8B & DocVQA & 224 & 72 & 28.0 & $\pm$4.9 & 14.0 & 47.1 \\
+Ministral-3-8B & DocVQA & 448 & 272 & 72.2 & $\pm$4.8 & 29.4 & 66.5 \\
+Ministral-3-8B & DocVQA & 896 & 1056 & 87.6 & $\pm$3.3 & 92.0 & 87.7 \\
+Ministral-3-8B & ChartQA & 224 & 72 & 29.7 & $\pm$5.6 & 13.9 & 58.2 \\
+Ministral-3-8B & ChartQA & 448 & 272 & 83.1 & $\pm$4.6 & 27.1 & 76.2 \\
+Ministral-3-8B & ChartQA & 896 & 1056 & 89.2 & $\pm$3.8 & 89.1 & 92.2 \\
+Ministral-3-8B & POPE (3 splits) & 224 & 72 & 74.1 & $\pm$3.1 & 11.1 & 67.3 \\
+Ministral-3-8B & POPE (3 splits) & 448 & 272 & 81.6 & $\pm$2.7 & 23.5 & 83.5 \\
+Ministral-3-8B & POPE (3 splits) & 896 & 1056 & 84.4 & $\pm$2.6 & 85.1 & 95.0 \\
+Ministral-3-8B & COCO & 224 & 72 & 20.5 &  & 96.4 & 8.4 \\
+Ministral-3-8B & COCO & 448 & 272 & 21.4 &  & 114.3 & 18.0 \\
+Ministral-3-8B & COCO & 896 & 1056 & 21.5 &  & 182.8 & 44.0 \\
+LLaVA-7B & DocVQA & 224 & 577 & 25.8 & $\pm$4.7 & 37.6 & 71.4 \\
+LLaVA-7B & DocVQA & 448 & 577 & 33.9 & $\pm$5.2 & 34.8 & 77.1 \\
+LLaVA-7B & DocVQA & 896 & 577 & 34.1 & $\pm$5.5 & 35.0 & 76.7 \\
+LLaVA-7B & ChartQA & 224 & 577 & 21.4 & $\pm$5.1 & 37.5 & 78.9 \\
+LLaVA-7B & ChartQA & 448 & 577 & 26.7 & $\pm$5.6 & 36.6 & 79.2 \\
+LLaVA-7B & ChartQA & 896 & 577 & 25.9 & $\pm$5.6 & 35.1 & 79.1 \\
+LLaVA-7B & POPE (3 splits) & 224 & 577 & 75.9 & $\pm$3.1 & 32.7 & 88.8 \\
+LLaVA-7B & POPE (3 splits) & 448 & 577 & 76.1 & $\pm$3.0 & 31.6 & 88.8 \\
+LLaVA-7B & POPE (3 splits) & 896 & 577 & 76.9 & $\pm$3.0 & 30.8 & 88.8 \\
+LLaVA-7B & COCO & 224 & 577 & 22.9 &  & 106.9 & 24.4 \\
+LLaVA-7B & COCO & 448 & 577 & 23.4 &  & 103.4 & 25.1 \\
+LLaVA-7B & COCO & 896 & 577 & 23.5 &  & 102.3 & 25.4 \\
+Qwen3-VL-2B & DocVQA & 224 & 1026 & 49.8 & $\pm$5.7 & 140.4 & 28.8 \\
+Qwen3-VL-2B & DocVQA & 448 & 1026 & 85.6 & $\pm$4.0 & 109.1 & 36.9 \\
+Qwen3-VL-2B & DocVQA & 896 & 1026 & 87.7 & $\pm$3.9 & 104.0 & 38.9 \\
+Qwen3-VL-2B & ChartQA & 224 & 1026 & 60.8 & $\pm$6.2 & 134.1 & 31.6 \\
+Qwen3-VL-2B & ChartQA & 448 & 1026 & 83.2 & $\pm$4.6 & 114.1 & 36.7 \\
+Qwen3-VL-2B & ChartQA & 896 & 1026 & 81.2 & $\pm$4.8 & 116.9 & 35.4 \\
+Qwen3-VL-2B & POPE (3 splits) & 224 & 1026 & 92.1 & $\pm$1.9 & 87.6 & 47.0 \\
+Qwen3-VL-2B & POPE (3 splits) & 448 & 1026 & 91.1 & $\pm$2.1 & 81.2 & 49.7 \\
+Qwen3-VL-2B & POPE (3 splits) & 896 & 1026 & 91.6 & $\pm$1.9 & 78.8 & 50.9 \\
+Qwen3-VL-2B & COCO & 224 & 1026 & 18.2 &  & 240.5 & 18.1 \\
+Qwen3-VL-2B & COCO & 448 & 1026 & 19.0 &  & 237.8 & 18.3 \\
+Qwen3-VL-2B & COCO & 896 & 1026 & 18.2 &  & 243.4 & 17.8 \\
+Qwen3-VL-4B & DocVQA & 224 & 1026 & 55.5 & $\pm$5.5 & 264.2 & 23.4 \\
+Qwen3-VL-4B & DocVQA & 448 & 1026 & 89.0 & $\pm$3.5 & 202.3 & 30.5 \\
+Qwen3-VL-4B & DocVQA & 896 & 1026 & 90.9 & $\pm$3.2 & 187.7 & 32.8 \\
+Qwen3-VL-4B & ChartQA & 224 & 1026 & 62.8 & $\pm$5.8 & 260.1 & 24.4 \\
+Qwen3-VL-4B & ChartQA & 448 & 1026 & 86.0 & $\pm$4.2 & 224.9 & 28.0 \\
+Qwen3-VL-4B & ChartQA & 896 & 1026 & 85.6 & $\pm$4.0 & 224.9 & 27.9 \\
+Qwen3-VL-4B & POPE (3 splits) & 224 & 1026 & 92.3 & $\pm$1.9 & 149.1 & 41.7 \\
+Qwen3-VL-4B & POPE (3 splits) & 448 & 1026 & 92.7 & $\pm$1.9 & 143.6 & 42.6 \\
+Qwen3-VL-4B & POPE (3 splits) & 896 & 1026 & 92.4 & $\pm$1.9 & 136.0 & 44.7 \\
+Qwen3-VL-4B & COCO & 224 & 1026 & 22.2 &  & 295.5 & 21.6 \\
+Qwen3-VL-4B & COCO & 448 & 1026 & 21.9 &  & 314.3 & 20.2 \\
+Qwen3-VL-4B & COCO & 896 & 1026 & 22.0 &  & 305.9 & 20.7 \\
+Qwen3-VL-8B & DocVQA & 224 & 1026 & 64.4 & $\pm$5.2 & 416.8 & 31.2 \\
+Qwen3-VL-8B & DocVQA & 448 & 1026 & 90.9 & $\pm$3.0 & 330.8 & 39.4 \\
+Qwen3-VL-8B & DocVQA & 896 & 1026 & 91.9 & $\pm$3.1 & 339.6 & 38.3 \\
+Qwen3-VL-8B & ChartQA & 224 & 1026 & 69.6 & $\pm$5.6 & 428.2 & 30.9 \\
+Qwen3-VL-8B & ChartQA & 448 & 1026 & 88.0 & $\pm$4.2 & 376.8 & 35.0 \\
+Qwen3-VL-8B & ChartQA & 896 & 1026 & 88.0 & $\pm$4.0 & 364.4 & 36.0 \\
+Qwen3-VL-8B & POPE (3 splits) & 224 & 1026 & 91.3 & $\pm$2.0 & 249.1 & 52.2 \\
+Qwen3-VL-8B & POPE (3 splits) & 448 & 1026 & 91.9 & $\pm$2.0 & 244.3 & 52.7 \\
+Qwen3-VL-8B & POPE (3 splits) & 896 & 1026 & 91.3 & $\pm$2.1 & 237.0 & 54.2 \\
+Qwen3-VL-8B & COCO & 224 & 1026 & 21.2 &  & 588.6 & 22.8 \\
+Qwen3-VL-8B & COCO & 448 & 1026 & 21.4 &  & 575.8 & 23.2 \\
+Qwen3-VL-8B & COCO & 896 & 1026 & 21.3 &  & 598.4 & 22.3 \\
+\bottomrule
+\end{tabular}
+\caption{Main results (capped run). Quality: ANLS (DocVQA), format-robust relaxed accuracy (ChartQA), accuracy (POPE, 3 splits pooled), METEOR (COCO); ± = half-width of the 95% bootstrap CI. Energy: mean per answer from the hardware counter.}
+\label{tab:main}
+\end{table}

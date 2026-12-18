@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Model & Task & Static choice & Saving vs 896 \% & Δ acc vs 896 & Δ CI & 448: saving \% & 448: Δ acc & Oracle saving \% & Oracle acc & Acc 896 \\
+\midrule
+InternVL3-8B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 61.3 & -3.2 & 56.2 & 91.6 & 89.6 \\
+InternVL3-8B & DocVQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 60.4 & -21.0 & 49.2 & 84.1 & 91.0 \\
+InternVL3-8B & POPE & 224 & 62.6 & 0.5 & [-0.8, 2.0] & 63.7 & -0.7 & 63.1 & 94.8 & 92.1 \\
+Gemma4-12B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 41.2 & -13.2 & 34.7 & 89.2 & 86.4 \\
+Gemma4-12B & DocVQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 10.4 & -48.0 & 23.7 & 85.4 & 90.6 \\
+Gemma4-12B & POPE & 896 & 0.0 & 0.0 & [0.0, 0.0] & 51.3 & -3.9 & 47.8 & 91.2 & 88.5 \\
+LLaVA-7B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & -4.3 & 0.8 & 2.5 & 30.5 & 25.9 \\
+LLaVA-7B & DocVQA & 448 & 0.6 & -0.2 & [-2.0, 1.7] & 0.6 & -0.2 & 4.1 & 37.6 & 34.1 \\
+LLaVA-7B & POPE & 896 & 0.0 & 0.0 & [0.0, 0.0] & -2.7 & -0.8 & 10.9 & 77.3 & 76.9 \\
+MiniCPM-V-8B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 75.3 & -13.2 & 58.0 & 87.6 & 83.2 \\
+MiniCPM-V-8B & DocVQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 75.7 & -34.1 & 49.4 & 79.1 & 84.9 \\
+MiniCPM-V-8B & POPE & 224 & 78.4 & 0.4 & [-1.2, 2.1] & 82.2 & -1.1 & 78.2 & 92.9 & 89.5 \\
+Ministral-3-8B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 69.6 & -6.0 & 63.2 & 90.0 & 89.2 \\
+Ministral-3-8B & DocVQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & 68.0 & -15.4 & 60.4 & 82.0 & 87.6 \\
+Ministral-3-8B & POPE & 896 & 0.0 & 0.0 & [0.0, 0.0] & 72.4 & -2.8 & 70.9 & 87.1 & 84.4 \\
+Qwen3-VL-2B & ChartQA & 448 & 2.4 & 2.0 & [-0.4, 4.4] & 2.4 & 2.0 & 10.3 & 85.6 & 81.2 \\
+Qwen3-VL-2B & DocVQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & -4.9 & -2.1 & 12.4 & 88.7 & 87.7 \\
+Qwen3-VL-2B & POPE & 896 & 0.0 & 0.0 & [0.0, 0.0] & -3.1 & -0.5 & 9.3 & 93.7 & 91.6 \\
+Qwen3-VL-4B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & -0.0 & 0.4 & 8.1 & 88.0 & 85.6 \\
+Qwen3-VL-4B & DocVQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & -7.8 & -1.8 & 9.9 & 92.2 & 90.9 \\
+Qwen3-VL-4B & POPE & 896 & 0.0 & 0.0 & [0.0, 0.0] & -5.6 & 0.3 & 6.3 & 94.4 & 92.4 \\
+Qwen3-VL-8B & ChartQA & 896 & 0.0 & 0.0 & [0.0, 0.0] & -3.4 & 0.0 & 7.3 & 89.6 & 88.0 \\
+Qwen3-VL-8B & DocVQA & 448 & 2.6 & -1.0 & [-3.5, 1.7] & 2.6 & -1.0 & 12.4 & 92.9 & 91.9 \\
+Qwen3-VL-8B & POPE & 896 & 0.0 & 0.0 & [0.0, 0.0] & -3.1 & 0.5 & 5.6 & 92.9 & 91.3 \\
+\bottomrule
+\end{tabular}
+\caption{Energy-aware resolution policies simulated from the logs (capped run). Static: cheapest resolution within 1 point of the best. Oracle: cheapest correct resolution per question (upper bound).}
+\label{tab:policy}
+\end{table}

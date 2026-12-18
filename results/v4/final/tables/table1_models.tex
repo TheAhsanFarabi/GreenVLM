@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Type & Backend & Weights & Visual tokens 224/448/896 & Prefill ms 224/448/896 \\
+\midrule
+InternVL3-8B & standard & HF Transformers, 4-bit NF4 & NF4 & 259/259/1283 & 201/201/593 \\
+Gemma4-12B & standard & Ollama, GGUF & Q4\_K\_M & 83/83/363 & 123/123/305 \\
+MiniCPM-V-8B & standard & Ollama, GGUF & Q4\_0 & 66/66/331 & 76/76/359 \\
+Ministral-3-8B & standard & Ollama, GGUF & Q4\_K\_M & 72/272/1056 & 54/137/521 \\
+LLaVA-7B & standard & Ollama, GGUF & Q4\_0 & 577/577/577 & 176/176/176 \\
+Qwen3-VL-2B & reasoning & Ollama, GGUF & Q4\_K\_M & 1026/1026/1026 & 315/315/315 \\
+Qwen3-VL-4B & reasoning & Ollama, GGUF & Q4\_K\_M & 1026/1026/1026 & 432/433/433 \\
+Qwen3-VL-8B & reasoning & Ollama, GGUF & Q4\_K\_M & 1026/1026/1026 & 869/869/870 \\
+\bottomrule
+\end{tabular}
+\caption{Models, serving setup, measured visual tokens and median prefill time (COCO prompt, capped run).}
+\label{tab:models}
+\end{table}

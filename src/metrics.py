@@ -9,6 +9,7 @@ GreenVLM: official benchmark metrics.
 Each metric is implemented to match the original benchmark definition exactly.
 """
 import os
+import re
 import shutil
 from typing import List, Dict
 
@@ -55,15 +56,19 @@ def _levenshtein(a: str, b: str) -> int:
 
 
 def anls_one(pred: str, ground_truths: List[str], threshold: float = 0.5) -> float:
-    """Per-question ANLS: max over GTs of (1 - NL) when NL < threshold else 0."""
+    """Per-question ANLS as implemented in lmms-eval / VLMEvalKit:
+    similarity = 1 - min(normalized Levenshtein distance over answers); the score is
+    set to 0 only when similarity < threshold (so an exact 0.5 is KEPT)."""
     p = _norm_ws(pred)
-    best = 0.0
+    vals = []
     for gt in ground_truths:
         g = _norm_ws(gt)
-        m = max(len(p), len(g))
-        nl = (_levenshtein(p, g) / m) if m else 0.0
-        best = max(best, (1.0 - nl) if nl < threshold else 0.0)
-    return best
+        L = max(len(p), len(g))
+        vals.append(0.0 if L == 0 else _levenshtein(p, g) / L)
+    if not vals:
+        return 0.0
+    s = 1.0 - min(vals)
+    return 0.0 if s < threshold else s
 
 
 def anls_score(preds: List[str], gts: List[List[str]]) -> float:
@@ -102,6 +107,29 @@ def _chartqa_norm(pred: str) -> str:
 def chartqa_correct(pred: str, ground_truths: List[str]) -> bool:
     p = _chartqa_norm(pred)
     return any(relaxed_correctness(str(gt), p) for gt in ground_truths)
+
+
+def chartqa_robust(pred, gts) -> float:
+    """Robust ChartQA relaxed match (as in src/final_analysis_v4.py): tolerates
+    markdown/leading-phrase wrappers by extracting the first number for numeric targets
+    and the leading clause for textual targets."""
+    p = str(pred or "").replace("**", "").strip().rstrip(".")
+    for g in gts:
+        g = str(g).strip()
+        try:
+            float(g)
+            numeric = True
+        except ValueError:
+            numeric = False
+        if numeric:
+            nums = re.findall(r"[-+]?\d*\.?\d+", p.replace(",", ""))
+            if nums and relaxed_correctness(g, nums[0]):
+                return 1.0
+        else:
+            lead = re.split(r"\s*[,(;:]|\s+-\s+", p)[0].strip(" .").lower()
+            if p.lower() == g.lower() or lead == g.lower():
+                return 1.0
+    return 0.0
 
 
 def chartqa_scores(items: List[Dict]) -> Dict[str, float]:

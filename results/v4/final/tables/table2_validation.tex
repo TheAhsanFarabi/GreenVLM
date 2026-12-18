@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Model & Answers & Counter/sampler (sum) & Counter/sampler (median) & Direct/time-split seeing (probe) \\
+\midrule
+InternVL3-8B & 9000 & 1.085 & 1.080 & 1.023 \\
+Gemma4-12B & 8992 & 1.047 & 1.047 & 0.941 \\
+MiniCPM-V-8B & 8998 & 1.047 & 1.063 & 1.081 \\
+Ministral-3-8B & 8988 & 1.082 & 1.066 & 1.027 \\
+LLaVA-7B & 8962 & 1.070 & 1.094 & 0.996 \\
+Qwen3-VL-2B & 8996 & 1.021 & 1.029 & 0.966 \\
+Qwen3-VL-4B & 9000 & 1.025 & 1.027 & 0.961 \\
+Qwen3-VL-8B & 8996 & 1.021 & 1.022 & 0.962 \\
+All & 71932 & 1.033 & 1.041 & 0.983 \\
+\bottomrule
+\end{tabular}
+\caption{Measurement validation. Hardware energy counter vs 20 ms sampling (v4, all answers) and directly measured vs time-split seeing energy (validation probe, 2,400 runs). Idle power 8.0 W.}
+\label{tab:validation}
+\end{table}

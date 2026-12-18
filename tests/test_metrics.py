@@ -8,7 +8,16 @@ import metrics as M
 def test_anls():
     assert abs(M.anls_one("1991", ["1990"]) - 0.75) < 1e-9
     assert M.anls_one("hello", ["hello"]) == 1.0
-    assert M.anls_one("xyz", ["abcdefgh"]) == 0.0           # NL >= 0.5 -> 0
+    assert M.anls_one("xyz", ["abcdefgh"]) == 0.0           # similarity < 0.5 -> 0
+    # lmms-eval rule: an exact similarity of 0.5 is KEPT (not zeroed).
+    assert M.anls_one("ab", ["ac"]) == 0.5                  # NL=0.5 -> similarity 0.5 kept
+
+
+def test_chartqa_robust():
+    assert M.chartqa_robust("The value is **13.5**", ["13"]) == 1.0   # numeric, 5% tol
+    assert M.chartqa_robust("Lamb", ["Lamb, the highest"]) == 0.0
+    assert M.chartqa_robust("Yes, it is.", ["Yes"]) == 1.0            # leading clause
+    assert M.chartqa_robust("10", ["20"]) == 0.0
 
 
 def test_relaxed():

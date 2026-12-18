@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Res & Off. human & Off. aug & Off. avg* & Rob. human & Rob. aug & Rob. avg* \\
+\midrule
+InternVL3-8B & 224x224 & 72.0 & 59.2 & 65.6 & 74.4 & 62.4 & 68.4 \\
+InternVL3-8B & 448x448 & 78.4 & 93.6 & 86.0 & 79.2 & 93.6 & 86.4 \\
+InternVL3-8B & 896x896 & 81.6 & 96.8 & 89.2 & 82.4 & 96.8 & 89.6 \\
+Gemma4-12B & 224x224 & 40.8 & 17.6 & 29.2 & 64.0 & 43.2 & 53.6 \\
+Gemma4-12B & 448x448 & 48.8 & 28.0 & 38.4 & 75.2 & 71.2 & 73.2 \\
+Gemma4-12B & 896x896 & 48.8 & 33.6 & 41.2 & 79.2 & 93.6 & 86.4 \\
+LLaVA-7B & 224x224 & 27.7 & 15.3 & 21.4 & 27.7 & 15.3 & 21.4 \\
+LLaVA-7B & 448x448 & 34.5 & 18.5 & 26.3 & 35.3 & 18.5 & 26.7 \\
+LLaVA-7B & 896x896 & 33.6 & 17.7 & 25.5 & 34.5 & 17.7 & 25.9 \\
+MiniCPM-V-8B & 224x224 & 52.0 & 25.6 & 38.8 & 57.6 & 41.6 & 49.6 \\
+MiniCPM-V-8B & 448x448 & 58.4 & 65.6 & 62.0 & 64.0 & 76.0 & 70.0 \\
+MiniCPM-V-8B & 896x896 & 70.4 & 66.4 & 68.4 & 78.4 & 88.0 & 83.2 \\
+Ministral-3-8B & 224x224 & 27.4 & 15.2 & 21.3 & 36.3 & 23.2 & 29.7 \\
+Ministral-3-8B & 448x448 & 58.9 & 69.6 & 64.3 & 75.8 & 90.4 & 83.1 \\
+Ministral-3-8B & 896x896 & 63.7 & 77.6 & 70.7 & 80.6 & 97.6 & 89.2 \\
+Qwen3-VL-2B & 224x224 & 57.6 & 41.6 & 49.6 & 68.8 & 52.8 & 60.8 \\
+Qwen3-VL-2B & 448x448 & 64.0 & 66.4 & 65.2 & 78.4 & 88.0 & 83.2 \\
+Qwen3-VL-2B & 896x896 & 60.0 & 61.6 & 60.8 & 76.0 & 86.4 & 81.2 \\
+Qwen3-VL-4B & 224x224 & 60.0 & 48.0 & 54.0 & 71.2 & 54.4 & 62.8 \\
+Qwen3-VL-4B & 448x448 & 62.4 & 75.2 & 68.8 & 80.0 & 92.0 & 86.0 \\
+Qwen3-VL-4B & 896x896 & 63.2 & 72.0 & 67.6 & 80.0 & 91.2 & 85.6 \\
+Qwen3-VL-8B & 224x224 & 64.8 & 55.2 & 60.0 & 76.0 & 63.2 & 69.6 \\
+Qwen3-VL-8B & 448x448 & 72.0 & 71.2 & 71.6 & 84.0 & 92.0 & 88.0 \\
+Qwen3-VL-8B & 896x896 & 70.4 & 71.2 & 70.8 & 84.0 & 92.0 & 88.0 \\
+\bottomrule
+\end{tabular}
+\caption{ChartQA: official relaxed accuracy vs format-robust relaxed accuracy, human and augmented splits (capped run). *Mean over all 250 questions (125 human + 125 augmented).}
+\label{tab:chartqa}
+\end{table}
